@@ -155,7 +155,7 @@ def format_job(job: Job) -> str:
 
 
 # ------------------------------------------------------------------- radar
-def fetch_all(cfg: dict, session: requests.Session) -> tuple[list[Job], dict[str, str], list[str]]:
+def fetch_all(cfg: dict, session: requests.Session) -> tuple[list[Job], dict[str, str], list[str], dict[str, int]]:
     enabled = {
         name: scfg
         for name, scfg in (cfg.get("sources") or {}).items()
@@ -167,6 +167,7 @@ def fetch_all(cfg: dict, session: requests.Session) -> tuple[list[Job], dict[str
 
     jobs: list[Job] = []
     errors: dict[str, str] = {}
+    counts: dict[str, int] = {}
 
     def run(name):
         t0 = time.time()
@@ -180,13 +181,14 @@ def fetch_all(cfg: dict, session: requests.Session) -> tuple[list[Job], dict[str
                 _, res, dt = fut.result()
                 log(f"{name}: {len(res)} loker ({dt:.1f} dtk)")
                 jobs += res
+                counts[name] = len(res)
             except SourceError as e:
                 errors[name] = str(e)
                 log(f"{name}: GAGAL - {e}")
             except Exception as e:  # bug/format tak terduga: jangan bikin semua mati
                 errors[name] = f"{type(e).__name__}: {e}"
                 log(f"{name}: ERROR - {type(e).__name__}: {e}")
-    return jobs, errors, list(enabled)
+    return jobs, errors, list(enabled), counts
 
 
 def update_health(state: dict, cfg: dict, enabled: list[str], errors: dict) -> list[str]:
@@ -220,7 +222,7 @@ def run_once(tg: Telegram | None, dry_run: bool = False) -> int:
     seen: dict = state.setdefault("seen", {})
     now = datetime.now(timezone.utc).isoformat()
 
-    jobs, errors, ran = fetch_all(cfg, session)
+    jobs, errors, ran, counts = fetch_all(cfg, session)
     flt = JobFilter(cfg.get("filters") or {})
 
     new: list[Job] = []
@@ -235,6 +237,22 @@ def run_once(tg: Telegram | None, dry_run: bool = False) -> int:
         new.append(job)
 
     log(f"total {len(jobs)} loker, {len(new)} baru & cocok")
+    # Ringkasan per sumber disimpan di state biar bisa dicek tanpa buka log.
+    state["last_run"] = {
+        "at": now,
+        "matched_new": len(new),
+        "sources": {
+            n: {
+                "fetched": counts.get(n, 0),
+                "error": errors.get(n, "")[:300],
+            }
+            for n in ran
+        },
+        "sample_titles": {
+            src: [j.title for j in jobs if j.source == src][:5]
+            for src in dict.fromkeys(j.source for j in jobs)
+        },
+    }
     if dry_run:
         for j in new:
             print("\n" + format_job(j))
