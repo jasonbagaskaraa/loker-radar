@@ -1,1 +1,18 @@
-{}
+{
+ "health": {
+  "jobstreet": {
+   "fails": 1,
+   "warned": false
+  },
+  "kalibrr": {
+   "fails": 0,
+   "warned": false
+  },
+  "linkedin": {
+   "fails": 0,
+   "warned": false
+  }
+ },
+ "initialized": "2026-12-04T02:42:53.679066+00:00",
+ "seen": {}
+}
