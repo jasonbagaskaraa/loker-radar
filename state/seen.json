@@ -1,7 +1,7 @@
 {
  "health": {
   "jobstreet": {
-   "fails": 2,
+   "fails": 3,
    "warned": false
   },
   "kalibrr": {
@@ -15,22 +15,22 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_run": {
-  "at": "2026-12-04T13:43:45.595516+00:00",
-  "matched_new": 3,
+  "at": "2026-12-04T21:40:33.120171+00:00",
+  "matched_new": 0,
   "sample_titles": {
    "Kalibrr": [
     "Recruitment Intern",
-    "Designer Intern",
     "Compliance Intern",
+    "Designer Intern",
     "Accounting Intern",
-    "Talent Acquisition Intern"
+    "General Affairs Intern"
    ],
    "LinkedIn": [
     "Software Engineer, Payment Products",
     "Software Engineer, Payment Rails",
     "Backend Developer (.Net)",
-    "Full Stack Engineer",
-    "Dotnet Developer"
+    "Tax - Senior Full Stack Developer",
+    "Java Developer"
    ]
   },
   "sources": {
