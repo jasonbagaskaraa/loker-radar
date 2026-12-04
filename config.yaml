@@ -1,0 +1,121 @@
+# ================================================================
+#  Konfigurasi Loker Radar
+#  Edit file ini buat ngatur loker apa yang mau dicari.
+#  Semua pencocokan keyword TIDAK peka huruf besar/kecil.
+# ================================================================
+
+filters:
+  # Judul loker HARUS mengandung minimal salah satu kata ini
+  # (buat mastiin itu lowongan magang/intern).
+  must_include_any:
+    - intern
+    - internship
+    - magang
+    - "praktik kerja"
+    - pkl
+
+  # Judul juga harus cocok minimal salah satu bidang ini.
+  # Dicocokkan per kata utuh: "data" cocok dengan "Data Analyst Intern",
+  # tapi "it" TIDAK cocok dengan "Digital".
+  role_keywords:
+    # --- Software Engineering ---
+    - software
+    - developer
+    - programmer
+    - programming
+    - backend
+    - back-end
+    - back end
+    - frontend
+    - front-end
+    - front end
+    - fullstack
+    - full-stack
+    - full stack
+    - mobile
+    - android
+    - ios
+    - flutter
+    - react
+    - web
+    - devops
+    - cloud
+    - quality assurance
+    - qa
+    - it
+    - information technology
+    - tech
+    - cyber security
+    - cybersecurity
+    # --- Data ---
+    - data
+    - machine learning
+    - ml
+    - artificial intelligence
+    - ai
+    - business intelligence
+    - bi
+    - analytics
+
+  # Kalau judul mengandung salah satu kata ini, loker DIBUANG.
+  exclude_any:
+    - senior
+    - "sr."
+    - lead
+    - manager
+    - "head of"
+    - director
+    - teacher
+    - guru
+
+# ----------------------------------------------------------------
+#  Sumber loker. Set enabled: false buat matiin salah satunya.
+# ----------------------------------------------------------------
+sources:
+  linkedin:
+    enabled: true
+    location: Indonesia
+    # Pencarian di LinkedIn, sudah difilter level "Internship".
+    queries:
+      - software engineer
+      - developer
+      - data
+      - machine learning
+      - intern
+      - magang
+    # Cuma ambil loker yang diposting dalam X detik terakhir.
+    # 86400 = 24 jam. Lebih kecil = lebih segar, tapi bisa kelewat.
+    posted_within_seconds: 86400
+
+  jobstreet:
+    enabled: true
+    queries:
+      - intern
+      - magang
+      - internship
+
+  kalibrr:
+    enabled: true
+    queries:
+      - intern
+      - magang
+
+  # Pantau langsung halaman karier perusahaan tertentu (opsional).
+  # Ini sumber PALING CEPAT karena langsung dari perusahaannya.
+  # Format: platform (greenhouse / lever / ashby) + nama board-nya.
+  # Cara nemu nama board: buka halaman karier perusahaan, lihat URL-nya:
+  #   boards.greenhouse.io/<NAMA>   -> platform: greenhouse
+  #   jobs.lever.co/<NAMA>          -> platform: lever
+  #   jobs.ashbyhq.com/<NAMA>       -> platform: ashby
+  company_boards:
+    enabled: true
+    boards: []
+    # Contoh (hapus tanda # dan ganti sesuai perusahaan incaran lo):
+    # boards:
+    #   - { platform: lever, name: namaperusahaan }
+    #   - { platform: greenhouse, name: namaperusahaan }
+
+# Kalau sumber gagal terus selama N kali cek berturut-turut,
+# lo dapet 1 pesan peringatan di Telegram.
+health:
+  warn_after_consecutive_failures: 6

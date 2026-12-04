@@ -1,0 +1,49 @@
+name: Loker Radar
+
+on:
+  schedule:
+    # Tiap 5 menit (paling sering yang diizinkan GitHub).
+    # Catatan: GitHub kadang telat beberapa menit saat server lagi sibuk.
+    - cron: "*/5 * * * *"
+  workflow_dispatch: {}   # tombol "Run workflow" buat jalanin manual
+
+permissions:
+  contents: write         # buat nyimpen state/seen.json (daftar loker yang udah dikirim)
+
+concurrency:
+  group: loker-radar      # jangan sampai 2 run jalan barengan -> notif dobel
+  cancel-in-progress: false
+
+jobs:
+  radar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Cek loker baru
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python radar.py
+
+      - name: Simpan daftar loker yang udah dikirim
+        if: always()
+        run: |
+          git config user.name "loker-radar-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add state/seen.json
+          if git diff --cached --quiet; then
+            echo "Gak ada perubahan."
+          else
+            git commit -m "update seen [skip ci]"
+            git pull --rebase -X theirs || true
+            git push
+          fi
