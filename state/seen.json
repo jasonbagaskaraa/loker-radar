@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796503609.517049,
-  "linkedin": 1796503129.3257895
+  "kalibrr": 1796503729.6920564,
+  "linkedin": 1796503729.6920564
  },
  "last_run": {
-  "at": "2026-12-05T20:46:49.517027+00:00",
+  "at": "2026-12-05T20:48:49.692035+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -42,26 +43,22 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-05T20:46:49.517027+00:00",
+   "at": "2026-12-05T20:48:49.692035+00:00",
    "error": "",
    "fetched": 72,
    "sample_titles": [
     "Recruitment Intern",
-    "Compliance Intern",
     "Designer Intern",
+    "Compliance Intern",
     "Accounting Intern",
     "Talent Acquisition Intern"
    ]
   },
   "linkedin": {
-   "at": "2026-12-05T20:38:49.325771+00:00",
-   "error": "",
-   "fetched": 3,
-   "sample_titles": [
-    "DevSecOps Intern (Next Level Internship)",
-    "PHP Developer",
-    "Test Engineer Intern"
-   ]
+   "at": "2026-12-05T20:48:49.692035+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "sample_titles": []
   }
  }
 }
