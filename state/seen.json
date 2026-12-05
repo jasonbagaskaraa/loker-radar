@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 1,
+   "fails": 0,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796503010.1326716,
-  "linkedin": 1796502529.8229353
+  "kalibrr": 1796503129.3257895,
+  "linkedin": 1796503129.3257895
  },
  "last_run": {
-  "at": "2026-12-05T20:36:50.132650+00:00",
+  "at": "2026-12-05T20:38:49.325771+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -42,7 +43,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-05T20:36:50.132650+00:00",
+   "at": "2026-12-05T20:38:49.325771+00:00",
    "error": "",
    "fetched": 72,
    "sample_titles": [
@@ -54,10 +55,14 @@
    ]
   },
   "linkedin": {
-   "at": "2026-12-05T20:28:49.822917+00:00",
-   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
-   "fetched": 0,
-   "sample_titles": []
+   "at": "2026-12-05T20:38:49.325771+00:00",
+   "error": "",
+   "fetched": 3,
+   "sample_titles": [
+    "DevSecOps Intern (Next Level Internship)",
+    "PHP Developer",
+    "Test Engineer Intern"
+   ]
   }
  }
 }
