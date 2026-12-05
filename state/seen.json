@@ -15,12 +15,13 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796512020.7149673,
-  "linkedin": 1796511540.3377895
+  "kalibrr": 1796512140.1613557,
+  "linkedin": 1796512140.1613557
  },
  "last_run": {
-  "at": "2026-12-05T23:07:00.714949+00:00",
+  "at": "2026-12-05T23:09:00.161344+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -42,7 +43,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-05T23:07:00.714949+00:00",
+   "at": "2026-12-05T23:09:00.161344+00:00",
    "error": "",
    "fetched": 72,
    "sample_titles": [
@@ -54,15 +55,11 @@
    ]
   },
   "linkedin": {
-   "at": "2026-12-05T22:59:00.337777+00:00",
+   "at": "2026-12-05T23:09:00.161344+00:00",
    "error": "",
-   "fetched": 10,
+   "fetched": 1,
    "sample_titles": [
-    "Information Technology Intern",
-    "SEO Intern",
-    "Intern  - EquipmentTechnician",
-    "Intern  - Equipment Technician",
-    "Intern - Equipment Technician"
+    "PHP Developer"
    ]
   }
  }
