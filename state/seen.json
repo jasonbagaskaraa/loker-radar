@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796509620.8762362,
-  "linkedin": 1796509140.3566844
+  "kalibrr": 1796509740.802654,
+  "linkedin": 1796509740.802654
  },
  "last_run": {
-  "at": "2026-12-05T22:27:00.876224+00:00",
+  "at": "2026-12-05T22:29:00.802643+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -42,27 +43,22 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-05T22:27:00.876224+00:00",
+   "at": "2026-12-05T22:29:00.802643+00:00",
    "error": "",
    "fetched": 72,
    "sample_titles": [
     "Recruitment Intern",
-    "Designer Intern",
     "Compliance Intern",
+    "Designer Intern",
     "Accounting Intern",
-    "Talent Acquisition Intern"
+    "General Affairs Intern"
    ]
   },
   "linkedin": {
-   "at": "2026-12-05T22:19:00.356674+00:00",
-   "error": "",
-   "fetched": 4,
-   "sample_titles": [
-    "Onboarding Quality Intern (Next Level Internship)",
-    "Account Manager Intern",
-    "People Development Intern",
-    "SEO Intern"
-   ]
+   "at": "2026-12-05T22:29:00.802643+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "sample_titles": []
   }
  }
 }
