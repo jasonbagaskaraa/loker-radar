@@ -1,0 +1,95 @@
+# CONTOH profil. Copy jadi profile.yaml (lokal) atau isi GitHub Secret
+# PROFILE_YAML, lalu ganti dengan data lo sendiri.
+
+name: Nama Lengkap Lo
+university: Universitas Contoh
+degree: Computer Science
+gpa: "3.50/4.00"
+
+# Bidang yang paling lo incar duluan (data / software / security).
+preferred_categories: [data, software, security]
+
+# Bahasa cover letter: auto (ikut bahasa iklan), id, atau en.
+letter_language: auto
+
+skills:
+  - Python
+  - SQL
+  - Data Analysis
+  - Data Mining
+  - Database Systems
+  - ERD
+  - Database Normalization
+  - Microsoft Excel
+  - Git/GitHub
+
+# Dipakai buat ngisi cover letter kalau loker gak nyebut skill spesifik.
+top_skills: [Python, SQL, data analysis, database design]
+
+contact:
+  - "+62 8xx-xxxx-xxxx | email@contoh.com"
+  - "linkedin.com/in/username | github.com/username"
+
+letter:
+  en:
+    greeting: "Dear Hiring Team at {company},"
+    intro: >-
+      I am writing to apply for the {title} position at {company}. I am a
+      {degree} undergraduate at {university} (GPA {gpa}) with hands-on
+      experience in {skills}.
+    experience: >-
+      As a Database Teaching Assistant at Universitas Contoh, I guided students
+      through SQL, ERD, normalization, and relational modeling in practicum
+      sessions, and helped them troubleshoot database problems. This sharpened
+      both my technical foundation and my ability to explain complex ideas
+      clearly.
+    pitch:
+      data: >-
+        I am especially interested in data science, machine learning, and AI,
+        and I have explored data mining techniques through a Data Mining
+        bootcamp. I am eager to apply these skills to turn data into useful
+        insights for your team.
+      software: >-
+        Alongside my data background, I am comfortable working with Python,
+        Git/GitHub, and database design, and I am eager to grow as a software
+        engineer by contributing to real products.
+      security: >-
+        I have a strong interest in security, which I started exploring through
+        the Cyber Security IT Today workshop, and I would love to deepen it
+        through hands-on work with your team.
+    closing: >-
+      I would welcome the opportunity to contribute to {company} and learn
+      from your team. My CV is attached for your review, and I am happy to
+      provide any further information.
+    signature: "Best regards,\n{name}"
+  id:
+    greeting: "Yth. Tim Rekrutmen {company},"
+    intro: >-
+      Saya ingin melamar posisi {title} di {company}. Saya mahasiswa
+      {degree} di {university} (IPK {gpa}) dengan pengalaman langsung dalam
+      {skills}.
+    experience: >-
+      Sebagai Asisten Praktikum Basis Data di Universitas Contoh, saya membimbing
+      mahasiswa memahami SQL, ERD, normalisasi, dan pemodelan relasional, serta
+      membantu mereka menyelesaikan masalah terkait basis data. Pengalaman ini
+      memperkuat dasar teknis saya sekaligus kemampuan menjelaskan konsep yang
+      kompleks dengan jelas.
+    pitch:
+      data: >-
+        Saya sangat tertarik pada data science, machine learning, dan AI, dan
+        telah mendalami teknik data mining melalui Bootcamp Data Mining. Saya
+        ingin menerapkan kemampuan ini untuk mengubah data menjadi insight yang
+        bermanfaat bagi tim Anda.
+      software: >-
+        Selain latar belakang di bidang data, saya terbiasa menggunakan Python,
+        Git/GitHub, dan merancang basis data, serta ingin berkembang sebagai
+        software engineer dengan berkontribusi pada produk nyata.
+      security: >-
+        Saya memiliki minat besar di bidang keamanan siber, yang mulai saya
+        dalami melalui Workshop Cyber Security IT Today, dan ingin
+        mengembangkannya lewat pengalaman langsung bersama tim Anda.
+    closing: >-
+      Saya berharap dapat berkontribusi di {company} sekaligus belajar dari tim
+      Anda. CV saya terlampir, dan saya siap memberikan informasi tambahan
+      bila diperlukan.
+    signature: "Hormat saya,\n{name}"

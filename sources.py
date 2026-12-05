@@ -219,9 +219,16 @@ def parse_kalibrr(data: dict) -> list[Job]:
                 location=loc,
                 url=url,
                 posted=it.get("activation_date") or it.get("created_at") or "",
+                extra={"desc": _html_text(it.get("description"), it.get("qualifications"))},
             )
         )
     return jobs
+
+
+def _html_text(*parts) -> str:
+    """Gabung field deskripsi (bisa HTML) jadi teks polos, dipotong biar ringan."""
+    text = " ".join(BeautifulSoup(p, "html.parser").get_text(" ") for p in parts if isinstance(p, str))
+    return re.sub(r"\s+", " ", text).strip()[:6000]
 
 
 def fetch_kalibrr(session: requests.Session, cfg: dict) -> list[Job]:

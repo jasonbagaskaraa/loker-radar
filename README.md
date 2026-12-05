@@ -54,6 +54,28 @@ dikirim semua biar HP lo gak dibanjiri. Setelah itu, cuma loker **baru** yang di
 
 ---
 
+## Bonus: skor kecocokan + cover letter (opsional)
+
+Kalau Secret `PROFILE_YAML` diisi, tiap loker baru dapet pesan kedua:
+
+```
+⭐ Kecocokan: 7/10
+✅ Cocok: python, sql
+⚠️ Diminta tapi belum ada di CV: tableau
+✉️ Cover letter (tap buat copy)
+```
+
+Gak pakai AI atau API key. Skornya dari pencocokan kata kunci (judul + deskripsi kalau ada),
+cover letter-nya dari template di profil lo. Bahasanya otomatis ikut bahasa iklan (ID/EN).
+
+1. Copy `profile.example.yaml` jadi `profile.yaml`, isi dengan data lo.
+   **Jangan di-commit** (udah masuk `.gitignore`), karena repo ini public.
+2. Bikin Secret `PROFILE_YAML`, isinya seluruh isi `profile.yaml`.
+
+Apply-nya tetap lo yang klik. Bot gak login atau submit lamaran sendiri, biar akun lo aman.
+
+---
+
 ## Mau lebih cepet lagi? Jalanin di laptop / VPS
 
 GitHub kadang ngeblokir atau ngelambatin run panjang. Buat kecepatan & stabilitas maksimal, jalanin

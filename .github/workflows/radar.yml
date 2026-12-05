@@ -42,6 +42,7 @@ jobs:
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          PROFILE_YAML: ${{ secrets.PROFILE_YAML }}   # opsional: skor + cover letter
         run: |
           git config user.name "loker-radar-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

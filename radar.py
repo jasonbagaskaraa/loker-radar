@@ -26,6 +26,7 @@ from pathlib import Path
 import requests
 import yaml
 
+import apply_helper
 import sources
 from sources import FETCHERS, Job, SourceError
 
@@ -268,8 +269,11 @@ def run_once(tg: Telegram | None, dry_run: bool = False) -> int:
         }
     state["last_run"] = {"at": now, "checked": ran, "matched_new": len(new)}
     if dry_run:
+        profile = apply_helper.load_profile()
         for j in new:
             print("\n" + format_job(j))
+            if profile:
+                print(apply_helper.format_helper(j, profile))
         return len(new)
 
     warnings = update_health(state, cfg, ran, errors)
@@ -294,6 +298,7 @@ def run_once(tg: Telegram | None, dry_run: bool = False) -> int:
         save_state(state)
         return len(new)
 
+    profile = apply_helper.load_profile()
     sent = 0
     try:
         for j in new:
@@ -301,12 +306,22 @@ def run_once(tg: Telegram | None, dry_run: bool = False) -> int:
                 tg.send(format_job(j))
             seen[j.key] = seen[dedupe_key(j)] = now
             sent += 1
+            if tg and profile:
+                send_helper(tg, j, profile)
         for w in warnings:
             if tg:
                 tg.send(w)
     finally:
         save_state(state)  # simpan walau di tengah jalan error, biar gak kirim dobel
     return sent
+
+
+def send_helper(tg: Telegram, job: Job, profile: dict) -> None:
+    """Pesan kedua: skor kecocokan + cover letter. Gagal di sini gak boleh ganggu notif utama."""
+    try:
+        tg.send(apply_helper.format_helper(job, profile))
+    except Exception as e:
+        log(f"gagal bikin/kirim cover letter: {type(e).__name__}: {e}")
 
 
 def make_telegram(session: requests.Session) -> Telegram:
