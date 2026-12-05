@@ -15,12 +15,13 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796495809.3824396,
-  "linkedin": 1796495330.15727
+  "kalibrr": 1796495929.97692,
+  "linkedin": 1796495929.97692
  },
  "last_run": {
-  "at": "2026-12-05T18:36:49.382418+00:00",
+  "at": "2026-12-05T18:38:49.976899+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -42,7 +43,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-05T18:36:49.382418+00:00",
+   "at": "2026-12-05T18:38:49.976899+00:00",
    "error": "",
    "fetched": 72,
    "sample_titles": [
@@ -54,15 +55,12 @@
    ]
   },
   "linkedin": {
-   "at": "2026-12-05T18:28:50.157251+00:00",
+   "at": "2026-12-05T18:38:49.976899+00:00",
    "error": "",
-   "fetched": 10,
+   "fetched": 2,
    "sample_titles": [
-    "Information Technology Intern",
     "DevSecOps Intern (Next Level Internship)",
-    "Test Engineer Intern",
-    "Contact Center Support Specialist with English, Japanese and Indonesia Languages",
-    "Onboarding Quality Intern (Next Level Internship)"
+    "Test Engineer Intern"
    ]
   }
  }
