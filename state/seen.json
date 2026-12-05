@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796510820.9195006,
-  "linkedin": 1796510341.004485
+  "kalibrr": 1796510940.7167203,
+  "linkedin": 1796510940.7167203
  },
  "last_run": {
-  "at": "2026-12-05T22:47:00.919489+00:00",
+  "at": "2026-12-05T22:49:00.716709+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -42,7 +43,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-05T22:47:00.919489+00:00",
+   "at": "2026-12-05T22:49:00.716709+00:00",
    "error": "",
    "fetched": 72,
    "sample_titles": [
@@ -54,12 +55,10 @@
    ]
   },
   "linkedin": {
-   "at": "2026-12-05T22:39:01.004473+00:00",
-   "error": "",
-   "fetched": 1,
-   "sample_titles": [
-    "PHP Developer"
-   ]
+   "at": "2026-12-05T22:49:00.716709+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "sample_titles": []
   }
  }
 }
