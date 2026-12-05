@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 1,
+   "fails": 0,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796511420.7517626,
-  "linkedin": 1796510940.7167203
+  "kalibrr": 1796511540.3377895,
+  "linkedin": 1796511540.3377895
  },
  "last_run": {
-  "at": "2026-12-05T22:57:00.751751+00:00",
+  "at": "2026-12-05T22:59:00.337777+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -42,22 +43,28 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-05T22:57:00.751751+00:00",
+   "at": "2026-12-05T22:59:00.337777+00:00",
    "error": "",
    "fetched": 72,
    "sample_titles": [
     "Recruitment Intern",
-    "Compliance Intern",
     "Designer Intern",
+    "Compliance Intern",
     "Accounting Intern",
-    "General Affairs Intern"
+    "Talent Acquisition Intern"
    ]
   },
   "linkedin": {
-   "at": "2026-12-05T22:49:00.716709+00:00",
-   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
-   "fetched": 0,
-   "sample_titles": []
+   "at": "2026-12-05T22:59:00.337777+00:00",
+   "error": "",
+   "fetched": 10,
+   "sample_titles": [
+    "Information Technology Intern",
+    "SEO Intern",
+    "Intern  - EquipmentTechnician",
+    "Intern  - Equipment Technician",
+    "Intern - Equipment Technician"
+   ]
   }
  }
 }
