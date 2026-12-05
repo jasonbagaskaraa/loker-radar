@@ -1,7 +1,7 @@
 {
  "health": {
   "jobstreet": {
-   "fails": 3,
+   "fails": 4,
    "warned": false
   },
   "kalibrr": {
@@ -15,8 +15,8 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_run": {
-  "at": "2026-12-04T21:40:33.120171+00:00",
-  "matched_new": 0,
+  "at": "2026-12-05T03:05:23.832167+00:00",
+  "matched_new": 1,
   "sample_titles": {
    "Kalibrr": [
     "Recruitment Intern",
@@ -28,9 +28,9 @@
    "LinkedIn": [
     "Software Engineer, Payment Products",
     "Software Engineer, Payment Rails",
-    "Backend Developer (.Net)",
     "Tax - Senior Full Stack Developer",
-    "Java Developer"
+    "Full Stack Engineer",
+    "Senior ServiceNow Developer Consultant"
    ]
   },
   "sources": {
@@ -44,15 +44,17 @@
    },
    "linkedin": {
     "error": "",
-    "fetched": 40
+    "fetched": 30
    }
   }
  },
  "seen": {
   "LinkedIn:4497373701": "2026-12-04T13:43:45.595516+00:00",
+  "LinkedIn:4497375634": "2026-12-05T03:05:23.832167+00:00",
   "LinkedIn:4497389523": "2026-12-04T13:43:45.595516+00:00",
   "LinkedIn:4497503850": "2026-12-04T13:43:45.595516+00:00",
   "x:goto financial data scientist intern kyc|goto group": "2026-12-04T13:43:45.595516+00:00",
+  "x:information technology intern|kyoraku blowmolding indonesia": "2026-12-05T03:05:23.832167+00:00",
   "x:software engineer intern|astrnt": "2026-12-04T13:43:45.595516+00:00",
   "x:tencent cloud ai native solution architecture intern 6 months indonesia|tencent": "2026-12-04T13:43:45.595516+00:00"
  }
