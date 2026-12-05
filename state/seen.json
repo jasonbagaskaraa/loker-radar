@@ -15,29 +15,34 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796488009.5463867,
-  "linkedin": 1796487529.5519125
+  "kalibrr": 1796488129.3771696,
+  "linkedin": 1796488129.3771696
  },
  "last_run": {
-  "at": "2026-12-05T16:26:49.546367+00:00",
+  "at": "2026-12-05T16:28:49.377148+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
-  "matched_new": 0
+  "matched_new": 2
  },
  "seen": {
+  "LinkedIn:4496146344": "2026-12-05T16:28:49.377148+00:00",
+  "LinkedIn:4496149223": "2026-12-05T16:28:49.377148+00:00",
   "LinkedIn:4497373701": "2026-12-04T13:43:45.595516+00:00",
   "LinkedIn:4497375634": "2026-12-05T03:05:23.832167+00:00",
   "LinkedIn:4497389523": "2026-12-04T13:43:45.595516+00:00",
   "LinkedIn:4497503850": "2026-12-04T13:43:45.595516+00:00",
+  "x:devsecops intern next level internship|mekari": "2026-12-05T16:28:49.377148+00:00",
   "x:goto financial data scientist intern kyc|goto group": "2026-12-04T13:43:45.595516+00:00",
   "x:information technology intern|kyoraku blowmolding indonesia": "2026-12-05T03:05:23.832167+00:00",
   "x:software engineer intern|astrnt": "2026-12-04T13:43:45.595516+00:00",
-  "x:tencent cloud ai native solution architecture intern 6 months indonesia|tencent": "2026-12-04T13:43:45.595516+00:00"
+  "x:tencent cloud ai native solution architecture intern 6 months indonesia|tencent": "2026-12-04T13:43:45.595516+00:00",
+  "x:test engineer intern|qwiik": "2026-12-05T16:28:49.377148+00:00"
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-05T16:26:49.546367+00:00",
+   "at": "2026-12-05T16:28:49.377148+00:00",
    "error": "",
    "fetched": 72,
    "sample_titles": [
@@ -49,12 +54,15 @@
    ]
   },
   "linkedin": {
-   "at": "2026-12-05T16:18:49.551893+00:00",
-   "error": "1 query gagal: HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
-   "fetched": 2,
+   "at": "2026-12-05T16:28:49.377148+00:00",
+   "error": "",
+   "fetched": 10,
    "sample_titles": [
+    "Information Technology Intern",
     "DevSecOps Intern (Next Level Internship)",
-    "Test Engineer Intern"
+    "Test Engineer Intern",
+    "Contact Center Support Specialist with English, Japanese and Indonesia Languages",
+    "IT Staff Perbankan"
    ]
   }
  }
