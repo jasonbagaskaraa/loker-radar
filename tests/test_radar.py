@@ -115,6 +115,9 @@ def flt():
     ("Senior Data Engineer Intern Lead", False),
     ("Internal Audit Data Officer", False),   # "Internal" bukan "intern"
     ("Magang Admin Gudang", False),
+    ("DevSecOps Intern (Next Level Internship)", True),
+    ("Test Engineer Intern", True),
+    ("Mechanical Engineer Intern", False),
 ])
 def test_filter(flt, title, ok):
     assert flt.match(Job("t", "1", title, "", "", "")) is ok
@@ -220,3 +223,18 @@ def test_min_interval_skips_source(monkeypatch):
     state["last_fetch"]["linkedin"] -= 600
     _, _, ran, _ = radar.fetch_all(cfg, None, state)
     assert "linkedin" in ran
+
+
+def test_linkedin_rotates_queries(monkeypatch):
+    seen = []
+    monkeypatch.setattr(sources, "_get", lambda s, url: seen.append(url) or type("R", (), {"text": ""})())
+    monkeypatch.setattr(sources, "_pause", lambda *a: None)
+    cfg = {"queries": ["a", "b", "c"], "queries_per_check": 1, "min_interval_seconds": 600}
+    got = set()
+    for t in range(3):
+        monkeypatch.setattr(sources.time, "time", lambda t=t: 600 * t + 5)
+        seen.clear()
+        sources.fetch_linkedin(None, cfg)
+        assert len(seen) == 1
+        got.add(seen[0].split("keywords=")[1][0])
+    assert got == {"a", "b", "c"}

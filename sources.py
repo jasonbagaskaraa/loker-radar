@@ -108,7 +108,14 @@ def parse_linkedin(html: str) -> list[Job]:
 def fetch_linkedin(session: requests.Session, cfg: dict) -> list[Job]:
     jobs: list[Job] = []
     errors = []
-    for q in cfg.get("queries", []):
+    queries = list(cfg.get("queries", []))
+    per_check = int(cfg.get("queries_per_check", 0) or len(queries) or 1)
+    if queries and per_check < len(queries):
+        # Gantian: tiap cek cuma sebagian query, berputar berdasarkan waktu.
+        slot = int(time.time() // max(60, int(cfg.get("min_interval_seconds", 600))))
+        start = (slot * per_check) % len(queries)
+        queries = (queries + queries)[start:start + per_check]
+    for q in queries:
         url = LINKEDIN_URL.format(
             kw=quote(q),
             loc=quote(cfg.get("location", "Indonesia")),

@@ -47,6 +47,20 @@ filters:
     - tech
     - cyber security
     - cybersecurity
+    - security
+    - devsecops
+    - sre
+    - site reliability
+    - infrastructure
+    - network
+    - automation
+    - test engineer
+    - testing
+    - tester
+    - software engineer
+    - informatika
+    - sistem informasi
+    - computer science
     # --- Data ---
     - data
     - machine learning
@@ -81,6 +95,8 @@ sources:
       - software intern
       - data intern
       - IT intern
+    # Tiap cek cuma jalanin sekian pencarian, gantian (biar gak kena 429).
+    queries_per_check: 1
     # Jeda antar pencarian (detik).
     pause_seconds: 6
     # Jangan cek LinkedIn lebih sering dari ini (detik), biar gak diblokir.
