@@ -15,12 +15,13 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796513820.528714,
-  "linkedin": 1796513340.9048781
+  "kalibrr": 1796513941.0259423,
+  "linkedin": 1796513941.0259423
  },
  "last_run": {
-  "at": "2026-12-05T23:37:00.528700+00:00",
+  "at": "2026-12-05T23:39:01.025922+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -42,27 +43,23 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-05T23:37:00.528700+00:00",
+   "at": "2026-12-05T23:39:01.025922+00:00",
    "error": "",
    "fetched": 72,
    "sample_titles": [
     "Recruitment Intern",
-    "Compliance Intern",
     "Designer Intern",
+    "Compliance Intern",
     "Accounting Intern",
-    "General Affairs Intern"
+    "Talent Acquisition Intern"
    ]
   },
   "linkedin": {
-   "at": "2026-12-05T23:29:00.904859+00:00",
+   "at": "2026-12-05T23:39:01.025922+00:00",
    "error": "",
-   "fetched": 10,
+   "fetched": 1,
    "sample_titles": [
-    "Information Technology Intern",
-    "SEO Intern",
-    "Intern  - EquipmentTechnician",
-    "Intern  - Equipment Technician",
-    "Intern - Equipment Technician"
+    "PHP Developer"
    ]
   }
  }
