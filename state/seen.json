@@ -15,12 +15,13 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796487410.0057445,
-  "linkedin": 1796486929.5928648
+  "kalibrr": 1796487529.5519125,
+  "linkedin": 1796487529.5519125
  },
  "last_run": {
-  "at": "2026-12-05T16:16:50.005724+00:00",
+  "at": "2026-12-05T16:18:49.551893+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0
@@ -37,27 +38,24 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-05T16:16:50.005724+00:00",
+   "at": "2026-12-05T16:18:49.551893+00:00",
    "error": "",
    "fetched": 72,
    "sample_titles": [
     "Recruitment Intern",
-    "Designer Intern",
     "Compliance Intern",
+    "Designer Intern",
     "Accounting Intern",
     "Talent Acquisition Intern"
    ]
   },
   "linkedin": {
-   "at": "2026-12-05T16:08:49.592842+00:00",
-   "error": "4 query gagal: HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
-   "fetched": 20,
+   "at": "2026-12-05T16:18:49.551893+00:00",
+   "error": "1 query gagal: HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 2,
    "sample_titles": [
-    "Information Technology Intern",
-    "Intern, Materials Operations",
-    "Marketing Communications Intern",
-    "Host Live Internship",
-    "Restaurants, Bars & Experiences Intern"
+    "DevSecOps Intern (Next Level Internship)",
+    "Test Engineer Intern"
    ]
   }
  }
