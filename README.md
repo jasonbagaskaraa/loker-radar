@@ -3,11 +3,14 @@
 Sistem yang otomatis nyariin **lowongan magang Software Engineering & Data di seluruh Indonesia**
 dan langsung ngirim notif ke **Telegram** begitu ada loker baru, biar lo bisa jadi pendaftar awal.
 
-**Sumber:** LinkedIn (sudah difilter level *Internship*), JobStreet, Kalibrr, plus (opsional)
-halaman karier perusahaan incaran lo (Greenhouse / Lever / Ashby).
+**Sumber:** LinkedIn, Kalibrr, plus (opsional) halaman karier perusahaan incaran lo
+(Greenhouse / Lever / Ashby). JobStreet juga ada, tapi dimatiin karena ngeblokir server
+GitHub. Nyalain lagi di `config.yaml` kalau radar dijalanin di laptop/VPS.
 
 **Cara kerjanya:**
-1. Tiap ±5 menit, GitHub Actions ngecek semua sumber secara paralel.
+1. GitHub Actions ngecek tiap 2 menit, 24 jam. Satu run jalan ±5¾ jam, terus otomatis
+   nyalain run berikutnya (ada jadwal cadangan tiap jam kalau rantainya putus).
+   Kalibrr dicek tiap 2 menit, LinkedIn tiap 10 menit biar gak diblokir.
 2. Loker disaring: judulnya harus magang/intern **dan** bidang SWE/Data (atur di `config.yaml`).
 3. Loker yang udah pernah dikirim dicatat di `state/seen.json`, jadi gak bakal dikirim dua kali.
    Loker yang sama dari dua situs juga cuma dikirim sekali.
@@ -45,16 +48,15 @@ Contoh notif:
 Run pertama ngirim pesan **"Loker Radar aktif!"** plus 5 contoh loker terbaru. Loker lama gak
 dikirim semua biar HP lo gak dibanjiri. Setelah itu, cuma loker **baru** yang dikirim.
 
-> **Public atau private?** Repo **public** gratis tanpa batas menit Actions. Token & chat ID tetap
-> aman di Secrets, tapi `config.yaml` dan daftar loker yang udah dikirim bisa dilihat orang.
-> Repo **private** cuma dapet 2.000 menit gratis per bulan. Cek tiap 5 menit makan ±8.600
-> menit, jadi kalau private, ganti cron di `.github/workflows/radar.yml` jadi `"*/30 * * * *"`.
+> **Harus public.** Repo public gratis tanpa batas menit Actions. Token & chat ID tetap aman di
+> Secrets. Repo private cuma dapet 2.000 menit gratis per bulan, sedangkan radar yang nyala
+> 24 jam makan ±43.000 menit.
 
 ---
 
 ## Mau lebih cepet lagi? Jalanin di laptop / VPS
 
-Jadwal GitHub kadang telat beberapa menit pas servernya sibuk. Buat kecepatan maksimal, jalanin
+GitHub kadang ngeblokir atau ngelambatin run panjang. Buat kecepatan & stabilitas maksimal, jalanin
 mode loop di komputer yang nyala terus. Contoh di bawah ngecek tiap 2 menit:
 
 ```bash

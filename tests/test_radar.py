@@ -144,7 +144,15 @@ class FakeTG:
 
 
 def test_end_to_end(tmp_path, monkeypatch):
+    import yaml
     monkeypatch.setattr(radar, "STATE_PATH", tmp_path / "seen.json")
+    cfg = yaml.safe_load(radar.CONFIG_PATH.read_text())
+    for name, scfg in cfg["sources"].items():
+        scfg.pop("min_interval_seconds", None)
+        scfg["enabled"] = True
+    cfg["sources"]["company_boards"]["boards"] = [{"platform": "lever", "name": "x"}]
+    (tmp_path / "config.yaml").write_text(yaml.safe_dump(cfg))
+    monkeypatch.setattr(radar, "CONFIG_PATH", tmp_path / "config.yaml")
     feed = {"jobs": [
         Job("LinkedIn", "1", "Software Engineer Intern", "Acme", "Jakarta", "u1"),
         Job("JobStreet", "9", "Finance Intern", "Acme", "Jakarta", "u9"),
@@ -196,3 +204,19 @@ def test_end_to_end(tmp_path, monkeypatch):
 
     state = json.loads((tmp_path / "seen.json").read_text())
     assert "LinkedIn:2" in state["seen"] and state["initialized"]
+
+
+def test_min_interval_skips_source(monkeypatch):
+    calls = []
+    monkeypatch.setattr(radar, "FETCHERS", {
+        "linkedin": lambda s, c: calls.append("li") or [],
+        "kalibrr": lambda s, c: calls.append("kb") or []})
+    cfg = {"sources": {"linkedin": {"min_interval_seconds": 600}, "kalibrr": {}}}
+    state = {}
+    _, _, ran, _ = radar.fetch_all(cfg, None, state)
+    assert sorted(ran) == ["kalibrr", "linkedin"]
+    _, _, ran, _ = radar.fetch_all(cfg, None, state)   # langsung cek lagi
+    assert ran == ["kalibrr"]                           # LinkedIn belum waktunya
+    state["last_fetch"]["linkedin"] -= 600
+    _, _, ran, _ = radar.fetch_all(cfg, None, state)
+    assert "linkedin" in ran

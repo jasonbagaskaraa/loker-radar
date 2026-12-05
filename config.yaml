@@ -83,12 +83,16 @@ sources:
       - machine learning
       - intern
       - magang
+    # Jangan cek LinkedIn lebih sering dari ini (detik), biar gak diblokir.
+    min_interval_seconds: 600
     # Cuma ambil loker yang diposting dalam X detik terakhir.
     # 86400 = 24 jam. Lebih kecil = lebih segar, tapi bisa kelewat.
     posted_within_seconds: 86400
 
   jobstreet:
-    enabled: true
+    # Dimatiin: JobStreet ngeblokir server GitHub (HTTP 403).
+    # Nyalain lagi kalau radar dijalanin di laptop/VPS.
+    enabled: false
     queries:
       - intern
       - magang

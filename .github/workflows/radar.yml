@@ -1,23 +1,33 @@
 name: Loker Radar
 
+# Cara kerja biar nyala 24 jam:
+# - Satu run ngecek loker tiap 2 menit selama ±5 jam 45 menit
+#   (batas GitHub: 1 job maksimal 6 jam).
+# - Pas mau selesai, run itu otomatis nyalain run berikutnya.
+# - Jadwal per jam di bawah cuma cadangan kalau rantainya putus.
+#   Kalau rantainya lagi jalan, run cadangan nunggu, gak dobel.
+
 on:
   schedule:
-    # Tiap 5 menit (paling sering yang diizinkan GitHub).
-    # Catatan: GitHub kadang telat beberapa menit saat server lagi sibuk.
-    - cron: "*/5 * * * *"
+    - cron: "17 * * * *"
   workflow_dispatch: {}   # tombol "Run workflow" buat jalanin manual
 
 permissions:
-  contents: write         # buat nyimpen state/seen.json (daftar loker yang udah dikirim)
+  contents: write         # nyimpen state/seen.json (daftar loker yang udah dikirim)
+  actions: write          # nyalain run berikutnya
 
 concurrency:
-  group: loker-radar      # jangan sampai 2 run jalan barengan -> notif dobel
+  group: loker-radar      # cuma 1 run aktif -> gak ada notif dobel
   cancel-in-progress: false
+
+env:
+  CHECK_EVERY_SECONDS: 120
+  RUN_FOR_SECONDS: 20700  # 5 jam 45 menit
 
 jobs:
   radar:
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    timeout-minutes: 358
     steps:
       - uses: actions/checkout@v5
 
@@ -28,22 +38,33 @@ jobs:
 
       - run: pip install -r requirements.txt
 
-      - name: Cek loker baru
+      - name: Cek loker terus-terusan
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-        run: python radar.py
-
-      - name: Simpan daftar loker yang udah dikirim
-        if: always()
         run: |
           git config user.name "loker-radar-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add state/seen.json
-          if git diff --cached --quiet; then
-            echo "Gak ada perubahan."
-          else
-            git commit -m "update seen [skip ci]"
-            git pull --rebase -X theirs || true
-            git push
-          fi
+          save_state() {
+            git add state/seen.json
+            git diff --cached --quiet && return 0
+            git commit -q -m "update seen [skip ci]"
+            for i in 1 2 3; do
+              git pull -q --rebase -X theirs && git push -q && return 0
+              sleep 5
+            done
+            echo "push state gagal, dicoba lagi putaran berikutnya"
+          }
+          end=$((SECONDS + RUN_FOR_SECONDS))
+          while [ $SECONDS -lt $end ]; do
+            start=$SECONDS
+            python radar.py || echo "radar error, lanjut"
+            save_state
+            sleep $(( CHECK_EVERY_SECONDS - (SECONDS - start) > 5 ? CHECK_EVERY_SECONDS - (SECONDS - start) : 5 ))
+          done
+
+      - name: Nyalain run berikutnya
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run radar.yml --ref "${{ github.ref_name }}"

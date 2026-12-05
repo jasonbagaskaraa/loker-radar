@@ -26,6 +26,7 @@ from pathlib import Path
 import requests
 import yaml
 
+import sources
 from sources import FETCHERS, Job, SourceError
 
 ROOT = Path(__file__).resolve().parent
@@ -155,7 +156,9 @@ def format_job(job: Job) -> str:
 
 
 # ------------------------------------------------------------------- radar
-def fetch_all(cfg: dict, session: requests.Session) -> tuple[list[Job], dict[str, str], list[str], dict[str, int]]:
+def fetch_all(
+    cfg: dict, session: requests.Session, state: dict | None = None
+) -> tuple[list[Job], dict[str, str], list[str], dict[str, int]]:
     enabled = {
         name: scfg
         for name, scfg in (cfg.get("sources") or {}).items()
@@ -164,6 +167,18 @@ def fetch_all(cfg: dict, session: requests.Session) -> tuple[list[Job], dict[str
     # company_boards tanpa board apa pun = gak usah dicek.
     if "company_boards" in enabled and not (enabled["company_boards"] or {}).get("boards"):
         enabled.pop("company_boards")
+
+    # Sumber yang punya min_interval_seconds dilewati kalau belum waktunya
+    # (biar gak dianggap spam / diblokir, mis. LinkedIn).
+    last = (state if state is not None else {}).setdefault("last_fetch", {})
+    now = time.time()
+    for name in list(enabled):
+        gap = int((enabled[name] or {}).get("min_interval_seconds", 0))
+        if gap and now - last.get(name, 0) < gap - 15:
+            enabled.pop(name)
+    for name in enabled:
+        last[name] = now
+    sources.PARTIAL_ERRORS.clear()
 
     jobs: list[Job] = []
     errors: dict[str, str] = {}
@@ -189,6 +204,11 @@ def fetch_all(cfg: dict, session: requests.Session) -> tuple[list[Job], dict[str
                 errors[name] = f"{type(e).__name__}: {e}"
                 log(f"{name}: ERROR - {type(e).__name__}: {e}")
     return jobs, errors, list(enabled), counts
+
+
+def _src_name(job: Job) -> str:
+    """'LinkedIn' -> 'linkedin', 'Lever/acme' -> 'company_boards'."""
+    return "company_boards" if "/" in job.source else job.source.lower()
 
 
 def update_health(state: dict, cfg: dict, enabled: list[str], errors: dict) -> list[str]:
@@ -222,7 +242,7 @@ def run_once(tg: Telegram | None, dry_run: bool = False) -> int:
     seen: dict = state.setdefault("seen", {})
     now = datetime.now(timezone.utc).isoformat()
 
-    jobs, errors, ran, counts = fetch_all(cfg, session)
+    jobs, errors, ran, counts = fetch_all(cfg, session, state)
     flt = JobFilter(cfg.get("filters") or {})
 
     new: list[Job] = []
@@ -238,21 +258,15 @@ def run_once(tg: Telegram | None, dry_run: bool = False) -> int:
 
     log(f"total {len(jobs)} loker, {len(new)} baru & cocok")
     # Ringkasan per sumber disimpan di state biar bisa dicek tanpa buka log.
-    state["last_run"] = {
-        "at": now,
-        "matched_new": len(new),
-        "sources": {
-            n: {
-                "fetched": counts.get(n, 0),
-                "error": errors.get(n, "")[:300],
-            }
-            for n in ran
-        },
-        "sample_titles": {
-            src: [j.title for j in jobs if j.source == src][:5]
-            for src in dict.fromkeys(j.source for j in jobs)
-        },
-    }
+    status = state.setdefault("source_status", {})
+    for n in ran:
+        status[n] = {
+            "at": now,
+            "fetched": counts.get(n, 0),
+            "error": (errors.get(n) or sources.PARTIAL_ERRORS.get(n, ""))[:300],
+            "sample_titles": [j.title for j in jobs if _src_name(j) == n][:5],
+        }
+    state["last_run"] = {"at": now, "checked": ran, "matched_new": len(new)}
     if dry_run:
         for j in new:
             print("\n" + format_job(j))

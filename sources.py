@@ -27,6 +27,11 @@ class SourceError(Exception):
     pass
 
 
+# Error sebagian per sumber (sebagian query gagal tapi sisanya berhasil).
+# Diisi fetcher, dibaca & dikosongkan radar.py tiap run.
+PARTIAL_ERRORS: dict[str, str] = {}
+
+
 @dataclass
 class Job:
     source: str
@@ -116,6 +121,8 @@ def fetch_linkedin(session: requests.Session, cfg: dict) -> list[Job]:
         _pause()
     if errors and not jobs:
         raise SourceError("; ".join(errors[:2]))
+    if errors:
+        PARTIAL_ERRORS["linkedin"] = f"{len(errors)} query gagal: {errors[0]}"
     return jobs
 
 
