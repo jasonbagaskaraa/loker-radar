@@ -1,7 +1,7 @@
 {
  "health": {
   "jobstreet": {
-   "fails": 4,
+   "fails": 5,
    "warned": false
   },
   "kalibrr": {
@@ -15,8 +15,8 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_run": {
-  "at": "2026-12-05T03:05:23.832167+00:00",
-  "matched_new": 1,
+  "at": "2026-12-05T11:47:11.537870+00:00",
+  "matched_new": 0,
   "sample_titles": {
    "Kalibrr": [
     "Recruitment Intern",
@@ -26,11 +26,11 @@
     "General Affairs Intern"
    ],
    "LinkedIn": [
-    "Software Engineer, Payment Products",
-    "Software Engineer, Payment Rails",
     "Tax - Senior Full Stack Developer",
-    "Full Stack Engineer",
-    "Senior ServiceNow Developer Consultant"
+    "Senior ServiceNow Developer Consultant",
+    "RPA & AI Developer Officer",
+    "Data Engineer (Software Asset Management)",
+    "Frontend Engineer (Contract Basis)"
    ]
   },
   "sources": {
@@ -44,7 +44,7 @@
    },
    "linkedin": {
     "error": "",
-    "fetched": 30
+    "fetched": 20
    }
   }
  },
