@@ -14,39 +14,17 @@
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
+ "last_fetch": {
+  "kalibrr": 1796486929.5928648,
+  "linkedin": 1796486929.5928648
+ },
  "last_run": {
-  "at": "2026-12-05T11:47:11.537870+00:00",
-  "matched_new": 0,
-  "sample_titles": {
-   "Kalibrr": [
-    "Recruitment Intern",
-    "Compliance Intern",
-    "Designer Intern",
-    "Accounting Intern",
-    "General Affairs Intern"
-   ],
-   "LinkedIn": [
-    "Tax - Senior Full Stack Developer",
-    "Senior ServiceNow Developer Consultant",
-    "RPA & AI Developer Officer",
-    "Data Engineer (Software Asset Management)",
-    "Frontend Engineer (Contract Basis)"
-   ]
-  },
-  "sources": {
-   "jobstreet": {
-    "error": "HTTP 403 dari https://id.jobstreet.com/api/jobsearch/v5/search?siteKey=ID-Main&sourcesystem=ho",
-    "fetched": 0
-   },
-   "kalibrr": {
-    "error": "",
-    "fetched": 71
-   },
-   "linkedin": {
-    "error": "",
-    "fetched": 20
-   }
-  }
+  "at": "2026-12-05T16:08:49.592842+00:00",
+  "checked": [
+   "linkedin",
+   "kalibrr"
+  ],
+  "matched_new": 0
  },
  "seen": {
   "LinkedIn:4497373701": "2026-12-04T13:43:45.595516+00:00",
@@ -57,5 +35,31 @@
   "x:information technology intern|kyoraku blowmolding indonesia": "2026-12-05T03:05:23.832167+00:00",
   "x:software engineer intern|astrnt": "2026-12-04T13:43:45.595516+00:00",
   "x:tencent cloud ai native solution architecture intern 6 months indonesia|tencent": "2026-12-04T13:43:45.595516+00:00"
+ },
+ "source_status": {
+  "kalibrr": {
+   "at": "2026-12-05T16:08:49.592842+00:00",
+   "error": "",
+   "fetched": 72,
+   "sample_titles": [
+    "Recruitment Intern",
+    "Designer Intern",
+    "Compliance Intern",
+    "Accounting Intern",
+    "Talent Acquisition Intern"
+   ]
+  },
+  "linkedin": {
+   "at": "2026-12-05T16:08:49.592842+00:00",
+   "error": "4 query gagal: HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 20,
+   "sample_titles": [
+    "Information Technology Intern",
+    "Intern, Materials Operations",
+    "Marketing Communications Intern",
+    "Host Live Internship",
+    "Restaurants, Bars & Experiences Intern"
+   ]
+  }
  }
 }
