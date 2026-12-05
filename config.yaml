@@ -76,13 +76,13 @@ sources:
     enabled: true
     location: Indonesia
     # Pencarian di LinkedIn, sudah difilter level "Internship".
+    # Sedikit pencarian aja: LinkedIn cepet ngebatesin (HTTP 429).
     queries:
-      - software engineer
-      - developer
-      - data
-      - machine learning
-      - intern
-      - magang
+      - software intern
+      - data intern
+      - IT intern
+    # Jeda antar pencarian (detik).
+    pause_seconds: 6
     # Jangan cek LinkedIn lebih sering dari ini (detik), biar gak diblokir.
     min_interval_seconds: 600
     # Cuma ambil loker yang diposting dalam X detik terakhir.

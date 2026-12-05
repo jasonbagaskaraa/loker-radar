@@ -58,9 +58,9 @@ def _get(session: requests.Session, url: str, **kw) -> requests.Response:
     return r
 
 
-def _pause():
-    # Jeda kecil antar request biar sopan & gak kena rate limit.
-    time.sleep(random.uniform(0.8, 1.8))
+def _pause(seconds: float = 1.0):
+    # Jeda antar request biar sopan & gak kena rate limit.
+    time.sleep(random.uniform(seconds * 0.8, seconds * 1.6))
 
 
 def _slug(text: str) -> str:
@@ -118,7 +118,9 @@ def fetch_linkedin(session: requests.Session, cfg: dict) -> list[Job]:
             jobs += parse_linkedin(_get(session, url).text)
         except SourceError as e:
             errors.append(str(e))
-        _pause()
+            if "HTTP 429" in str(e):
+                break  # lagi dibatesin: berhenti, coba lagi di cek berikutnya
+        _pause(float(cfg.get("pause_seconds", 1)))
     if errors and not jobs:
         raise SourceError("; ".join(errors[:2]))
     if errors:
