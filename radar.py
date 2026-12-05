@@ -267,7 +267,13 @@ def run_once(tg: Telegram | None, dry_run: bool = False) -> int:
             "error": (errors.get(n) or sources.PARTIAL_ERRORS.get(n, ""))[:300],
             "sample_titles": [j.title for j in jobs if _src_name(j) == n][:5],
         }
-    state["last_run"] = {"at": now, "checked": ran, "matched_new": len(new)}
+    state["last_run"] = {
+        "at": now,
+        "checked": ran,
+        "matched_new": len(new),
+        # Cuma true/false (isi profil gak ditulis), buat ngecek Secret PROFILE_YAML kebaca.
+        "profile_loaded": apply_helper.load_profile() is not None,
+    }
     if dry_run:
         profile = apply_helper.load_profile()
         for j in new:
