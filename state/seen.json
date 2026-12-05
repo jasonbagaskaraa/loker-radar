@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796494009.4312947,
-  "linkedin": 1796493529.2782211
+  "kalibrr": 1796494129.6548283,
+  "linkedin": 1796494129.6548283
  },
  "last_run": {
-  "at": "2026-12-05T18:06:49.431272+00:00",
+  "at": "2026-12-05T18:08:49.654807+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -42,7 +43,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-05T18:06:49.431272+00:00",
+   "at": "2026-12-05T18:08:49.654807+00:00",
    "error": "",
    "fetched": 72,
    "sample_titles": [
@@ -54,16 +55,10 @@
    ]
   },
   "linkedin": {
-   "at": "2026-12-05T17:58:49.278201+00:00",
-   "error": "",
-   "fetched": 10,
-   "sample_titles": [
-    "Information Technology Intern",
-    "DevSecOps Intern (Next Level Internship)",
-    "Test Engineer Intern",
-    "Contact Center Support Specialist with English, Japanese and Indonesia Languages",
-    "Onboarding Quality Intern (Next Level Internship)"
-   ]
+   "at": "2026-12-05T18:08:49.654807+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "sample_titles": []
   }
  }
 }
