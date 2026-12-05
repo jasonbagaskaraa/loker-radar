@@ -15,12 +15,13 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796496409.586994,
-  "linkedin": 1796495929.97692
+  "kalibrr": 1796496530.145735,
+  "linkedin": 1796496530.145735
  },
  "last_run": {
-  "at": "2026-12-05T18:46:49.586973+00:00",
+  "at": "2026-12-05T18:48:50.145714+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -42,7 +43,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-05T18:46:49.586973+00:00",
+   "at": "2026-12-05T18:48:50.145714+00:00",
    "error": "",
    "fetched": 72,
    "sample_titles": [
@@ -54,12 +55,14 @@
    ]
   },
   "linkedin": {
-   "at": "2026-12-05T18:38:49.976899+00:00",
+   "at": "2026-12-05T18:48:50.145714+00:00",
    "error": "",
-   "fetched": 2,
+   "fetched": 4,
    "sample_titles": [
-    "DevSecOps Intern (Next Level Internship)",
-    "Test Engineer Intern"
+    "Onboarding Quality Intern (Next Level Internship)",
+    "Account Manager Intern",
+    "People Development Intern",
+    "SEO Intern"
    ]
   }
  }
