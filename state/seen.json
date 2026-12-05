@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 1,
+   "fails": 2,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796494610.056746,
-  "linkedin": 1796494129.6548283
+  "kalibrr": 1796494729.6133547,
+  "linkedin": 1796494729.6133547
  },
  "last_run": {
-  "at": "2026-12-05T18:16:50.056725+00:00",
+  "at": "2026-12-05T18:18:49.613334+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -42,19 +43,19 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-05T18:16:50.056725+00:00",
+   "at": "2026-12-05T18:18:49.613334+00:00",
    "error": "",
    "fetched": 72,
    "sample_titles": [
     "Recruitment Intern",
-    "Designer Intern",
     "Compliance Intern",
+    "Designer Intern",
     "Accounting Intern",
     "Talent Acquisition Intern"
    ]
   },
   "linkedin": {
-   "at": "2026-12-05T18:08:49.654807+00:00",
+   "at": "2026-12-05T18:18:49.613334+00:00",
    "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
    "fetched": 0,
    "sample_titles": []
