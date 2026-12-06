@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796581065.9303539,
-  "linkedin": 1796580586.1688673
+  "kalibrr": 1796581185.555508,
+  "linkedin": 1796581185.555508
  },
  "last_run": {
-  "at": "2026-12-06T18:17:45.930333+00:00",
+  "at": "2026-12-06T18:19:45.555492+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -58,7 +59,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-06T18:17:45.930333+00:00",
+   "at": "2026-12-06T18:19:45.555492+00:00",
    "error": "",
    "fetched": 265,
    "newest_posted": "2026-12-05T16:00:19.722855+00:00",
@@ -70,18 +71,16 @@
     "Accounting Intern",
     "General Affairs Intern"
    ],
-   "unique_ids": 252
+   "unique_ids": 225
   },
   "linkedin": {
-   "at": "2026-12-06T18:09:46.168846+00:00",
-   "error": "",
-   "fetched": 1,
-   "newest_posted": "2026-12-06",
-   "oldest_posted": "2026-12-06",
-   "sample_titles": [
-    "Software Engineer & Developer (Junior)"
-   ],
-   "unique_ids": 1
+   "at": "2026-12-06T18:19:45.555492+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
