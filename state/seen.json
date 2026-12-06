@@ -15,12 +15,13 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796596077.0150695,
-  "linkedin": 1796595596.352183
+  "kalibrr": 1796596196.3335254,
+  "linkedin": 1796596196.3335254
  },
  "last_run": {
-  "at": "2026-12-06T22:27:57.015048+00:00",
+  "at": "2026-12-06T22:29:56.333506+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -58,7 +59,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-06T22:27:57.015048+00:00",
+   "at": "2026-12-06T22:29:56.333506+00:00",
    "error": "",
    "fetched": 265,
    "newest_posted": "2026-12-05T16:00:19.722855+00:00",
@@ -73,14 +74,14 @@
    "unique_ids": 262
   },
   "linkedin": {
-   "at": "2026-12-06T22:19:56.352163+00:00",
+   "at": "2026-12-06T22:29:56.333506+00:00",
    "error": "",
    "fetched": 2,
    "newest_posted": "2026-12-06",
    "oldest_posted": "2026-12-06",
    "sample_titles": [
-    "Accounting Internship",
-    "Package Intern"
+    "Fullstack Developer",
+    "Intern - Equipment Technician"
    ],
    "unique_ids": 2
   }
