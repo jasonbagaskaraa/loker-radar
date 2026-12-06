@@ -15,12 +15,13 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796555850.0766726,
-  "linkedin": 1796555369.5847652
+  "kalibrr": 1796555970.1711931,
+  "linkedin": 1796555970.1711931
  },
  "last_run": {
-  "at": "2026-12-06T11:17:30.076657+00:00",
+  "at": "2026-12-06T11:19:30.171172+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -32,7 +33,7 @@
   "kalibrr:intern": {
    "count": 244,
    "n": 244,
-   "newest": "2026-12-04T10:53:02.854006+00:00",
+   "newest": "2026-12-04T11:19:54.925663+00:00",
    "pages": 5
   },
   "kalibrr:magang": {
@@ -58,11 +59,11 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-06T11:17:30.076657+00:00",
+   "at": "2026-12-06T11:19:30.171172+00:00",
    "error": "",
    "fetched": 266,
    "newest_posted": "2026-12-05T16:00:19.722855+00:00",
-   "oldest_posted": "2026-02-20T02:33:25.418814+00:00",
+   "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
    "sample_titles": [
     "Recruitment Intern",
     "Designer Intern",
@@ -70,18 +71,20 @@
     "Accounting Intern",
     "Talent Acquisition Intern"
    ],
-   "unique_ids": 231
+   "unique_ids": 263
   },
   "linkedin": {
-   "at": "2026-12-06T11:09:29.584749+00:00",
+   "at": "2026-12-06T11:19:30.171172+00:00",
    "error": "",
-   "fetched": 1,
+   "fetched": 3,
    "newest_posted": "2026-12-06",
-   "oldest_posted": "2026-12-06",
+   "oldest_posted": "2026-12-05",
    "sample_titles": [
-    "Software Engineer & Developer (Junior)"
+    "Accounting Internship",
+    "Package Intern",
+    "SEO Intern"
    ],
-   "unique_ids": 1
+   "unique_ids": 3
   }
  }
 }
