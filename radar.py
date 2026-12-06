@@ -271,8 +271,10 @@ def run_once(tg: Telegram | None, dry_run: bool = False) -> int:
     batch_keys: set[str] = set()
     stale = 0
     max_age_days = float((cfg.get("filters") or {}).get("max_age_days", 3))
+    rejected: list[str] = []
     for job in jobs:
         if not flt.match(job):
+            rejected.append(job.title)
             continue
         keys = {job.key, dedupe_key(job)}
         if keys & batch_keys or any(k in seen for k in keys):
@@ -305,6 +307,9 @@ def run_once(tg: Telegram | None, dry_run: bool = False) -> int:
         "checked": ran,
         "matched_new": len(new),
         "skipped_old": stale,
+        "passed_filter": len(jobs) - len(rejected),
+        # Contoh judul yang dibuang filter, buat ngecek filter gak kekencengan.
+        "rejected_sample": sorted(set(rejected))[:200],
         # Cuma true/false (isi profil gak ditulis), buat ngecek Secret PROFILE_YAML kebaca.
         "profile_loaded": apply_helper.load_profile() is not None,
     }
