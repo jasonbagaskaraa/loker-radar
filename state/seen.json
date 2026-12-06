@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796593076.2387354,
-  "linkedin": 1796592596.2871783
+  "kalibrr": 1796593196.4809341,
+  "linkedin": 1796593196.4809341
  },
  "last_run": {
-  "at": "2026-12-06T21:37:56.238715+00:00",
+  "at": "2026-12-06T21:39:56.480914+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -58,7 +59,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-06T21:37:56.238715+00:00",
+   "at": "2026-12-06T21:39:56.480914+00:00",
    "error": "",
    "fetched": 265,
    "newest_posted": "2026-12-05T16:00:19.722855+00:00",
@@ -70,19 +71,16 @@
     "Accounting Intern",
     "General Affairs Intern"
    ],
-   "unique_ids": 223
+   "unique_ids": 233
   },
   "linkedin": {
-   "at": "2026-12-06T21:29:56.287157+00:00",
-   "error": "",
-   "fetched": 2,
-   "newest_posted": "2026-12-06",
-   "oldest_posted": "2026-12-06",
-   "sample_titles": [
-    "Fullstack Developer",
-    "Intern - Equipment Technician"
-   ],
-   "unique_ids": 2
+   "at": "2026-12-06T21:39:56.480914+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
