@@ -15,16 +15,48 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796541311.6909802,
+  "kalibrr": 1796541431.2318232,
   "linkedin": 1796540951.2652392
  },
  "last_run": {
-  "at": "2026-12-06T07:15:11.690963+00:00",
+  "at": "2026-12-06T07:17:11.231805+00:00",
   "checked": [
    "kalibrr"
   ],
   "matched_new": 0,
   "profile_loaded": true
+ },
+ "query_diag": {
+  "kalibrr:intern": {
+   "first": "2026-11-26T05:10:05.349643+00:00",
+   "keys": [
+    "correction_text_search",
+    "count",
+    "from_alternative",
+    "from_correction",
+    "jobs",
+    "search_text"
+   ],
+   "last": "2026-10-21T06:33:47.728729+00:00",
+   "n": 50,
+   "sorted_newest_first": false,
+   "total": null
+  },
+  "kalibrr:magang": {
+   "first": "2026-11-19T01:26:26.414362+00:00",
+   "keys": [
+    "correction_text_search",
+    "count",
+    "from_alternative",
+    "from_correction",
+    "jobs",
+    "search_text"
+   ],
+   "last": "2026-11-10T05:40:52.726647+00:00",
+   "n": 22,
+   "sorted_newest_first": false,
+   "total": null
+  }
  },
  "seen": {
   "LinkedIn:4496146344": "2026-12-05T16:28:49.377148+00:00",
@@ -42,15 +74,15 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-06T07:15:11.690963+00:00",
+   "at": "2026-12-06T07:17:11.231805+00:00",
    "error": "",
    "fetched": 72,
    "newest_posted": "2026-12-05T16:00:19.722855+00:00",
    "oldest_posted": "2026-04-02T05:02:44.055030+00:00",
    "sample_titles": [
     "Recruitment Intern",
-    "Compliance Intern",
     "Designer Intern",
+    "Compliance Intern",
     "Accounting Intern",
     "Talent Acquisition Intern"
    ],
