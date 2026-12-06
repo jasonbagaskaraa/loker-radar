@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 1,
+   "fails": 0,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796582865.4951541,
-  "linkedin": 1796582385.6826136
+  "kalibrr": 1796582986.165523,
+  "linkedin": 1796582986.165523
  },
  "last_run": {
-  "at": "2026-12-06T18:47:45.495135+00:00",
+  "at": "2026-12-06T18:49:46.165509+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -58,7 +59,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-06T18:47:45.495135+00:00",
+   "at": "2026-12-06T18:49:46.165509+00:00",
    "error": "",
    "fetched": 265,
    "newest_posted": "2026-12-05T16:00:19.722855+00:00",
@@ -70,16 +71,19 @@
     "Accounting Intern",
     "General Affairs Intern"
    ],
-   "unique_ids": 262
+   "unique_ids": 252
   },
   "linkedin": {
-   "at": "2026-12-06T18:39:45.682593+00:00",
-   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "at": "2026-12-06T18:49:46.165509+00:00",
+   "error": "",
+   "fetched": 2,
+   "newest_posted": "2026-12-06",
+   "oldest_posted": "2026-12-06",
+   "sample_titles": [
+    "Accounting Internship",
+    "Package Intern"
+   ],
+   "unique_ids": 2
   }
  }
 }
