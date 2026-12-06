@@ -15,12 +15,13 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796584665.548707,
-  "linkedin": 1796584186.1602175
+  "kalibrr": 1796584786.0608761,
+  "linkedin": 1796584786.0608761
  },
  "last_run": {
-  "at": "2026-12-06T19:17:45.548685+00:00",
+  "at": "2026-12-06T19:19:46.060859+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -58,7 +59,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-06T19:17:45.548685+00:00",
+   "at": "2026-12-06T19:19:46.060859+00:00",
    "error": "",
    "fetched": 265,
    "newest_posted": "2026-12-05T16:00:19.722855+00:00",
@@ -70,18 +71,19 @@
     "Accounting Intern",
     "General Affairs Intern"
    ],
-   "unique_ids": 262
+   "unique_ids": 225
   },
   "linkedin": {
-   "at": "2026-12-06T19:09:46.160196+00:00",
+   "at": "2026-12-06T19:19:46.060859+00:00",
    "error": "",
-   "fetched": 1,
+   "fetched": 2,
    "newest_posted": "2026-12-06",
    "oldest_posted": "2026-12-06",
    "sample_titles": [
-    "Software Engineer & Developer (Junior)"
+    "Accounting Internship",
+    "Package Intern"
    ],
-   "unique_ids": 1
+   "unique_ids": 2
   }
  }
 }
