@@ -15,12 +15,13 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796522820.8060272,
-  "linkedin": 1796522340.149035
+  "kalibrr": 1796522940.3854682,
+  "linkedin": 1796522940.3854682
  },
  "last_run": {
-  "at": "2026-12-06T02:07:00.806014+00:00",
+  "at": "2026-12-06T02:09:00.385458+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -42,7 +43,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-06T02:07:00.806014+00:00",
+   "at": "2026-12-06T02:09:00.385458+00:00",
    "error": "",
    "fetched": 72,
    "sample_titles": [
@@ -54,16 +55,10 @@
    ]
   },
   "linkedin": {
-   "at": "2026-12-06T01:59:00.149023+00:00",
+   "at": "2026-12-06T02:09:00.385458+00:00",
    "error": "",
-   "fetched": 10,
-   "sample_titles": [
-    "SEO Intern",
-    "Intern  - EquipmentTechnician",
-    "Intern  - Equipment Technician",
-    "Intern - Equipment Technician",
-    "Intern - Equipment Technician"
-   ]
+   "fetched": 0,
+   "sample_titles": []
   }
  }
 }
