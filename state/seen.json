@@ -15,12 +15,13 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796541431.2318232,
-  "linkedin": 1796540951.2652392
+  "kalibrr": 1796541551.9363492,
+  "linkedin": 1796541551.9363492
  },
  "last_run": {
-  "at": "2026-12-06T07:17:11.231805+00:00",
+  "at": "2026-12-06T07:19:11.936333+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -37,7 +38,7 @@
     "jobs",
     "search_text"
    ],
-   "last": "2026-10-21T06:33:47.728729+00:00",
+   "last": "2026-10-22T08:26:27.365434+00:00",
    "n": 50,
    "sorted_newest_first": false,
    "total": null
@@ -74,27 +75,31 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-06T07:17:11.231805+00:00",
+   "at": "2026-12-06T07:19:11.936333+00:00",
    "error": "",
    "fetched": 72,
    "newest_posted": "2026-12-05T16:00:19.722855+00:00",
    "oldest_posted": "2026-04-02T05:02:44.055030+00:00",
    "sample_titles": [
     "Recruitment Intern",
-    "Designer Intern",
     "Compliance Intern",
+    "Designer Intern",
     "Accounting Intern",
     "Talent Acquisition Intern"
    ],
    "unique_ids": 69
   },
   "linkedin": {
-   "at": "2026-12-06T07:09:11.265222+00:00",
+   "at": "2026-12-06T07:19:11.936333+00:00",
    "error": "",
-   "fetched": 0,
-   "newest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "fetched": 2,
+   "newest_posted": "2026-12-06",
+   "oldest_posted": "2026-12-05",
+   "sample_titles": [
+    "Accounting Internship",
+    "SEO Intern"
+   ],
+   "unique_ids": 2
   }
  }
 }
