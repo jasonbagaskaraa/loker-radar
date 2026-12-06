@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 2,
+   "fails": 3,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796554049.7091475,
-  "linkedin": 1796553569.6156144
+  "kalibrr": 1796554169.7918448,
+  "linkedin": 1796554169.7918448
  },
  "last_run": {
-  "at": "2026-12-06T10:47:29.709130+00:00",
+  "at": "2026-12-06T10:49:29.791826+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -58,7 +59,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-06T10:47:29.709130+00:00",
+   "at": "2026-12-06T10:49:29.791826+00:00",
    "error": "",
    "fetched": 266,
    "newest_posted": "2026-12-05T16:00:19.722855+00:00",
@@ -70,10 +71,10 @@
     "Accounting Intern",
     "General Affairs Intern"
    ],
-   "unique_ids": 253
+   "unique_ids": 222
   },
   "linkedin": {
-   "at": "2026-12-06T10:39:29.615599+00:00",
+   "at": "2026-12-06T10:49:29.791826+00:00",
    "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
    "fetched": 0,
    "newest_posted": "",
