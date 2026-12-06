@@ -15,11 +15,11 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796531592.1030216,
+  "kalibrr": 1796531711.6578426,
   "linkedin": 1796531351.9438112
  },
  "last_run": {
-  "at": "2026-12-06T04:33:12.103003+00:00",
+  "at": "2026-12-06T04:35:11.657826+00:00",
   "checked": [
    "kalibrr"
   ],
@@ -42,13 +42,13 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-06T04:33:12.103003+00:00",
+   "at": "2026-12-06T04:35:11.657826+00:00",
    "error": "",
    "fetched": 72,
    "sample_titles": [
     "Recruitment Intern",
-    "Compliance Intern",
     "Designer Intern",
+    "Compliance Intern",
     "Accounting Intern",
     "Talent Acquisition Intern"
    ]
