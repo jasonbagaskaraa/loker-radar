@@ -5,7 +5,7 @@
    "warned": false
   },
   "kalibrr": {
-   "fails": 1,
+   "fails": 0,
    "warned": false
   },
   "linkedin": {
@@ -15,12 +15,13 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796535432.01316,
-  "linkedin": 1796534952.109719
+  "kalibrr": 1796535551.968621,
+  "linkedin": 1796535551.968621
  },
  "last_run": {
-  "at": "2026-12-06T05:37:12.013144+00:00",
+  "at": "2026-12-06T05:39:11.968604+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -42,22 +43,22 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-06T05:37:12.013144+00:00",
-   "error": "HTTP 503 dari https://www.kalibrr.com/kjs/job_board/search?limit=50&offset=0&text=intern&count",
-   "fetched": 0,
-   "sample_titles": []
+   "at": "2026-12-06T05:39:11.968604+00:00",
+   "error": "",
+   "fetched": 72,
+   "sample_titles": [
+    "Recruitment Intern",
+    "Designer Intern",
+    "Compliance Intern",
+    "Accounting Intern",
+    "Talent Acquisition Intern"
+   ]
   },
   "linkedin": {
-   "at": "2026-12-06T05:29:12.109701+00:00",
+   "at": "2026-12-06T05:39:11.968604+00:00",
    "error": "",
-   "fetched": 10,
-   "sample_titles": [
-    "SEO Intern",
-    "Intern  - EquipmentTechnician",
-    "Intern  - Equipment Technician",
-    "Intern - Equipment Technician",
-    "Intern - Equipment Technician"
-   ]
+   "fetched": 0,
+   "sample_titles": []
   }
  }
 }
