@@ -238,3 +238,36 @@ def test_linkedin_rotates_queries(monkeypatch):
         assert len(seen) == 1
         got.add(seen[0].split("keywords=")[1][0])
     assert got == {"a", "b", "c"}
+
+
+def test_kalibrr_paginates(monkeypatch):
+    def page(offset, n):
+        return {"count": 120, "jobs": [{"id": offset + i, "name": f"Intern {offset + i}"} for i in range(n)]}
+
+    pages = {0: page(0, 50), 50: page(50, 50), 100: page(100, 20)}
+    urls = []
+
+    class R:
+        def __init__(self, d): self.d = d
+        def json(self): return self.d
+
+    def fake_get(session, url):
+        urls.append(url)
+        off = int(url.split("offset=")[1].split("&")[0])
+        return R(pages[off])
+
+    monkeypatch.setattr(sources, "_get", fake_get)
+    monkeypatch.setattr(sources, "_pause", lambda *a: None)
+    jobs = sources.fetch_kalibrr(None, {"queries": ["intern"]})
+    assert len(jobs) == 120 and len(urls) == 3
+    assert sources.QUERY_DIAG["kalibrr:intern"]["pages"] == 3
+
+
+def test_is_stale():
+    from datetime import datetime, timedelta, timezone
+    old = (datetime.now(timezone.utc) - timedelta(days=10)).isoformat()
+    fresh = (datetime.now(timezone.utc) - timedelta(hours=5)).isoformat()
+    mk = lambda p: Job("x", "1", "Data Intern", "", "", "", p)
+    assert radar.is_stale(mk(old), 3) and not radar.is_stale(mk(fresh), 3)
+    assert not radar.is_stale(mk(""), 3)          # tanpa tanggal: tetap dikirim
+    assert not radar.is_stale(mk(old), 0)          # 0 = fitur mati

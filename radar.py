@@ -72,6 +72,26 @@ class JobFilter:
         return True
 
 
+def parse_posted(posted: str) -> datetime | None:
+    if not posted:
+        return None
+    try:
+        if posted.isdigit():  # epoch ms (Lever)
+            return datetime.fromtimestamp(int(posted) / 1000, timezone.utc)
+        dt = datetime.fromisoformat(posted.replace("Z", "+00:00"))
+        return dt if dt.tzinfo else dt.replace(tzinfo=WIB)
+    except ValueError:
+        return None
+
+
+def is_stale(job: Job, max_age_days: float) -> bool:
+    """True kalau loker diposting lebih lama dari max_age_days. Tanpa tanggal = dianggap baru."""
+    dt = parse_posted(job.posted)
+    if not dt or max_age_days <= 0:
+        return False
+    return datetime.now(timezone.utc) - dt > timedelta(days=max_age_days)
+
+
 def dedupe_key(job: Job) -> str:
     """Kunci lintas-sumber: loker yang sama di LinkedIn & JobStreet cuma dikirim sekali."""
     title = re.sub(r"[^a-z0-9]+", " ", _norm(job.title)).strip()
@@ -249,6 +269,8 @@ def run_once(tg: Telegram | None, dry_run: bool = False) -> int:
 
     new: list[Job] = []
     batch_keys: set[str] = set()
+    stale = 0
+    max_age_days = float((cfg.get("filters") or {}).get("max_age_days", 3))
     for job in jobs:
         if not flt.match(job):
             continue
@@ -256,9 +278,14 @@ def run_once(tg: Telegram | None, dry_run: bool = False) -> int:
         if keys & batch_keys or any(k in seen for k in keys):
             continue
         batch_keys |= keys
+        if is_stale(job, max_age_days):
+            # Loker lama yang baru ketemu (mis. dari halaman lain): catat aja, jangan dikirim.
+            seen[job.key] = seen[dedupe_key(job)] = now
+            stale += 1
+            continue
         new.append(job)
 
-    log(f"total {len(jobs)} loker, {len(new)} baru & cocok")
+    log(f"total {len(jobs)} loker, {len(new)} baru & cocok, {stale} lama dilewati")
     # Ringkasan per sumber disimpan di state biar bisa dicek tanpa buka log.
     status = state.setdefault("source_status", {})
     for n in ran:
@@ -277,6 +304,7 @@ def run_once(tg: Telegram | None, dry_run: bool = False) -> int:
         "at": now,
         "checked": ran,
         "matched_new": len(new),
+        "skipped_old": stale,
         # Cuma true/false (isi profil gak ditulis), buat ngecek Secret PROFILE_YAML kebaca.
         "profile_loaded": apply_helper.load_profile() is not None,
     }

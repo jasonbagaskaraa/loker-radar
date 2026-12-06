@@ -71,6 +71,10 @@ filters:
     - bi
     - analytics
 
+  # Loker yang diposting lebih dari sekian hari lalu gak dikirim (cuma dicatat).
+  # Biar gak kebanjiran loker lama. 0 = matiin.
+  max_age_days: 3
+
   # Kalau judul mengandung salah satu kata ini, loker DIBUANG.
   exclude_any:
     - senior

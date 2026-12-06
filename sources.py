@@ -190,7 +190,7 @@ def fetch_jobstreet(session: requests.Session, cfg: dict) -> list[Job]:
 # ------------------------------------------------------------------- Kalibrr
 KALIBRR_URL = (
     "https://www.kalibrr.com/kjs/job_board/search"
-    "?limit=50&offset=0&text={kw}&country=Indonesia&sort=Freshness"
+    "?limit={limit}&offset={offset}&text={kw}&country=Indonesia&sort=Freshness"
 )
 
 
@@ -234,25 +234,34 @@ def _html_text(*parts) -> str:
 
 
 def fetch_kalibrr(session: requests.Session, cfg: dict) -> list[Job]:
+    # Kalibrr gak ngurutin dari yang terbaru, jadi semua halaman diambil
+    # biar loker yang baru tayang gak kelewat.
+    limit = 50
+    max_pages = int(cfg.get("max_pages", 10))
     jobs: list[Job] = []
     for q in cfg.get("queries", []):
-        r = _get(session, KALIBRR_URL.format(kw=quote(q)))
-        try:
-            data = r.json()
-        except ValueError as e:
-            raise SourceError("Kalibrr gak balikin JSON") from e
-        got = parse_kalibrr(data)
-        dates = [j.posted for j in got if j.posted]
+        got: list[Job] = []
+        total = None
+        for page in range(max_pages):
+            r = _get(session, KALIBRR_URL.format(kw=quote(q), limit=limit, offset=page * limit))
+            try:
+                data = r.json()
+            except ValueError as e:
+                raise SourceError("Kalibrr gak balikin JSON") from e
+            batch = parse_kalibrr(data)
+            got += batch
+            total = data.get("count") if isinstance(data, dict) else None
+            _pause()
+            if len(batch) < limit or (isinstance(total, int) and len(got) >= total):
+                break
+        dates = sorted(j.posted for j in got if j.posted)
         QUERY_DIAG[f"kalibrr:{q}"] = {
             "n": len(got),
-            "total": data.get("total_count") if isinstance(data, dict) else None,
-            "first": dates[0] if dates else "",
-            "last": dates[-1] if dates else "",
-            "sorted_newest_first": dates == sorted(dates, reverse=True),
-            "keys": sorted(data.keys())[:15] if isinstance(data, dict) else [],
+            "count": total,
+            "pages": page + 1,
+            "newest": dates[-1] if dates else "",
         }
         jobs += got
-        _pause()
     return jobs
 
 
