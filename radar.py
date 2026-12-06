@@ -266,6 +266,8 @@ def run_once(tg: Telegram | None, dry_run: bool = False) -> int:
             "fetched": counts.get(n, 0),
             "error": (errors.get(n) or sources.PARTIAL_ERRORS.get(n, ""))[:300],
             "sample_titles": [j.title for j in jobs if _src_name(j) == n][:5],
+            "unique_ids": len({j.id for j in jobs if _src_name(j) == n}),
+            "newest_posted": max((j.posted for j in jobs if _src_name(j) == n and j.posted), default=""),
         }
     state["last_run"] = {
         "at": now,
