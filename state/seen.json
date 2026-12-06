@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 1,
+   "fails": 0,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796538431.792001,
-  "linkedin": 1796537951.5881836
+  "kalibrr": 1796538551.629839,
+  "linkedin": 1796538551.629839
  },
  "last_run": {
-  "at": "2026-12-06T06:27:11.791983+00:00",
+  "at": "2026-12-06T06:29:11.629821+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -42,7 +43,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-06T06:27:11.791983+00:00",
+   "at": "2026-12-06T06:29:11.629821+00:00",
    "error": "",
    "fetched": 72,
    "sample_titles": [
@@ -54,10 +55,16 @@
    ]
   },
   "linkedin": {
-   "at": "2026-12-06T06:19:11.588165+00:00",
-   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
-   "fetched": 0,
-   "sample_titles": []
+   "at": "2026-12-06T06:29:11.629821+00:00",
+   "error": "",
+   "fetched": 10,
+   "sample_titles": [
+    "SEO Intern",
+    "Intern  - EquipmentTechnician",
+    "Intern  - Equipment Technician",
+    "Intern - Equipment Technician",
+    "Intern - Equipment Technician"
+   ]
   }
  }
 }
