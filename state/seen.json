@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796574463.182086,
-  "linkedin": 1796573983.1459641
+  "kalibrr": 1796574582.7249691,
+  "linkedin": 1796574582.7249691
  },
  "last_run": {
-  "at": "2026-12-06T16:27:43.182063+00:00",
+  "at": "2026-12-06T16:29:42.724950+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -58,31 +59,28 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-06T16:27:43.182063+00:00",
+   "at": "2026-12-06T16:29:42.724950+00:00",
    "error": "",
    "fetched": 266,
    "newest_posted": "2026-12-05T16:00:19.722855+00:00",
    "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
    "sample_titles": [
     "Recruitment Intern",
-    "Designer Intern",
     "Compliance Intern",
+    "Designer Intern",
     "Accounting Intern",
     "Talent Acquisition Intern"
    ],
-   "unique_ids": 262
+   "unique_ids": 263
   },
   "linkedin": {
-   "at": "2026-12-06T16:19:43.145945+00:00",
-   "error": "",
-   "fetched": 2,
-   "newest_posted": "2026-12-06",
-   "oldest_posted": "2026-12-06",
-   "sample_titles": [
-    "Accounting Internship",
-    "Package Intern"
-   ],
-   "unique_ids": 2
+   "at": "2026-12-06T16:29:42.724950+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
