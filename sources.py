@@ -30,6 +30,8 @@ class SourceError(Exception):
 # Error sebagian per sumber (sebagian query gagal tapi sisanya berhasil).
 # Diisi fetcher, dibaca & dikosongkan radar.py tiap run.
 PARTIAL_ERRORS: dict[str, str] = {}
+# Info diagnosa per query (jumlah hasil, urutan tanggal). Diisi fetcher.
+QUERY_DIAG: dict[str, dict] = {}
 
 
 @dataclass
@@ -239,7 +241,17 @@ def fetch_kalibrr(session: requests.Session, cfg: dict) -> list[Job]:
             data = r.json()
         except ValueError as e:
             raise SourceError("Kalibrr gak balikin JSON") from e
-        jobs += parse_kalibrr(data)
+        got = parse_kalibrr(data)
+        dates = [j.posted for j in got if j.posted]
+        QUERY_DIAG[f"kalibrr:{q}"] = {
+            "n": len(got),
+            "total": data.get("total_count") if isinstance(data, dict) else None,
+            "first": dates[0] if dates else "",
+            "last": dates[-1] if dates else "",
+            "sorted_newest_first": dates == sorted(dates, reverse=True),
+            "keys": sorted(data.keys())[:15] if isinstance(data, dict) else [],
+        }
+        jobs += got
         _pause()
     return jobs
 

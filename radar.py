@@ -180,6 +180,7 @@ def fetch_all(
     for name in enabled:
         last[name] = now
     sources.PARTIAL_ERRORS.clear()
+    sources.QUERY_DIAG.clear()
 
     jobs: list[Job] = []
     errors: dict[str, str] = {}
@@ -270,6 +271,8 @@ def run_once(tg: Telegram | None, dry_run: bool = False) -> int:
             "newest_posted": max((j.posted for j in jobs if _src_name(j) == n and j.posted), default=""),
             "oldest_posted": min((j.posted for j in jobs if _src_name(j) == n and j.posted), default=""),
         }
+    if sources.QUERY_DIAG:
+        state.setdefault("query_diag", {}).update(sources.QUERY_DIAG)
     state["last_run"] = {
         "at": now,
         "checked": ran,
