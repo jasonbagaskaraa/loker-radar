@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 2,
+   "fails": 3,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796527020.1926584,
-  "linkedin": 1796526540.5433989
+  "kalibrr": 1796527140.6641333,
+  "linkedin": 1796527140.6641333
  },
  "last_run": {
-  "at": "2026-12-06T03:17:00.192647+00:00",
+  "at": "2026-12-06T03:19:00.664122+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -42,7 +43,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-06T03:17:00.192647+00:00",
+   "at": "2026-12-06T03:19:00.664122+00:00",
    "error": "",
    "fetched": 72,
    "sample_titles": [
@@ -54,7 +55,7 @@
    ]
   },
   "linkedin": {
-   "at": "2026-12-06T03:09:00.543387+00:00",
+   "at": "2026-12-06T03:19:00.664122+00:00",
    "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
    "fetched": 0,
    "sample_titles": []
