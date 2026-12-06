@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796533031.9989314,
-  "linkedin": 1796532551.2338495
+  "kalibrr": 1796533151.7971668,
+  "linkedin": 1796533151.7971668
  },
  "last_run": {
-  "at": "2026-12-06T04:57:11.998914+00:00",
+  "at": "2026-12-06T04:59:11.797148+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -42,7 +43,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-06T04:57:11.998914+00:00",
+   "at": "2026-12-06T04:59:11.797148+00:00",
    "error": "",
    "fetched": 72,
    "sample_titles": [
@@ -54,13 +55,10 @@
    ]
   },
   "linkedin": {
-   "at": "2026-12-06T04:49:11.233833+00:00",
-   "error": "",
-   "fetched": 2,
-   "sample_titles": [
-    "Accounting Internship",
-    "SEO Intern"
-   ]
+   "at": "2026-12-06T04:59:11.797148+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "sample_titles": []
   }
  }
 }
