@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 2,
+   "fails": 0,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796545631.550037,
-  "linkedin": 1796545151.7438462
+  "kalibrr": 1796545751.2627237,
+  "linkedin": 1796545751.2627237
  },
  "last_run": {
-  "at": "2026-12-06T08:27:11.550021+00:00",
+  "at": "2026-12-06T08:29:11.262707+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -32,7 +33,7 @@
   "kalibrr:intern": {
    "count": 244,
    "n": 244,
-   "newest": "2026-12-04T11:19:54.925663+00:00",
+   "newest": "2026-12-04T10:53:02.854006+00:00",
    "pages": 5
   },
   "kalibrr:magang": {
@@ -58,28 +59,33 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-06T08:27:11.550021+00:00",
+   "at": "2026-12-06T08:29:11.262707+00:00",
    "error": "",
    "fetched": 266,
    "newest_posted": "2026-12-05T16:00:19.722855+00:00",
-   "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
+   "oldest_posted": "2026-02-20T02:33:25.418814+00:00",
    "sample_titles": [
     "Recruitment Intern",
-    "Compliance Intern",
     "Designer Intern",
+    "Compliance Intern",
     "Accounting Intern",
-    "General Affairs Intern"
+    "Talent Acquisition Intern"
    ],
-   "unique_ids": 263
+   "unique_ids": 231
   },
   "linkedin": {
-   "at": "2026-12-06T08:19:11.743829+00:00",
-   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "at": "2026-12-06T08:29:11.262707+00:00",
+   "error": "",
+   "fetched": 4,
+   "newest_posted": "2026-12-05",
+   "oldest_posted": "2026-12-05",
+   "sample_titles": [
+    "SEO Intern",
+    "Intern  - EquipmentTechnician",
+    "Intern  - Equipment Technician",
+    "Intern - Equipment Technician"
+   ],
+   "unique_ids": 4
   }
  }
 }
