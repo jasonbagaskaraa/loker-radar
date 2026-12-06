@@ -308,8 +308,6 @@ def run_once(tg: Telegram | None, dry_run: bool = False) -> int:
         "matched_new": len(new),
         "skipped_old": stale,
         "passed_filter": len(jobs) - len(rejected),
-        # Contoh judul yang dibuang filter, buat ngecek filter gak kekencengan.
-        "rejected_sample": sorted(set(rejected))[:200],
         # Cuma true/false (isi profil gak ditulis), buat ngecek Secret PROFILE_YAML kebaca.
         "profile_loaded": apply_helper.load_profile() is not None,
     }
