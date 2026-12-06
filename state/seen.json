@@ -15,12 +15,13 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796594276.398204,
-  "linkedin": 1796593796.454901
+  "kalibrr": 1796594396.3045433,
+  "linkedin": 1796594396.3045433
  },
  "last_run": {
-  "at": "2026-12-06T21:57:56.398178+00:00",
+  "at": "2026-12-06T21:59:56.304521+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -58,29 +59,29 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-06T21:57:56.398178+00:00",
+   "at": "2026-12-06T21:59:56.304521+00:00",
    "error": "",
    "fetched": 265,
    "newest_posted": "2026-12-05T16:00:19.722855+00:00",
    "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
    "sample_titles": [
     "Recruitment Intern",
-    "Compliance Intern",
     "Designer Intern",
+    "Compliance Intern",
     "Accounting Intern",
-    "General Affairs Intern"
+    "Talent Acquisition Intern"
    ],
    "unique_ids": 252
   },
   "linkedin": {
-   "at": "2026-12-06T21:49:56.454881+00:00",
+   "at": "2026-12-06T21:59:56.304521+00:00",
    "error": "",
    "fetched": 2,
    "newest_posted": "2026-12-06",
    "oldest_posted": "2026-12-06",
    "sample_titles": [
-    "Accounting Internship",
-    "Package Intern"
+    "Fullstack Developer",
+    "Intern - Equipment Technician"
    ],
    "unique_ids": 2
   }
