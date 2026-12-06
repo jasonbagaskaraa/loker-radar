@@ -5,22 +5,23 @@
    "warned": false
   },
   "kalibrr": {
-   "fails": 1,
+   "fails": 0,
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796549249.810917,
-  "linkedin": 1796548753.1291473
+  "kalibrr": 1796549369.6080887,
+  "linkedin": 1796549369.6080887
  },
  "last_run": {
-  "at": "2026-12-06T09:27:29.810897+00:00",
+  "at": "2026-12-06T09:29:29.608070+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -58,26 +59,28 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-06T09:27:29.810897+00:00",
-   "error": "HTTP 502 dari https://www.kalibrr.com/kjs/job_board/search?limit=50&offset=100&text=intern&cou",
+   "at": "2026-12-06T09:29:29.608070+00:00",
+   "error": "",
+   "fetched": 266,
+   "newest_posted": "2026-12-05T16:00:19.722855+00:00",
+   "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
+   "sample_titles": [
+    "Recruitment Intern",
+    "Compliance Intern",
+    "Designer Intern",
+    "Accounting Intern",
+    "General Affairs Intern"
+   ],
+   "unique_ids": 222
+  },
+  "linkedin": {
+   "at": "2026-12-06T09:29:29.608070+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
    "fetched": 0,
    "newest_posted": "",
    "oldest_posted": "",
    "sample_titles": [],
    "unique_ids": 0
-  },
-  "linkedin": {
-   "at": "2026-12-06T09:19:13.129130+00:00",
-   "error": "",
-   "fetched": 3,
-   "newest_posted": "2026-12-06",
-   "oldest_posted": "2026-12-05",
-   "sample_titles": [
-    "Accounting Internship",
-    "Package Intern",
-    "SEO Intern"
-   ],
-   "unique_ids": 3
   }
  }
 }
