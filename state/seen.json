@@ -5,7 +5,7 @@
    "warned": false
   },
   "kalibrr": {
-   "fails": 1,
+   "fails": 0,
    "warned": false
   },
   "linkedin": {
@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796685537.9862423,
-  "linkedin": 1796685057.261337
+  "kalibrr": 1796685657.9420035,
+  "linkedin": 1796685657.9420035
  },
  "last_run": {
-  "at": "2026-12-07T23:18:57.986220+00:00",
+  "at": "2026-12-07T23:20:57.941986+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 0,
+  "passed_filter": 4,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -66,26 +67,32 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-07T23:18:57.986220+00:00",
-   "error": "HTTP 521 dari https://www.kalibrr.com/kjs/job_board/search?limit=50&offset=0&text=intern&count",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "at": "2026-12-07T23:20:57.941986+00:00",
+   "error": "",
+   "fetched": 279,
+   "newest_posted": "2026-12-07T09:32:59.086931+00:00",
+   "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
+   "sample_titles": [
+    "Recruitment Intern",
+    "Designer Intern",
+    "Compliance Intern",
+    "Accounting Intern",
+    "Talent Acquisition Intern"
+   ],
+   "unique_ids": 276
   },
   "linkedin": {
-   "at": "2026-12-07T23:10:57.261318+00:00",
+   "at": "2026-12-07T23:20:57.941986+00:00",
    "error": "",
    "fetched": 10,
    "newest_posted": "2026-12-07",
    "oldest_posted": "2026-12-07",
    "sample_titles": [
+    "IT Helpdesk Intern(A176753)",
     "Center of Excellence (CoE) - Data Migration Intern",
-    "CX Operations Intern",
-    "Merchandise Analyst Intern",
-    "Internship Post Sales (Master Data Penjamin) - KFD",
-    "Business & Clinical Support Intern"
+    "Cloud Engineer Intern",
+    "Product Owner (Internship)",
+    "CX Operations Intern"
    ],
    "unique_ids": 10
   }
