@@ -9,22 +9,23 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 2,
+   "fails": 0,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796629688.203322,
-  "linkedin": 1796629208.596879
+  "kalibrr": 1796629809.1013095,
+  "linkedin": 1796629809.1013095
  },
  "last_run": {
-  "at": "2026-12-07T07:48:08.203303+00:00",
+  "at": "2026-12-07T07:50:09.101292+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 0,
+  "passed_filter": 2,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -62,7 +63,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-07T07:48:08.203303+00:00",
+   "at": "2026-12-07T07:50:09.101292+00:00",
    "error": "",
    "fetched": 276,
    "newest_posted": "2026-12-07T07:41:16.652227+00:00",
@@ -74,16 +75,22 @@
     "Accounting Intern",
     "Talent Acquisition Intern"
    ],
-   "unique_ids": 272
+   "unique_ids": 273
   },
   "linkedin": {
-   "at": "2026-12-07T07:40:08.596860+00:00",
-   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "at": "2026-12-07T07:50:09.101292+00:00",
+   "error": "",
+   "fetched": 6,
+   "newest_posted": "2026-12-07",
+   "oldest_posted": "2026-12-06",
+   "sample_titles": [
+    "IT Helpdesk Intern(A176753)",
+    "Fullstack Developer",
+    "Talent Pool – Connect with DANA!",
+    "Internship Post Sales (Master Data Penjamin) - KFD",
+    "Junior Tester"
+   ],
+   "unique_ids": 6
   }
  }
 }
