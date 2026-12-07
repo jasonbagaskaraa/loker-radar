@@ -9,22 +9,23 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 1,
+   "fails": 0,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796681938.063073,
-  "linkedin": 1796681457.899199
+  "kalibrr": 1796682057.944695,
+  "linkedin": 1796682057.944695
  },
  "last_run": {
-  "at": "2026-12-07T22:18:58.063051+00:00",
+  "at": "2026-12-07T22:20:57.944676+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 0,
+  "passed_filter": 4,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -66,7 +67,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-07T22:18:58.063051+00:00",
+   "at": "2026-12-07T22:20:57.944676+00:00",
    "error": "",
    "fetched": 279,
    "newest_posted": "2026-12-07T09:32:59.086931+00:00",
@@ -81,13 +82,19 @@
    "unique_ids": 276
   },
   "linkedin": {
-   "at": "2026-12-07T22:10:57.899179+00:00",
-   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "at": "2026-12-07T22:20:57.944676+00:00",
+   "error": "",
+   "fetched": 10,
+   "newest_posted": "2026-12-07",
+   "oldest_posted": "2026-12-07",
+   "sample_titles": [
+    "IT Helpdesk Intern(A176753)",
+    "Center of Excellence (CoE) - Data Migration Intern",
+    "Cloud Engineer Intern",
+    "Product Owner (Internship)",
+    "CX Operations Intern"
+   ],
+   "unique_ids": 10
   }
  }
 }
