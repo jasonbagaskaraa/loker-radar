@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796653123.6997206,
-  "linkedin": 1796652625.923476
+  "kalibrr": 1796653244.0057395,
+  "linkedin": 1796653244.0057395
  },
  "last_run": {
-  "at": "2026-12-07T14:18:43.699703+00:00",
+  "at": "2026-12-07T14:20:44.005720+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
-  "matched_new": 0,
-  "passed_filter": 0,
+  "matched_new": 1,
+  "passed_filter": 3,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -50,7 +51,9 @@
   "LinkedIn:4497389523": "2026-12-04T13:43:45.595516+00:00",
   "LinkedIn:4497503850": "2026-12-04T13:43:45.595516+00:00",
   "LinkedIn:4498070719": "2026-12-07T06:10:08.233171+00:00",
+  "LinkedIn:4498476403": "2026-12-07T14:20:44.005720+00:00",
   "LinkedIn:4499226089": "2026-12-07T05:50:08.462758+00:00",
+  "x:cloud engineer intern|cloudmile": "2026-12-07T14:20:44.005720+00:00",
   "x:devsecops intern next level internship|mekari": "2026-12-05T16:28:49.377148+00:00",
   "x:goto financial data scientist intern kyc|goto group": "2026-12-04T13:43:45.595516+00:00",
   "x:information technology intern|kyoraku blowmolding indonesia": "2026-12-05T03:05:23.832167+00:00",
@@ -62,7 +65,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-07T14:18:43.699703+00:00",
+   "at": "2026-12-07T14:20:44.005720+00:00",
    "error": "",
    "fetched": 280,
    "newest_posted": "2026-12-07T09:32:59.086931+00:00",
@@ -70,24 +73,24 @@
    "sample_titles": [
     "Recruitment Intern",
     "Designer Intern",
-    "Accounting Intern",
     "Compliance Intern",
+    "Accounting Intern",
     "Talent Acquisition Intern"
    ],
    "unique_ids": 277
   },
   "linkedin": {
-   "at": "2026-12-07T14:10:25.923454+00:00",
+   "at": "2026-12-07T14:20:44.005720+00:00",
    "error": "",
    "fetched": 10,
    "newest_posted": "2026-12-07",
    "oldest_posted": "2026-12-07",
    "sample_titles": [
+    "IT Helpdesk Intern(A176753)",
+    "Cloud Engineer Intern",
     "CX Operations Intern",
-    "Merchandise Analyst Intern",
-    "Internship Post Sales (Master Data Penjamin) - KFD",
-    "Business & Clinical Support Intern",
-    "Talent Pool – Connect with DANA!"
+    "Talent Pool – Connect with DANA!",
+    "Product Operations Internship"
    ],
    "unique_ids": 10
   }
