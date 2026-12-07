@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796687337.4871833,
-  "linkedin": 1796686857.245524
+  "kalibrr": 1796687457.3581164,
+  "linkedin": 1796687457.3581164
  },
  "last_run": {
-  "at": "2026-12-07T23:48:57.487163+00:00",
+  "at": "2026-12-07T23:50:57.358098+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 0,
+  "passed_filter": 4,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -66,7 +67,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-07T23:48:57.487163+00:00",
+   "at": "2026-12-07T23:50:57.358098+00:00",
    "error": "",
    "fetched": 279,
    "newest_posted": "2026-12-07T09:32:59.086931+00:00",
@@ -74,24 +75,24 @@
    "sample_titles": [
     "Recruitment Intern",
     "Designer Intern",
-    "Compliance Intern",
     "Accounting Intern",
+    "Compliance Intern",
     "Talent Acquisition Intern"
    ],
    "unique_ids": 276
   },
   "linkedin": {
-   "at": "2026-12-07T23:40:57.245504+00:00",
+   "at": "2026-12-07T23:50:57.358098+00:00",
    "error": "",
    "fetched": 10,
    "newest_posted": "2026-12-07",
    "oldest_posted": "2026-12-07",
    "sample_titles": [
+    "IT Helpdesk Intern(A176753)",
     "Center of Excellence (CoE) - Data Migration Intern",
-    "CX Operations Intern",
-    "Merchandise Analyst Intern",
-    "Internship Post Sales (Master Data Penjamin) - KFD",
-    "Business & Clinical Support Intern"
+    "Cloud Engineer Intern",
+    "Product Owner (Internship)",
+    "CX Operations Intern"
    ],
    "unique_ids": 10
   }
