@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796641705.7432065,
-  "linkedin": 1796641224.374931
+  "kalibrr": 1796641825.613921,
+  "linkedin": 1796641825.613921
  },
  "last_run": {
-  "at": "2026-12-07T11:08:25.743185+00:00",
+  "at": "2026-12-07T11:10:25.613900+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -62,7 +63,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-07T11:08:25.743185+00:00",
+   "at": "2026-12-07T11:10:25.613900+00:00",
    "error": "",
    "fetched": 280,
    "newest_posted": "2026-12-07T09:32:59.086931+00:00",
@@ -74,19 +75,16 @@
     "Accounting Intern",
     "Talent Acquisition Intern"
    ],
-   "unique_ids": 276
+   "unique_ids": 277
   },
   "linkedin": {
-   "at": "2026-12-07T11:00:24.374912+00:00",
-   "error": "",
-   "fetched": 2,
-   "newest_posted": "2026-12-07",
-   "oldest_posted": "2026-12-06",
-   "sample_titles": [
-    "Software Engineer & Developer (Junior)",
-    "Talent Pool – Connect with DANA!"
-   ],
-   "unique_ids": 2
+   "at": "2026-12-07T11:10:25.613900+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
