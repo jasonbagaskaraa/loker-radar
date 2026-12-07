@@ -15,12 +15,13 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796609877.3534954,
-  "linkedin": 1796609398.121387
+  "kalibrr": 1796609998.1641877,
+  "linkedin": 1796609998.1641877
  },
  "last_run": {
-  "at": "2026-12-07T02:17:57.353475+00:00",
+  "at": "2026-12-07T02:19:58.164167+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -58,7 +59,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-07T02:17:57.353475+00:00",
+   "at": "2026-12-07T02:19:58.164167+00:00",
    "error": "",
    "fetched": 264,
    "newest_posted": "2026-12-05T16:00:19.722855+00:00",
@@ -66,21 +67,21 @@
    "sample_titles": [
     "Recruitment Intern",
     "Designer Intern",
-    "Compliance Intern",
     "Accounting Intern",
+    "Compliance Intern",
     "Talent Acquisition Intern"
    ],
-   "unique_ids": 261
+   "unique_ids": 260
   },
   "linkedin": {
-   "at": "2026-12-07T02:09:58.121363+00:00",
+   "at": "2026-12-07T02:19:58.164167+00:00",
    "error": "",
    "fetched": 2,
    "newest_posted": "2026-12-07",
    "oldest_posted": "2026-12-06",
    "sample_titles": [
-    "Software Engineer & Developer (Junior)",
-    "AI Engineer"
+    "Accounting Internship",
+    "Social Media Specialist Intern"
    ],
    "unique_ids": 2
   }
