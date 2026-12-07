@@ -5,7 +5,7 @@
    "warned": false
   },
   "kalibrr": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   },
   "linkedin": {
@@ -15,17 +15,16 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796663444.1030655,
+  "kalibrr": 1796663564.025161,
   "linkedin": 1796663444.1030655
  },
  "last_run": {
-  "at": "2026-12-07T17:10:44.103042+00:00",
+  "at": "2026-12-07T17:12:44.025137+00:00",
   "checked": [
-   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 2,
+  "passed_filter": 0,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -65,19 +64,13 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-07T17:10:44.103042+00:00",
-   "error": "",
-   "fetched": 280,
-   "newest_posted": "2026-12-07T09:32:59.086931+00:00",
-   "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
-   "sample_titles": [
-    "Recruitment Intern",
-    "Designer Intern",
-    "Compliance Intern",
-    "Accounting Intern",
-    "Talent Acquisition Intern"
-   ],
-   "unique_ids": 277
+   "at": "2026-12-07T17:12:44.025137+00:00",
+   "error": "request gagal: Response ended prematurely",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   },
   "linkedin": {
    "at": "2026-12-07T17:10:44.103042+00:00",
