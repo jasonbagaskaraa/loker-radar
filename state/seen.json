@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796647105.786099,
-  "linkedin": 1796646626.0203738
+  "kalibrr": 1796647226.0429904,
+  "linkedin": 1796647226.0429904
  },
  "last_run": {
-  "at": "2026-12-07T12:38:25.786080+00:00",
+  "at": "2026-12-07T12:40:26.042971+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 0,
+  "passed_filter": 1,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -62,7 +63,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-07T12:38:25.786080+00:00",
+   "at": "2026-12-07T12:40:26.042971+00:00",
    "error": "",
    "fetched": 280,
    "newest_posted": "2026-12-07T09:32:59.086931+00:00",
@@ -77,16 +78,19 @@
    "unique_ids": 277
   },
   "linkedin": {
-   "at": "2026-12-07T12:30:26.020354+00:00",
+   "at": "2026-12-07T12:40:26.042971+00:00",
    "error": "",
-   "fetched": 2,
+   "fetched": 10,
    "newest_posted": "2026-12-07",
    "oldest_posted": "2026-12-07",
    "sample_titles": [
     "CX Operations Intern",
+    "Merchandise Analyst Intern",
+    "Internship Post Sales (Master Data Penjamin) - KFD",
+    "Business & Clinical Support Intern",
     "Talent Pool – Connect with DANA!"
    ],
-   "unique_ids": 2
+   "unique_ids": 10
   }
  }
 }
