@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 1,
+   "fails": 2,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796624888.5428262,
-  "linkedin": 1796624408.5607812
+  "kalibrr": 1796625008.7049499,
+  "linkedin": 1796625008.7049499
  },
  "last_run": {
-  "at": "2026-12-07T06:28:08.542809+00:00",
+  "at": "2026-12-07T06:30:08.704931+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -32,7 +33,7 @@
   "kalibrr:intern": {
    "count": 250,
    "n": 250,
-   "newest": "2026-12-07T05:18:51.148337+00:00",
+   "newest": "2026-12-07T06:28:10.570420+00:00",
    "pages": 5
   },
   "kalibrr:magang": {
@@ -62,22 +63,22 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-07T06:28:08.542809+00:00",
+   "at": "2026-12-07T06:30:08.704931+00:00",
    "error": "",
    "fetched": 272,
-   "newest_posted": "2026-12-07T05:18:51.148337+00:00",
+   "newest_posted": "2026-12-07T06:28:10.570420+00:00",
    "oldest_posted": "2026-02-20T02:33:25.418814+00:00",
    "sample_titles": [
     "Recruitment Intern",
     "Designer Intern",
-    "Compliance Intern",
     "Accounting Intern",
+    "Compliance Intern",
     "Talent Acquisition Intern"
    ],
-   "unique_ids": 235
+   "unique_ids": 236
   },
   "linkedin": {
-   "at": "2026-12-07T06:20:08.560764+00:00",
+   "at": "2026-12-07T06:30:08.704931+00:00",
    "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
    "fetched": 0,
    "newest_posted": "",
