@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796655523.554911,
-  "linkedin": 1796655044.0876048
+  "kalibrr": 1796655643.3250256,
+  "linkedin": 1796655643.3250256
  },
  "last_run": {
-  "at": "2026-12-07T14:58:43.554892+00:00",
+  "at": "2026-12-07T15:00:43.325006+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 0,
+  "passed_filter": 1,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -64,7 +65,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-07T14:58:43.554892+00:00",
+   "at": "2026-12-07T15:00:43.325006+00:00",
    "error": "",
    "fetched": 280,
    "newest_posted": "2026-12-07T09:32:59.086931+00:00",
@@ -79,19 +80,18 @@
    "unique_ids": 277
   },
   "linkedin": {
-   "at": "2026-12-07T14:50:44.087580+00:00",
+   "at": "2026-12-07T15:00:43.325006+00:00",
    "error": "",
-   "fetched": 10,
+   "fetched": 4,
    "newest_posted": "2026-12-07",
    "oldest_posted": "2026-12-07",
    "sample_titles": [
-    "IT Helpdesk Intern(A176753)",
     "Cloud Engineer Intern",
     "CX Operations Intern",
     "Talent Pool – Connect with DANA!",
-    "Product Operations Internship"
+    "AI ENGINEER"
    ],
-   "unique_ids": 10
+   "unique_ids": 4
   }
  }
 }
