@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796675337.9877284,
-  "linkedin": 1796674858.015583
+  "kalibrr": 1796675458.1853619,
+  "linkedin": 1796675458.1853619
  },
  "last_run": {
-  "at": "2026-12-07T20:28:57.987710+00:00",
+  "at": "2026-12-07T20:30:58.185341+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 0,
+  "passed_filter": 2,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -66,7 +67,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-07T20:28:57.987710+00:00",
+   "at": "2026-12-07T20:30:58.185341+00:00",
    "error": "",
    "fetched": 279,
    "newest_posted": "2026-12-07T09:32:59.086931+00:00",
@@ -81,19 +82,19 @@
    "unique_ids": 276
   },
   "linkedin": {
-   "at": "2026-12-07T20:20:58.015564+00:00",
+   "at": "2026-12-07T20:30:58.185341+00:00",
    "error": "",
-   "fetched": 10,
+   "fetched": 5,
    "newest_posted": "2026-12-07",
    "oldest_posted": "2026-12-07",
    "sample_titles": [
-    "IT Helpdesk Intern(A176753)",
-    "Center of Excellence (CoE) - Data Migration Intern",
     "Cloud Engineer Intern",
+    "CX Operations Intern",
     "Product Owner (Internship)",
-    "CX Operations Intern"
+    "Center of Excellence (CoE) - Data Migration Intern",
+    "Talent Pool – Connect with DANA!"
    ],
-   "unique_ids": 10
+   "unique_ids": 5
   }
  }
 }
