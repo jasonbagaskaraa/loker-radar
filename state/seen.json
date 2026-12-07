@@ -9,22 +9,23 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 3,
+   "fails": 0,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796622488.9273496,
-  "linkedin": 1796622008.6350663
+  "kalibrr": 1796622608.4627755,
+  "linkedin": 1796622608.4627755
  },
  "last_run": {
-  "at": "2026-12-07T05:48:08.927332+00:00",
+  "at": "2026-12-07T05:50:08.462758+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
-  "matched_new": 0,
-  "passed_filter": 0,
+  "matched_new": 1,
+  "passed_filter": 1,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -49,16 +50,18 @@
   "LinkedIn:4497375634": "2026-12-05T03:05:23.832167+00:00",
   "LinkedIn:4497389523": "2026-12-04T13:43:45.595516+00:00",
   "LinkedIn:4497503850": "2026-12-04T13:43:45.595516+00:00",
+  "LinkedIn:4499226089": "2026-12-07T05:50:08.462758+00:00",
   "x:devsecops intern next level internship|mekari": "2026-12-05T16:28:49.377148+00:00",
   "x:goto financial data scientist intern kyc|goto group": "2026-12-04T13:43:45.595516+00:00",
   "x:information technology intern|kyoraku blowmolding indonesia": "2026-12-05T03:05:23.832167+00:00",
+  "x:it helpdesk intern a176753|ai rudder": "2026-12-07T05:50:08.462758+00:00",
   "x:software engineer intern|astrnt": "2026-12-04T13:43:45.595516+00:00",
   "x:tencent cloud ai native solution architecture intern 6 months indonesia|tencent": "2026-12-04T13:43:45.595516+00:00",
   "x:test engineer intern|qwiik": "2026-12-05T16:28:49.377148+00:00"
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-07T05:48:08.927332+00:00",
+   "at": "2026-12-07T05:50:08.462758+00:00",
    "error": "",
    "fetched": 272,
    "newest_posted": "2026-12-07T05:18:51.148337+00:00",
@@ -70,16 +73,21 @@
     "Accounting Intern",
     "Talent Acquisition Intern"
    ],
-   "unique_ids": 269
+   "unique_ids": 259
   },
   "linkedin": {
-   "at": "2026-12-07T05:40:08.635047+00:00",
-   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "at": "2026-12-07T05:50:08.462758+00:00",
+   "error": "",
+   "fetched": 4,
+   "newest_posted": "2026-12-07",
+   "oldest_posted": "2026-12-06",
+   "sample_titles": [
+    "IT Helpdesk Intern(A176753)",
+    "Fullstack Developer",
+    "Talent Pool – Connect with DANA!",
+    "Intern - Equipment Technician"
+   ],
+   "unique_ids": 4
   }
  }
 }
