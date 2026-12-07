@@ -9,22 +9,23 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 2,
+   "fails": 0,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796677137.301947,
-  "linkedin": 1796676657.8959155
+  "kalibrr": 1796677258.1934822,
+  "linkedin": 1796677258.1934822
  },
  "last_run": {
-  "at": "2026-12-07T20:58:57.301927+00:00",
+  "at": "2026-12-07T21:00:58.193464+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 0,
+  "passed_filter": 2,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -66,7 +67,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-07T20:58:57.301927+00:00",
+   "at": "2026-12-07T21:00:58.193464+00:00",
    "error": "",
    "fetched": 279,
    "newest_posted": "2026-12-07T09:32:59.086931+00:00",
@@ -81,13 +82,19 @@
    "unique_ids": 276
   },
   "linkedin": {
-   "at": "2026-12-07T20:50:57.895892+00:00",
-   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "at": "2026-12-07T21:00:58.193464+00:00",
+   "error": "",
+   "fetched": 5,
+   "newest_posted": "2026-12-07",
+   "oldest_posted": "2026-12-07",
+   "sample_titles": [
+    "Cloud Engineer Intern",
+    "CX Operations Intern",
+    "Product Owner (Internship)",
+    "Center of Excellence (CoE) - Data Migration Intern",
+    "Talent Pool – Connect with DANA!"
+   ],
+   "unique_ids": 5
   }
  }
 }
