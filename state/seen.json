@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796669323.868518,
-  "linkedin": 1796668843.991076
+  "kalibrr": 1796669443.7251773,
+  "linkedin": 1796669443.7251773
  },
  "last_run": {
-  "at": "2026-12-07T18:48:43.868497+00:00",
+  "at": "2026-12-07T18:50:43.725156+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -64,7 +65,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-07T18:48:43.868497+00:00",
+   "at": "2026-12-07T18:50:43.725156+00:00",
    "error": "",
    "fetched": 279,
    "newest_posted": "2026-12-07T09:32:59.086931+00:00",
@@ -79,19 +80,13 @@
    "unique_ids": 276
   },
   "linkedin": {
-   "at": "2026-12-07T18:40:43.991053+00:00",
-   "error": "",
-   "fetched": 10,
-   "newest_posted": "2026-12-07",
-   "oldest_posted": "2026-12-07",
-   "sample_titles": [
-    "CX Operations Intern",
-    "Merchandise Analyst Intern",
-    "Internship Post Sales (Master Data Penjamin) - KFD",
-    "Business & Clinical Support Intern",
-    "Talent Pool – Connect with DANA!"
-   ],
-   "unique_ids": 10
+   "at": "2026-12-07T18:50:43.725156+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
