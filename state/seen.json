@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796636304.3317657,
-  "linkedin": 1796635824.971161
+  "kalibrr": 1796636424.1863356,
+  "linkedin": 1796636424.1863356
  },
  "last_run": {
-  "at": "2026-12-07T09:38:24.331743+00:00",
+  "at": "2026-12-07T09:40:24.186314+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 0,
+  "passed_filter": 2,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -62,7 +63,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-07T09:38:24.331743+00:00",
+   "at": "2026-12-07T09:40:24.186314+00:00",
    "error": "",
    "fetched": 280,
    "newest_posted": "2026-12-07T09:32:59.086931+00:00",
@@ -74,19 +75,22 @@
     "Accounting Intern",
     "General Affairs Intern"
    ],
-   "unique_ids": 237
+   "unique_ids": 238
   },
   "linkedin": {
-   "at": "2026-12-07T09:30:24.971141+00:00",
+   "at": "2026-12-07T09:40:24.186314+00:00",
    "error": "",
-   "fetched": 2,
+   "fetched": 8,
    "newest_posted": "2026-12-07",
-   "oldest_posted": "2026-12-06",
+   "oldest_posted": "2026-12-07",
    "sample_titles": [
-    "Software Engineer & Developer (Junior)",
-    "Talent Pool – Connect with DANA!"
+    "Internship Post Sales (Master Data Penjamin) - KFD",
+    "Talent Pool – Connect with DANA!",
+    "Internship, Campaign Operations, SeaBank",
+    "Intern - Recruitment Operations (Chinese Speaker)",
+    "Accounting & Tax Intern"
    ],
-   "unique_ids": 2
+   "unique_ids": 8
   }
  }
 }
