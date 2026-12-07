@@ -15,12 +15,13 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796641104.3585267,
-  "linkedin": 1796640625.1105392
+  "kalibrr": 1796641224.374931,
+  "linkedin": 1796641224.374931
  },
  "last_run": {
-  "at": "2026-12-07T10:58:24.358507+00:00",
+  "at": "2026-12-07T11:00:24.374912+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -62,7 +63,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-07T10:58:24.358507+00:00",
+   "at": "2026-12-07T11:00:24.374912+00:00",
    "error": "",
    "fetched": 280,
    "newest_posted": "2026-12-07T09:32:59.086931+00:00",
@@ -77,19 +78,16 @@
    "unique_ids": 276
   },
   "linkedin": {
-   "at": "2026-12-07T10:50:25.110518+00:00",
+   "at": "2026-12-07T11:00:24.374912+00:00",
    "error": "",
-   "fetched": 8,
+   "fetched": 2,
    "newest_posted": "2026-12-07",
    "oldest_posted": "2026-12-06",
    "sample_titles": [
-    "IT Helpdesk Intern(A176753)",
-    "Fullstack Developer",
-    "Talent Pool – Connect with DANA!",
-    "Product Operations Internship",
-    "Internship Post Sales (Master Data Penjamin) - KFD"
+    "Software Engineer & Developer (Junior)",
+    "Talent Pool – Connect with DANA!"
    ],
-   "unique_ids": 8
+   "unique_ids": 2
   }
  }
 }
