@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796657923.5518284,
-  "linkedin": 1796657444.0765269
+  "kalibrr": 1796658043.9321885,
+  "linkedin": 1796658043.9321885
  },
  "last_run": {
-  "at": "2026-12-07T15:38:43.551806+00:00",
+  "at": "2026-12-07T15:40:43.932166+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -64,7 +65,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-07T15:38:43.551806+00:00",
+   "at": "2026-12-07T15:40:43.932166+00:00",
    "error": "",
    "fetched": 280,
    "newest_posted": "2026-12-07T09:32:59.086931+00:00",
@@ -72,24 +73,20 @@
    "sample_titles": [
     "Recruitment Intern",
     "Designer Intern",
-    "Compliance Intern",
     "Accounting Intern",
+    "Compliance Intern",
     "Talent Acquisition Intern"
    ],
    "unique_ids": 277
   },
   "linkedin": {
-   "at": "2026-12-07T15:30:44.076508+00:00",
-   "error": "",
-   "fetched": 3,
-   "newest_posted": "2026-12-07",
-   "oldest_posted": "2026-12-07",
-   "sample_titles": [
-    "Cloud Engineer Intern",
-    "CX Operations Intern",
-    "Talent Pool – Connect with DANA!"
-   ],
-   "unique_ids": 3
+   "at": "2026-12-07T15:40:43.932166+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
