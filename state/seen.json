@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796638705.0738504,
-  "linkedin": 1796638224.3377874
+  "kalibrr": 1796638824.3963168,
+  "linkedin": 1796638824.3963168
  },
  "last_run": {
-  "at": "2026-12-07T10:18:25.073827+00:00",
+  "at": "2026-12-07T10:20:24.396295+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 0,
+  "passed_filter": 2,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -62,34 +63,34 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-07T10:18:25.073827+00:00",
+   "at": "2026-12-07T10:20:24.396295+00:00",
    "error": "",
    "fetched": 280,
    "newest_posted": "2026-12-07T09:32:59.086931+00:00",
    "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
    "sample_titles": [
     "Recruitment Intern",
-    "Compliance Intern",
     "Designer Intern",
+    "Compliance Intern",
     "Accounting Intern",
     "Talent Acquisition Intern"
    ],
    "unique_ids": 276
   },
   "linkedin": {
-   "at": "2026-12-07T10:10:24.337766+00:00",
+   "at": "2026-12-07T10:20:24.396295+00:00",
    "error": "",
-   "fetched": 8,
+   "fetched": 7,
    "newest_posted": "2026-12-07",
-   "oldest_posted": "2026-12-07",
+   "oldest_posted": "2026-12-06",
    "sample_titles": [
-    "Internship Post Sales (Master Data Penjamin) - KFD",
+    "IT Helpdesk Intern(A176753)",
+    "Fullstack Developer",
     "Talent Pool – Connect with DANA!",
-    "Internship, Campaign Operations, SeaBank",
-    "Intern - Recruitment Operations (Chinese Speaker)",
-    "Accounting & Tax Intern"
+    "Internship Post Sales (Master Data Penjamin) - KFD",
+    "Information Technology Technician"
    ],
-   "unique_ids": 8
+   "unique_ids": 7
   }
  }
 }
