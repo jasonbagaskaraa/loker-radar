@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 2,
+   "fails": 0,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796611688.2361956,
-  "linkedin": 1796611197.7762828
+  "kalibrr": 1796611808.962751,
+  "linkedin": 1796611808.962751
  },
  "last_run": {
-  "at": "2026-12-07T02:48:08.236175+00:00",
+  "at": "2026-12-07T02:50:08.962732+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -58,7 +59,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-07T02:48:08.236175+00:00",
+   "at": "2026-12-07T02:50:08.962732+00:00",
    "error": "",
    "fetched": 266,
    "newest_posted": "2026-12-07T02:42:01.785044+00:00",
@@ -70,16 +71,19 @@
     "Accounting Intern",
     "Talent Acquisition Intern"
    ],
-   "unique_ids": 233
+   "unique_ids": 223
   },
   "linkedin": {
-   "at": "2026-12-07T02:39:57.776262+00:00",
-   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "at": "2026-12-07T02:50:08.962732+00:00",
+   "error": "",
+   "fetched": 2,
+   "newest_posted": "2026-12-06",
+   "oldest_posted": "2026-12-06",
+   "sample_titles": [
+    "Fullstack Developer",
+    "Intern - Equipment Technician"
+   ],
+   "unique_ids": 2
   }
  }
 }
