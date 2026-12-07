@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796645305.3026717,
-  "linkedin": 1796644825.2015843
+  "kalibrr": 1796645425.2897742,
+  "linkedin": 1796645425.2897742
  },
  "last_run": {
-  "at": "2026-12-07T12:08:25.302650+00:00",
+  "at": "2026-12-07T12:10:25.289755+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 0,
+  "passed_filter": 1,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -62,7 +63,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-07T12:08:25.302650+00:00",
+   "at": "2026-12-07T12:10:25.289755+00:00",
    "error": "",
    "fetched": 280,
    "newest_posted": "2026-12-07T09:32:59.086931+00:00",
@@ -77,16 +78,19 @@
    "unique_ids": 277
   },
   "linkedin": {
-   "at": "2026-12-07T12:00:25.201562+00:00",
+   "at": "2026-12-07T12:10:25.289755+00:00",
    "error": "",
-   "fetched": 2,
+   "fetched": 10,
    "newest_posted": "2026-12-07",
-   "oldest_posted": "2026-12-06",
+   "oldest_posted": "2026-12-07",
    "sample_titles": [
-    "Software Engineer & Developer (Junior)",
+    "CX Operations Intern",
+    "Merchandise Analyst Intern",
+    "Internship Post Sales (Master Data Penjamin) - KFD",
+    "Business & Clinical Support Intern",
     "Talent Pool – Connect with DANA!"
    ],
-   "unique_ids": 2
+   "unique_ids": 10
   }
  }
 }
