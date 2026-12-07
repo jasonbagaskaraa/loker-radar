@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 2,
+   "fails": 0,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796607478.1797478,
-  "linkedin": 1796606997.7023218
+  "kalibrr": 1796607597.909096,
+  "linkedin": 1796607597.909096
  },
  "last_run": {
-  "at": "2026-12-07T01:37:58.179728+00:00",
+  "at": "2026-12-07T01:39:57.909076+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -58,7 +59,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-07T01:37:58.179728+00:00",
+   "at": "2026-12-07T01:39:57.909076+00:00",
    "error": "",
    "fetched": 264,
    "newest_posted": "2026-12-05T16:00:19.722855+00:00",
@@ -73,13 +74,15 @@
    "unique_ids": 261
   },
   "linkedin": {
-   "at": "2026-12-07T01:29:57.702300+00:00",
-   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "at": "2026-12-07T01:39:57.909076+00:00",
+   "error": "",
+   "fetched": 1,
+   "newest_posted": "2026-12-06",
+   "oldest_posted": "2026-12-06",
+   "sample_titles": [
+    "Software Engineer & Developer (Junior)"
+   ],
+   "unique_ids": 1
   }
  }
 }
