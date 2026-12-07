@@ -5,7 +5,7 @@
    "warned": false
   },
   "kalibrr": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   },
   "linkedin": {
@@ -15,11 +15,11 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796619848.8990097,
+  "kalibrr": 1796619968.521762,
   "linkedin": 1796619608.1871314
  },
  "last_run": {
-  "at": "2026-12-07T05:04:08.898954+00:00",
+  "at": "2026-12-07T05:06:08.521744+00:00",
   "checked": [
    "kalibrr"
   ],
@@ -58,19 +58,13 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-07T05:04:08.898954+00:00",
-   "error": "",
-   "fetched": 271,
-   "newest_posted": "2026-12-07T04:49:47.609552+00:00",
-   "oldest_posted": "2026-02-20T02:33:25.418814+00:00",
-   "sample_titles": [
-    "Recruitment Intern",
-    "Designer Intern",
-    "Compliance Intern",
-    "Accounting Intern",
-    "Talent Acquisition Intern"
-   ],
-   "unique_ids": 231
+   "at": "2026-12-07T05:06:08.521744+00:00",
+   "error": "HTTP 502 dari https://www.kalibrr.com/kjs/job_board/search?limit=50&offset=0&text=intern&count",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   },
   "linkedin": {
    "at": "2026-12-07T05:00:08.187109+00:00",
