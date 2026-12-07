@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796620688.7607455,
-  "linkedin": 1796620209.084036
+  "kalibrr": 1796620808.795472,
+  "linkedin": 1796620808.795472
  },
  "last_run": {
-  "at": "2026-12-07T05:18:08.760726+00:00",
+  "at": "2026-12-07T05:20:08.795448+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -30,9 +31,9 @@
  },
  "query_diag": {
   "kalibrr:intern": {
-   "count": 249,
-   "n": 249,
-   "newest": "2026-12-07T04:49:47.609552+00:00",
+   "count": 250,
+   "n": 250,
+   "newest": "2026-12-07T05:18:51.148337+00:00",
    "pages": 5
   },
   "kalibrr:magang": {
@@ -58,10 +59,10 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-07T05:18:08.760726+00:00",
+   "at": "2026-12-07T05:20:08.795448+00:00",
    "error": "",
-   "fetched": 271,
-   "newest_posted": "2026-12-07T04:49:47.609552+00:00",
+   "fetched": 272,
+   "newest_posted": "2026-12-07T05:18:51.148337+00:00",
    "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
    "sample_titles": [
     "Recruitment Intern",
@@ -70,21 +71,16 @@
     "Compliance Intern",
     "Talent Acquisition Intern"
    ],
-   "unique_ids": 267
+   "unique_ids": 259
   },
   "linkedin": {
-   "at": "2026-12-07T05:10:09.084020+00:00",
-   "error": "",
-   "fetched": 4,
-   "newest_posted": "2026-12-07",
-   "oldest_posted": "2026-12-07",
-   "sample_titles": [
-    "Talent Pool – Connect with DANA!",
-    "Internship Program",
-    "Finance & Accounting Intern",
-    "Social Media Specialist Intern"
-   ],
-   "unique_ids": 4
+   "at": "2026-12-07T05:20:08.795448+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
