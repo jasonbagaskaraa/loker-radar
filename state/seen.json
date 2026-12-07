@@ -15,12 +15,13 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796605677.8731136,
-  "linkedin": 1796605198.040554
+  "kalibrr": 1796605797.5061886,
+  "linkedin": 1796605797.5061886
  },
  "last_run": {
-  "at": "2026-12-07T01:07:57.873093+00:00",
+  "at": "2026-12-07T01:09:57.506169+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -58,7 +59,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-07T01:07:57.873093+00:00",
+   "at": "2026-12-07T01:09:57.506169+00:00",
    "error": "",
    "fetched": 265,
    "newest_posted": "2026-12-05T16:00:19.722855+00:00",
@@ -73,16 +74,15 @@
    "unique_ids": 227
   },
   "linkedin": {
-   "at": "2026-12-07T00:59:58.040533+00:00",
+   "at": "2026-12-07T01:09:57.506169+00:00",
    "error": "",
-   "fetched": 2,
+   "fetched": 1,
    "newest_posted": "2026-12-06",
    "oldest_posted": "2026-12-06",
    "sample_titles": [
-    "Fullstack Developer",
-    "Intern - Equipment Technician"
+    "Software Engineer & Developer (Junior)"
    ],
-   "unique_ids": 2
+   "unique_ids": 1
   }
  }
 }
