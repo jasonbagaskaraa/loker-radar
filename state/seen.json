@@ -15,12 +15,13 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796604476.7077656,
-  "linkedin": 1796603996.9245908
+  "kalibrr": 1796604596.9039998,
+  "linkedin": 1796604596.9039998
  },
  "last_run": {
-  "at": "2026-12-07T00:47:56.707746+00:00",
+  "at": "2026-12-07T00:49:56.903980+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -58,7 +59,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-07T00:47:56.707746+00:00",
+   "at": "2026-12-07T00:49:56.903980+00:00",
    "error": "",
    "fetched": 265,
    "newest_posted": "2026-12-05T16:00:19.722855+00:00",
@@ -73,13 +74,13 @@
    "unique_ids": 237
   },
   "linkedin": {
-   "at": "2026-12-07T00:39:56.924570+00:00",
+   "at": "2026-12-07T00:49:56.903980+00:00",
    "error": "",
    "fetched": 1,
    "newest_posted": "2026-12-06",
    "oldest_posted": "2026-12-06",
    "sample_titles": [
-    "Software Engineer & Developer (Junior)"
+    "Accounting Internship"
    ],
    "unique_ids": 1
   }
