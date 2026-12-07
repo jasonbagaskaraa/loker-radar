@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796630288.3995872,
-  "linkedin": 1796629809.1013095
+  "kalibrr": 1796630408.8421214,
+  "linkedin": 1796630408.8421214
  },
  "last_run": {
-  "at": "2026-12-07T07:58:08.399569+00:00",
+  "at": "2026-12-07T08:00:08.842102+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -30,8 +31,8 @@
  },
  "query_diag": {
   "kalibrr:intern": {
-   "count": 254,
-   "n": 254,
+   "count": 255,
+   "n": 255,
    "newest": "2026-12-07T07:41:16.652227+00:00",
    "pages": 6
   },
@@ -62,9 +63,9 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-07T07:58:08.399569+00:00",
+   "at": "2026-12-07T08:00:08.842102+00:00",
    "error": "",
-   "fetched": 276,
+   "fetched": 277,
    "newest_posted": "2026-12-07T07:41:16.652227+00:00",
    "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
    "sample_titles": [
@@ -74,22 +75,16 @@
     "Accounting Intern",
     "General Affairs Intern"
    ],
-   "unique_ids": 235
+   "unique_ids": 247
   },
   "linkedin": {
-   "at": "2026-12-07T07:50:09.101292+00:00",
-   "error": "",
-   "fetched": 6,
-   "newest_posted": "2026-12-07",
-   "oldest_posted": "2026-12-06",
-   "sample_titles": [
-    "IT Helpdesk Intern(A176753)",
-    "Fullstack Developer",
-    "Talent Pool – Connect with DANA!",
-    "Internship Post Sales (Master Data Penjamin) - KFD",
-    "Junior Tester"
-   ],
-   "unique_ids": 6
+   "at": "2026-12-07T08:00:08.842102+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
