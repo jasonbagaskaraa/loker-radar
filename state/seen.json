@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 1,
+   "fails": 2,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796630888.1960278,
-  "linkedin": 1796630408.8421214
+  "kalibrr": 1796631008.7937703,
+  "linkedin": 1796631008.7937703
  },
  "last_run": {
-  "at": "2026-12-07T08:08:08.196009+00:00",
+  "at": "2026-12-07T08:10:08.793753+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -62,11 +63,11 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-07T08:08:08.196009+00:00",
+   "at": "2026-12-07T08:10:08.793753+00:00",
    "error": "",
    "fetched": 278,
    "newest_posted": "2026-12-07T08:08:09.252513+00:00",
-   "oldest_posted": "2026-02-20T02:33:25.418814+00:00",
+   "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
    "sample_titles": [
     "Recruitment Intern",
     "Designer Intern",
@@ -74,10 +75,10 @@
     "Accounting Intern",
     "Talent Acquisition Intern"
    ],
-   "unique_ids": 235
+   "unique_ids": 261
   },
   "linkedin": {
-   "at": "2026-12-07T08:00:08.842102+00:00",
+   "at": "2026-12-07T08:10:08.793753+00:00",
    "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
    "fetched": 0,
    "newest_posted": "",
