@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 1,
+   "fails": 2,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796611077.9324913,
-  "linkedin": 1796610597.7696426
+  "kalibrr": 1796611197.7762828,
+  "linkedin": 1796611197.7762828
  },
  "last_run": {
-  "at": "2026-12-07T02:37:57.932472+00:00",
+  "at": "2026-12-07T02:39:57.776262+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -32,7 +33,7 @@
   "kalibrr:intern": {
    "count": 242,
    "n": 242,
-   "newest": "2026-12-04T10:53:02.854006+00:00",
+   "newest": "2026-12-04T11:19:54.925663+00:00",
    "pages": 5
   },
   "kalibrr:magang": {
@@ -58,22 +59,22 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-07T02:37:57.932472+00:00",
+   "at": "2026-12-07T02:39:57.776262+00:00",
    "error": "",
    "fetched": 264,
    "newest_posted": "2026-12-05T16:00:19.722855+00:00",
-   "oldest_posted": "2026-02-20T02:33:25.418814+00:00",
+   "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
    "sample_titles": [
     "Recruitment Intern",
-    "Designer Intern",
     "Compliance Intern",
+    "Designer Intern",
     "Accounting Intern",
-    "Talent Acquisition Intern"
+    "General Affairs Intern"
    ],
-   "unique_ids": 231
+   "unique_ids": 261
   },
   "linkedin": {
-   "at": "2026-12-07T02:29:57.769605+00:00",
+   "at": "2026-12-07T02:39:57.776262+00:00",
    "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
    "fetched": 0,
    "newest_posted": "",
