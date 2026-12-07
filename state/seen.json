@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796606277.790396,
-  "linkedin": 1796605797.5061886
+  "kalibrr": 1796606397.709197,
+  "linkedin": 1796606397.709197
  },
  "last_run": {
-  "at": "2026-12-07T01:17:57.790375+00:00",
+  "at": "2026-12-07T01:19:57.709177+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -58,30 +59,28 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-07T01:17:57.790375+00:00",
+   "at": "2026-12-07T01:19:57.709177+00:00",
    "error": "",
    "fetched": 265,
    "newest_posted": "2026-12-05T16:00:19.722855+00:00",
    "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
    "sample_titles": [
     "Recruitment Intern",
-    "Compliance Intern",
     "Designer Intern",
+    "Compliance Intern",
     "Accounting Intern",
     "Talent Acquisition Intern"
    ],
    "unique_ids": 262
   },
   "linkedin": {
-   "at": "2026-12-07T01:09:57.506169+00:00",
-   "error": "",
-   "fetched": 1,
-   "newest_posted": "2026-12-06",
-   "oldest_posted": "2026-12-06",
-   "sample_titles": [
-    "Software Engineer & Developer (Junior)"
-   ],
-   "unique_ids": 1
+   "at": "2026-12-07T01:19:57.709177+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
