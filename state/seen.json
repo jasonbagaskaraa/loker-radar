@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 1,
+   "fails": 0,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796616488.6054661,
-  "linkedin": 1796616008.7317312
+  "kalibrr": 1796616608.4159365,
+  "linkedin": 1796616608.4159365
  },
  "last_run": {
-  "at": "2026-12-07T04:08:08.605446+00:00",
+  "at": "2026-12-07T04:10:08.415917+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -58,7 +59,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-07T04:08:08.605446+00:00",
+   "at": "2026-12-07T04:10:08.415917+00:00",
    "error": "",
    "fetched": 270,
    "newest_posted": "2026-12-07T03:12:29.723267+00:00",
@@ -70,16 +71,21 @@
     "Accounting Intern",
     "General Affairs Intern"
    ],
-   "unique_ids": 224
+   "unique_ids": 236
   },
   "linkedin": {
-   "at": "2026-12-07T04:00:08.731713+00:00",
-   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "at": "2026-12-07T04:10:08.415917+00:00",
+   "error": "",
+   "fetched": 4,
+   "newest_posted": "2026-12-07",
+   "oldest_posted": "2026-12-07",
+   "sample_titles": [
+    "Talent Pool – Connect with DANA!",
+    "Internship Program",
+    "Finance & Accounting Intern",
+    "Social Media Specialist Intern"
+   ],
+   "unique_ids": 4
   }
  }
 }
