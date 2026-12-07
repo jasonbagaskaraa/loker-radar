@@ -15,12 +15,13 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796651905.6894336,
-  "linkedin": 1796651425.9947798
+  "kalibrr": 1796652026.1171288,
+  "linkedin": 1796652026.1171288
  },
  "last_run": {
-  "at": "2026-12-07T13:58:25.689414+00:00",
+  "at": "2026-12-07T14:00:26.117108+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -62,7 +63,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-07T13:58:25.689414+00:00",
+   "at": "2026-12-07T14:00:26.117108+00:00",
    "error": "",
    "fetched": 280,
    "newest_posted": "2026-12-07T09:32:59.086931+00:00",
@@ -77,19 +78,17 @@
    "unique_ids": 277
   },
   "linkedin": {
-   "at": "2026-12-07T13:50:25.994759+00:00",
+   "at": "2026-12-07T14:00:26.117108+00:00",
    "error": "",
-   "fetched": 9,
+   "fetched": 3,
    "newest_posted": "2026-12-07",
    "oldest_posted": "2026-12-07",
    "sample_titles": [
-    "IT Helpdesk Intern(A176753)",
     "CX Operations Intern",
     "Talent Pool – Connect with DANA!",
-    "Product Operations Internship",
-    "Internship Post Sales (Master Data Penjamin) - KFD"
+    "AI ENGINEER"
    ],
-   "unique_ids": 9
+   "unique_ids": 3
   }
  }
 }
