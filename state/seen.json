@@ -15,12 +15,13 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796650105.291209,
-  "linkedin": 1796649625.292642
+  "kalibrr": 1796650225.9742718,
+  "linkedin": 1796650225.9742718
  },
  "last_run": {
-  "at": "2026-12-07T13:28:25.291189+00:00",
+  "at": "2026-12-07T13:30:25.974252+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -62,7 +63,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-07T13:28:25.291189+00:00",
+   "at": "2026-12-07T13:30:25.974252+00:00",
    "error": "",
    "fetched": 280,
    "newest_posted": "2026-12-07T09:32:59.086931+00:00",
@@ -70,26 +71,23 @@
    "sample_titles": [
     "Recruitment Intern",
     "Designer Intern",
-    "Compliance Intern",
     "Accounting Intern",
+    "Compliance Intern",
     "Talent Acquisition Intern"
    ],
-   "unique_ids": 276
+   "unique_ids": 277
   },
   "linkedin": {
-   "at": "2026-12-07T13:20:25.292622+00:00",
+   "at": "2026-12-07T13:30:25.974252+00:00",
    "error": "",
-   "fetched": 9,
+   "fetched": 2,
    "newest_posted": "2026-12-07",
    "oldest_posted": "2026-12-07",
    "sample_titles": [
-    "IT Helpdesk Intern(A176753)",
     "CX Operations Intern",
-    "Talent Pool – Connect with DANA!",
-    "Product Operations Internship",
-    "Internship Post Sales (Master Data Penjamin) - KFD"
+    "Talent Pool – Connect with DANA!"
    ],
-   "unique_ids": 9
+   "unique_ids": 2
   }
  }
 }
