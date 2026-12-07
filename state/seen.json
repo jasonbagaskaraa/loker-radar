@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796645906.1638532,
-  "linkedin": 1796645425.2897742
+  "kalibrr": 1796646025.9815233,
+  "linkedin": 1796646025.9815233
  },
  "last_run": {
-  "at": "2026-12-07T12:18:26.163831+00:00",
+  "at": "2026-12-07T12:20:25.981503+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 0,
+  "passed_filter": 2,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -62,7 +63,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-07T12:18:26.163831+00:00",
+   "at": "2026-12-07T12:20:25.981503+00:00",
    "error": "",
    "fetched": 280,
    "newest_posted": "2026-12-07T09:32:59.086931+00:00",
@@ -77,17 +78,17 @@
    "unique_ids": 277
   },
   "linkedin": {
-   "at": "2026-12-07T12:10:25.289755+00:00",
+   "at": "2026-12-07T12:20:25.981503+00:00",
    "error": "",
    "fetched": 10,
    "newest_posted": "2026-12-07",
-   "oldest_posted": "2026-12-07",
+   "oldest_posted": "2026-12-06",
    "sample_titles": [
+    "IT Helpdesk Intern(A176753)",
     "CX Operations Intern",
-    "Merchandise Analyst Intern",
-    "Internship Post Sales (Master Data Penjamin) - KFD",
-    "Business & Clinical Support Intern",
-    "Talent Pool – Connect with DANA!"
+    "Talent Pool – Connect with DANA!",
+    "Product Operations Internship",
+    "Internship Post Sales (Master Data Penjamin) - KFD"
    ],
    "unique_ids": 10
   }
