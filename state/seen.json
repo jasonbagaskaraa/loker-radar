@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796643505.2295775,
-  "linkedin": 1796643025.5377853
+  "kalibrr": 1796643625.8336713,
+  "linkedin": 1796643625.8336713
  },
  "last_run": {
-  "at": "2026-12-07T11:38:25.229556+00:00",
+  "at": "2026-12-07T11:40:25.833650+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -62,7 +63,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-07T11:38:25.229556+00:00",
+   "at": "2026-12-07T11:40:25.833650+00:00",
    "error": "",
    "fetched": 280,
    "newest_posted": "2026-12-07T09:32:59.086931+00:00",
@@ -77,16 +78,13 @@
    "unique_ids": 277
   },
   "linkedin": {
-   "at": "2026-12-07T11:30:25.537764+00:00",
-   "error": "",
-   "fetched": 2,
-   "newest_posted": "2026-12-07",
-   "oldest_posted": "2026-12-06",
-   "sample_titles": [
-    "Software Engineer & Developer (Junior)",
-    "Talent Pool – Connect with DANA!"
-   ],
-   "unique_ids": 2
+   "at": "2026-12-07T11:40:25.833650+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
