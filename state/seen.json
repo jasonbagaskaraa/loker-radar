@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796677738.0681245,
-  "linkedin": 1796677258.1934822
+  "kalibrr": 1796677857.3529105,
+  "linkedin": 1796677857.3529105
  },
  "last_run": {
-  "at": "2026-12-07T21:08:58.068103+00:00",
+  "at": "2026-12-07T21:10:57.352889+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 0,
+  "passed_filter": 3,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -66,7 +67,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-07T21:08:58.068103+00:00",
+   "at": "2026-12-07T21:10:57.352889+00:00",
    "error": "",
    "fetched": 279,
    "newest_posted": "2026-12-07T09:32:59.086931+00:00",
@@ -81,19 +82,19 @@
    "unique_ids": 276
   },
   "linkedin": {
-   "at": "2026-12-07T21:00:58.193464+00:00",
+   "at": "2026-12-07T21:10:57.352889+00:00",
    "error": "",
-   "fetched": 5,
+   "fetched": 10,
    "newest_posted": "2026-12-07",
    "oldest_posted": "2026-12-07",
    "sample_titles": [
-    "Cloud Engineer Intern",
-    "CX Operations Intern",
-    "Product Owner (Internship)",
     "Center of Excellence (CoE) - Data Migration Intern",
-    "Talent Pool – Connect with DANA!"
+    "CX Operations Intern",
+    "Merchandise Analyst Intern",
+    "Internship Post Sales (Master Data Penjamin) - KFD",
+    "Business & Clinical Support Intern"
    ],
-   "unique_ids": 5
+   "unique_ids": 10
   }
  }
 }
