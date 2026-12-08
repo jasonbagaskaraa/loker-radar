@@ -9,22 +9,23 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 1,
+   "fails": 0,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796726960.980172,
-  "linkedin": 1796726480.7747676
+  "kalibrr": 1796727080.2340577,
+  "linkedin": 1796727080.2340577
  },
  "last_run": {
-  "at": "2026-12-08T10:49:20.980153+00:00",
+  "at": "2026-12-08T10:51:20.234040+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
-  "matched_new": 0,
-  "passed_filter": 0,
+  "matched_new": 1,
+  "passed_filter": 2,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -48,11 +49,13 @@
   "LinkedIn:4497373701": "2026-12-04T13:43:45.595516+00:00",
   "LinkedIn:4497375634": "2026-12-05T03:05:23.832167+00:00",
   "LinkedIn:4497389523": "2026-12-04T13:43:45.595516+00:00",
+  "LinkedIn:4497417197": "2026-12-08T10:51:20.234040+00:00",
   "LinkedIn:4497503850": "2026-12-04T13:43:45.595516+00:00",
   "LinkedIn:4498070719": "2026-12-07T06:10:08.233171+00:00",
   "LinkedIn:4498476403": "2026-12-07T14:20:44.005720+00:00",
   "LinkedIn:4498632566": "2026-12-07T20:10:57.349765+00:00",
   "LinkedIn:4499226089": "2026-12-07T05:50:08.462758+00:00",
+  "x:ai content creator paid intern|asa indonesia": "2026-12-08T10:51:20.234040+00:00",
   "x:center of excellence coe data migration intern|smart": "2026-12-07T20:10:57.349765+00:00",
   "x:cloud engineer intern|cloudmile": "2026-12-07T14:20:44.005720+00:00",
   "x:devsecops intern next level internship|mekari": "2026-12-05T16:28:49.377148+00:00",
@@ -66,7 +69,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-08T10:49:20.980153+00:00",
+   "at": "2026-12-08T10:51:20.234040+00:00",
    "error": "",
    "fetched": 282,
    "newest_posted": "2026-12-08T09:43:38.776310+00:00",
@@ -78,16 +81,22 @@
     "Talent Acquisition Intern",
     "General Affairs Intern"
    ],
-   "unique_ids": 277
+   "unique_ids": 278
   },
   "linkedin": {
-   "at": "2026-12-08T10:41:20.774747+00:00",
-   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "at": "2026-12-08T10:51:20.234040+00:00",
+   "error": "",
+   "fetched": 10,
+   "newest_posted": "2026-12-08",
+   "oldest_posted": "2026-12-07",
+   "sample_titles": [
+    "Cloud Engineer Intern",
+    "Product Owner (Internship)",
+    "CX Operations Intern",
+    "Finance ERP Systems Intern",
+    "Power Apps Consultant"
+   ],
+   "unique_ids": 10
   }
  }
 }
