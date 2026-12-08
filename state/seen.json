@@ -9,22 +9,23 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 1,
+   "fails": 0,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796741972.222947,
-  "linkedin": 1796741492.7784996
+  "kalibrr": 1796742092.2460003,
+  "linkedin": 1796742092.2460003
  },
  "last_run": {
-  "at": "2026-12-08T14:59:32.222928+00:00",
+  "at": "2026-12-08T15:01:32.245980+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 0,
+  "passed_filter": 1,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -70,7 +71,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-08T14:59:32.222928+00:00",
+   "at": "2026-12-08T15:01:32.245980+00:00",
    "error": "",
    "fetched": 282,
    "newest_posted": "2026-12-08T09:43:38.776310+00:00",
@@ -85,13 +86,19 @@
    "unique_ids": 277
   },
   "linkedin": {
-   "at": "2026-12-08T14:51:32.778479+00:00",
-   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "at": "2026-12-08T15:01:32.245980+00:00",
+   "error": "",
+   "fetched": 7,
+   "newest_posted": "2026-12-08",
+   "oldest_posted": "2026-12-07",
+   "sample_titles": [
+    "Full Stack Engineer Intern",
+    "Product Owner (Internship)",
+    "Power Apps Consultant",
+    "Software Engineer",
+    "iOS Developer Junior"
+   ],
+   "unique_ids": 7
   }
  }
 }
