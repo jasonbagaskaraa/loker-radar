@@ -15,12 +15,13 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796747973.9904044,
-  "linkedin": 1796747492.4801679
+  "kalibrr": 1796748093.2860122,
+  "linkedin": 1796748093.2860122
  },
  "last_run": {
-  "at": "2026-12-08T16:39:33.990385+00:00",
+  "at": "2026-12-08T16:41:33.285992+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -70,7 +71,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-08T16:39:33.990385+00:00",
+   "at": "2026-12-08T16:41:33.285992+00:00",
    "error": "",
    "fetched": 282,
    "newest_posted": "2026-12-08T09:43:38.776310+00:00",
@@ -85,19 +86,19 @@
    "unique_ids": 277
   },
   "linkedin": {
-   "at": "2026-12-08T16:31:32.480149+00:00",
+   "at": "2026-12-08T16:41:33.285992+00:00",
    "error": "",
-   "fetched": 7,
+   "fetched": 10,
    "newest_posted": "2026-12-08",
-   "oldest_posted": "2026-12-07",
+   "oldest_posted": "2026-12-08",
    "sample_titles": [
-    "Full Stack Engineer Intern",
-    "Product Owner (Internship)",
-    "Power Apps Consultant",
-    "Software Engineer",
-    "iOS Developer Junior"
+    "Intern",
+    "Internship - Consulting - Workforce Transformation - Talent Pool",
+    "B2B Affiliate Intern",
+    "2026 Winter Internship (2027年2・3月夏季インターンシップ)",
+    "Finance ERP Systems Intern"
    ],
-   "unique_ids": 7
+   "unique_ids": 10
   }
  }
 }
