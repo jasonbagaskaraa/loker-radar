@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796716761.0296834,
-  "linkedin": 1796716280.6410651
+  "kalibrr": 1796716881.1434379,
+  "linkedin": 1796716881.1434379
  },
  "last_run": {
-  "at": "2026-12-08T07:59:21.029665+00:00",
+  "at": "2026-12-08T08:01:21.143420+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 0,
+  "passed_filter": 1,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -66,7 +67,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-08T07:59:21.029665+00:00",
+   "at": "2026-12-08T08:01:21.143420+00:00",
    "error": "",
    "fetched": 281,
    "newest_posted": "2026-12-08T07:12:02.413063+00:00",
@@ -81,19 +82,19 @@
    "unique_ids": 278
   },
   "linkedin": {
-   "at": "2026-12-08T07:51:20.641047+00:00",
+   "at": "2026-12-08T08:01:21.143420+00:00",
    "error": "",
-   "fetched": 10,
+   "fetched": 7,
    "newest_posted": "2026-12-08",
    "oldest_posted": "2026-12-07",
    "sample_titles": [
     "Cloud Engineer Intern",
-    "Product Owner (Internship)",
     "CX Operations Intern",
-    "Finance ERP Systems Intern",
-    "Power Apps Consultant"
+    "Product Owner (Internship)",
+    "Power Apps Consultant",
+    "iOS Developer Junior"
    ],
-   "unique_ids": 10
+   "unique_ids": 7
   }
  }
 }
