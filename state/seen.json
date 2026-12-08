@@ -15,11 +15,11 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796746652.3690722,
+  "kalibrr": 1796746772.6524997,
   "linkedin": 1796746292.233699
  },
  "last_run": {
-  "at": "2026-12-08T16:17:32.369054+00:00",
+  "at": "2026-12-08T16:19:32.652481+00:00",
   "checked": [
    "kalibrr"
   ],
@@ -70,7 +70,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-08T16:17:32.369054+00:00",
+   "at": "2026-12-08T16:19:32.652481+00:00",
    "error": "",
    "fetched": 282,
    "newest_posted": "2026-12-08T09:43:38.776310+00:00",
@@ -82,7 +82,7 @@
     "General Affairs Intern",
     "Corporate Secretary Intern"
    ],
-   "unique_ids": 277
+   "unique_ids": 279
   },
   "linkedin": {
    "at": "2026-12-08T16:11:32.233677+00:00",
