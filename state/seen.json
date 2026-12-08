@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796701148.6005018,
-  "linkedin": 1796700668.1812112
+  "kalibrr": 1796701268.601009,
+  "linkedin": 1796701268.601009
  },
  "last_run": {
-  "at": "2026-12-08T03:39:08.600484+00:00",
+  "at": "2026-12-08T03:41:08.600991+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -30,8 +31,8 @@
  },
  "query_diag": {
   "kalibrr:intern": {
-   "count": 258,
-   "n": 258,
+   "count": 259,
+   "n": 259,
    "newest": "2026-12-08T03:32:21.625626+00:00",
    "pages": 6
   },
@@ -66,9 +67,9 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-08T03:39:08.600484+00:00",
+   "at": "2026-12-08T03:41:08.600991+00:00",
    "error": "",
-   "fetched": 280,
+   "fetched": 281,
    "newest_posted": "2026-12-08T03:32:21.625626+00:00",
    "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
    "sample_titles": [
@@ -78,21 +79,16 @@
     "Talent Acquisition Intern",
     "General Affairs Intern"
    ],
-   "unique_ids": 274
+   "unique_ids": 277
   },
   "linkedin": {
-   "at": "2026-12-08T03:31:08.181194+00:00",
-   "error": "",
-   "fetched": 4,
-   "newest_posted": "2026-12-07",
-   "oldest_posted": "2026-12-07",
-   "sample_titles": [
-    "Cloud Engineer Intern",
-    "CX Operations Intern",
-    "Product Owner (Internship)",
-    "Talent Pool – Connect with DANA!"
-   ],
-   "unique_ids": 4
+   "at": "2026-12-08T03:41:08.600991+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
