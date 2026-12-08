@@ -15,13 +15,12 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796735480.8001292,
+  "kalibrr": 1796735601.10421,
   "linkedin": 1796735480.8001292
  },
  "last_run": {
-  "at": "2026-12-08T13:11:20.800114+00:00",
+  "at": "2026-12-08T13:13:21.104180+00:00",
   "checked": [
-   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -69,7 +68,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-08T13:11:20.800114+00:00",
+   "at": "2026-12-08T13:13:21.104180+00:00",
    "error": "",
    "fetched": 282,
    "newest_posted": "2026-12-08T09:43:38.776310+00:00",
@@ -81,7 +80,7 @@
     "Talent Acquisition Intern",
     "General Affairs Intern"
    ],
-   "unique_ids": 278
+   "unique_ids": 279
   },
   "linkedin": {
    "at": "2026-12-08T13:11:20.800114+00:00",
