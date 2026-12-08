@@ -9,22 +9,23 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 4,
+   "fails": 0,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796740172.5166144,
-  "linkedin": 1796739692.7803335
+  "kalibrr": 1796740292.9284432,
+  "linkedin": 1796740292.9284432
  },
  "last_run": {
-  "at": "2026-12-08T14:29:32.516594+00:00",
+  "at": "2026-12-08T14:31:32.928421+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
-  "matched_new": 0,
-  "passed_filter": 0,
+  "matched_new": 1,
+  "passed_filter": 1,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -43,6 +44,7 @@
   }
  },
  "seen": {
+  "LinkedIn:4479300586": "2026-12-08T14:31:32.928421+00:00",
   "LinkedIn:4496146344": "2026-12-05T16:28:49.377148+00:00",
   "LinkedIn:4496149223": "2026-12-05T16:28:49.377148+00:00",
   "LinkedIn:4497373701": "2026-12-04T13:43:45.595516+00:00",
@@ -58,6 +60,7 @@
   "x:center of excellence coe data migration intern|smart": "2026-12-07T20:10:57.349765+00:00",
   "x:cloud engineer intern|cloudmile": "2026-12-07T14:20:44.005720+00:00",
   "x:devsecops intern next level internship|mekari": "2026-12-05T16:28:49.377148+00:00",
+  "x:full stack engineer intern|wolftagon": "2026-12-08T14:31:32.928421+00:00",
   "x:goto financial data scientist intern kyc|goto group": "2026-12-04T13:43:45.595516+00:00",
   "x:information technology intern|kyoraku blowmolding indonesia": "2026-12-05T03:05:23.832167+00:00",
   "x:internship post sales master data penjamin kfd|kimia farma": "2026-12-07T06:10:08.233171+00:00",
@@ -68,7 +71,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-08T14:29:32.516594+00:00",
+   "at": "2026-12-08T14:31:32.928421+00:00",
    "error": "",
    "fetched": 282,
    "newest_posted": "2026-12-08T09:43:38.776310+00:00",
@@ -80,16 +83,22 @@
     "Talent Acquisition Intern",
     "General Affairs Intern"
    ],
-   "unique_ids": 278
+   "unique_ids": 277
   },
   "linkedin": {
-   "at": "2026-12-08T14:21:32.780313+00:00",
-   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "at": "2026-12-08T14:31:32.928421+00:00",
+   "error": "",
+   "fetched": 7,
+   "newest_posted": "2026-12-08",
+   "oldest_posted": "2026-12-07",
+   "sample_titles": [
+    "Full Stack Engineer Intern",
+    "Product Owner (Internship)",
+    "Power Apps Consultant",
+    "Software Engineer",
+    "iOS Developer Junior"
+   ],
+   "unique_ids": 7
   }
  }
 }
