@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796736572.2679968,
-  "linkedin": 1796736080.24805
+  "kalibrr": 1796736692.4362156,
+  "linkedin": 1796736692.4362156
  },
  "last_run": {
-  "at": "2026-12-08T13:29:32.267977+00:00",
+  "at": "2026-12-08T13:31:32.436195+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 0,
+  "passed_filter": 1,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -68,34 +69,34 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-08T13:29:32.267977+00:00",
+   "at": "2026-12-08T13:31:32.436195+00:00",
    "error": "",
    "fetched": 282,
    "newest_posted": "2026-12-08T09:43:38.776310+00:00",
    "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
    "sample_titles": [
     "Recruitment Intern",
-    "Accounting Intern",
     "Compliance Intern",
+    "Accounting Intern",
     "Talent Acquisition Intern",
     "General Affairs Intern"
    ],
-   "unique_ids": 278
+   "unique_ids": 279
   },
   "linkedin": {
-   "at": "2026-12-08T13:21:20.248029+00:00",
+   "at": "2026-12-08T13:31:32.436195+00:00",
    "error": "",
-   "fetched": 10,
+   "fetched": 7,
    "newest_posted": "2026-12-08",
    "oldest_posted": "2026-12-07",
    "sample_titles": [
     "Cloud Engineer Intern",
     "Product Owner (Internship)",
-    "Finance ERP Systems Intern",
     "Power Apps Consultant",
-    "Data Entry (Junior)"
+    "Software Engineer",
+    "iOS Developer Junior"
    ],
-   "unique_ids": 10
+   "unique_ids": 7
   }
  }
 }
