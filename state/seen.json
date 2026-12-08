@@ -5,7 +5,7 @@
    "warned": false
   },
   "kalibrr": {
-   "fails": 1,
+   "fails": 0,
    "warned": false
   },
   "linkedin": {
@@ -15,12 +15,13 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796773190.7773705,
-  "linkedin": 1796772710.5192707
+  "kalibrr": 1796773310.94215,
+  "linkedin": 1796773310.94215
  },
  "last_run": {
-  "at": "2026-12-08T23:39:50.777356+00:00",
+  "at": "2026-12-08T23:41:50.942136+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -70,28 +71,34 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-08T23:39:50.777356+00:00",
-   "error": "HTTP 521 dari https://www.kalibrr.com/kjs/job_board/search?limit=50&offset=0&text=intern&count",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "at": "2026-12-08T23:41:50.942136+00:00",
+   "error": "",
+   "fetched": 281,
+   "newest_posted": "2026-12-08T09:43:38.776310+00:00",
+   "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
+   "sample_titles": [
+    "Recruitment Intern",
+    "Compliance Intern",
+    "Accounting Intern",
+    "Talent Acquisition Intern",
+    "General Affairs Intern"
+   ],
+   "unique_ids": 277
   },
   "linkedin": {
-   "at": "2026-12-08T23:31:50.519256+00:00",
+   "at": "2026-12-08T23:41:50.942136+00:00",
    "error": "",
-   "fetched": 7,
+   "fetched": 10,
    "newest_posted": "2026-12-08",
    "oldest_posted": "2026-12-08",
    "sample_titles": [
-    "Full Stack Engineer Intern",
-    "Power Apps Consultant",
-    "Software Engineer",
-    "iOS Developer Junior",
-    "Application Developer - Malang (.NET)"
+    "Intern",
+    "Internship - Consulting - Workforce Transformation - Talent Pool",
+    "B2B Affiliate Intern",
+    "Operations Intern - Work Process Improvement",
+    "Operations Intern - OPS Training"
    ],
-   "unique_ids": 7
+   "unique_ids": 10
   }
  }
 }
