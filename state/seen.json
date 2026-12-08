@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796707148.4072108,
-  "linkedin": 1796706668.3012936
+  "kalibrr": 1796707269.0915685,
+  "linkedin": 1796707269.0915685
  },
  "last_run": {
-  "at": "2026-12-08T05:19:08.407194+00:00",
+  "at": "2026-12-08T05:21:09.091552+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 0,
+  "passed_filter": 1,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -66,7 +67,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-08T05:19:08.407194+00:00",
+   "at": "2026-12-08T05:21:09.091552+00:00",
    "error": "",
    "fetched": 280,
    "newest_posted": "2026-12-08T03:41:08.028003+00:00",
@@ -78,20 +79,20 @@
     "Talent Acquisition Intern",
     "General Affairs Intern"
    ],
-   "unique_ids": 276
+   "unique_ids": 277
   },
   "linkedin": {
-   "at": "2026-12-08T05:11:08.301277+00:00",
+   "at": "2026-12-08T05:21:09.091552+00:00",
    "error": "",
    "fetched": 10,
    "newest_posted": "2026-12-08",
    "oldest_posted": "2026-12-07",
    "sample_titles": [
+    "Cloud Engineer Intern",
+    "Product Owner (Internship)",
     "CX Operations Intern",
-    "Merchandise Analyst Intern",
-    "Internship Post Sales (Master Data Penjamin) - KFD",
-    "Business & Clinical Support Intern",
-    "Finance ERP Systems Intern"
+    "Finance ERP Systems Intern",
+    "Power Apps Consultant"
    ],
    "unique_ids": 10
   }
