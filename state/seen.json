@@ -5,7 +5,7 @@
    "warned": false
   },
   "kalibrr": {
-   "fails": 1,
+   "fails": 0,
    "warned": false
   },
   "linkedin": {
@@ -15,11 +15,11 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796707988.7265615,
+  "kalibrr": 1796708108.225871,
   "linkedin": 1796707868.395221
  },
  "last_run": {
-  "at": "2026-12-08T05:33:08.726544+00:00",
+  "at": "2026-12-08T05:35:08.225854+00:00",
   "checked": [
    "kalibrr"
   ],
@@ -66,13 +66,19 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-08T05:33:08.726544+00:00",
-   "error": "HTTP 502 dari https://www.kalibrr.com/kjs/job_board/search?limit=50&offset=0&text=magang&count",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "at": "2026-12-08T05:35:08.225854+00:00",
+   "error": "",
+   "fetched": 280,
+   "newest_posted": "2026-12-08T03:41:08.028003+00:00",
+   "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
+   "sample_titles": [
+    "Recruitment Intern",
+    "Compliance Intern",
+    "Accounting Intern",
+    "Talent Acquisition Intern",
+    "General Affairs Intern"
+   ],
+   "unique_ids": 277
   },
   "linkedin": {
    "at": "2026-12-08T05:31:08.395205+00:00",
