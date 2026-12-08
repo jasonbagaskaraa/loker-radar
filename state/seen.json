@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796729360.8827088,
-  "linkedin": 1796728880.975944
+  "kalibrr": 1796729480.8066506,
+  "linkedin": 1796729480.8066506
  },
  "last_run": {
-  "at": "2026-12-08T11:29:20.882691+00:00",
+  "at": "2026-12-08T11:31:20.806634+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -68,7 +69,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-08T11:29:20.882691+00:00",
+   "at": "2026-12-08T11:31:20.806634+00:00",
    "error": "",
    "fetched": 282,
    "newest_posted": "2026-12-08T09:43:38.776310+00:00",
@@ -80,22 +81,16 @@
     "Talent Acquisition Intern",
     "General Affairs Intern"
    ],
-   "unique_ids": 277
+   "unique_ids": 276
   },
   "linkedin": {
-   "at": "2026-12-08T11:21:20.975925+00:00",
-   "error": "",
-   "fetched": 10,
-   "newest_posted": "2026-12-08",
-   "oldest_posted": "2026-12-07",
-   "sample_titles": [
-    "Cloud Engineer Intern",
-    "Product Owner (Internship)",
-    "CX Operations Intern",
-    "Finance ERP Systems Intern",
-    "Power Apps Consultant"
-   ],
-   "unique_ids": 10
+   "at": "2026-12-08T11:31:20.806634+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
