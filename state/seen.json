@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796698149.1228037,
-  "linkedin": 1796697668.9687326
+  "kalibrr": 1796698268.6003885,
+  "linkedin": 1796698268.6003885
  },
  "last_run": {
-  "at": "2026-12-08T02:49:09.122785+00:00",
+  "at": "2026-12-08T02:51:08.600368+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -66,7 +67,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-08T02:49:09.122785+00:00",
+   "at": "2026-12-08T02:51:08.600368+00:00",
    "error": "",
    "fetched": 278,
    "newest_posted": "2026-12-07T09:32:59.086931+00:00",
@@ -81,19 +82,13 @@
    "unique_ids": 275
   },
   "linkedin": {
-   "at": "2026-12-08T02:41:08.968715+00:00",
-   "error": "",
-   "fetched": 10,
-   "newest_posted": "2026-12-08",
-   "oldest_posted": "2026-12-07",
-   "sample_titles": [
-    "CX Operations Intern",
-    "Merchandise Analyst Intern",
-    "Internship Post Sales (Master Data Penjamin) - KFD",
-    "Business & Clinical Support Intern",
-    "Marketing Operations Intern"
-   ],
-   "unique_ids": 10
+   "at": "2026-12-08T02:51:08.600368+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
