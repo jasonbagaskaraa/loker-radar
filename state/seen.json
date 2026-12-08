@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796717360.8785574,
-  "linkedin": 1796716881.1434379
+  "kalibrr": 1796717480.5065956,
+  "linkedin": 1796717480.5065956
  },
  "last_run": {
-  "at": "2026-12-08T08:09:20.878539+00:00",
+  "at": "2026-12-08T08:11:20.506577+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -66,7 +67,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-08T08:09:20.878539+00:00",
+   "at": "2026-12-08T08:11:20.506577+00:00",
    "error": "",
    "fetched": 281,
    "newest_posted": "2026-12-08T07:12:02.413063+00:00",
@@ -81,19 +82,13 @@
    "unique_ids": 278
   },
   "linkedin": {
-   "at": "2026-12-08T08:01:21.143420+00:00",
-   "error": "",
-   "fetched": 7,
-   "newest_posted": "2026-12-08",
-   "oldest_posted": "2026-12-07",
-   "sample_titles": [
-    "Cloud Engineer Intern",
-    "CX Operations Intern",
-    "Product Owner (Internship)",
-    "Power Apps Consultant",
-    "iOS Developer Junior"
-   ],
-   "unique_ids": 7
+   "at": "2026-12-08T08:11:20.506577+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
