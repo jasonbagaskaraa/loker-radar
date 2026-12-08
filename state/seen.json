@@ -15,25 +15,24 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796700668.1812112,
+  "kalibrr": 1796700788.4823642,
   "linkedin": 1796700668.1812112
  },
  "last_run": {
-  "at": "2026-12-08T03:31:08.181194+00:00",
+  "at": "2026-12-08T03:33:08.482347+00:00",
   "checked": [
-   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 1,
+  "passed_filter": 0,
   "profile_loaded": true,
   "skipped_old": 0
  },
  "query_diag": {
   "kalibrr:intern": {
-   "count": 257,
-   "n": 257,
-   "newest": "2026-12-08T02:57:01.124784+00:00",
+   "count": 258,
+   "n": 258,
+   "newest": "2026-12-08T03:32:21.625626+00:00",
    "pages": 6
   },
   "kalibrr:magang": {
@@ -67,19 +66,19 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-08T03:31:08.181194+00:00",
+   "at": "2026-12-08T03:33:08.482347+00:00",
    "error": "",
-   "fetched": 279,
-   "newest_posted": "2026-12-08T02:57:01.124784+00:00",
+   "fetched": 280,
+   "newest_posted": "2026-12-08T03:32:21.625626+00:00",
    "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
    "sample_titles": [
     "Recruitment Intern",
-    "Compliance Intern",
     "Accounting Intern",
+    "Compliance Intern",
     "Talent Acquisition Intern",
     "General Affairs Intern"
    ],
-   "unique_ids": 275
+   "unique_ids": 277
   },
   "linkedin": {
    "at": "2026-12-08T03:31:08.181194+00:00",
