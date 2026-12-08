@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796754574.0881805,
-  "linkedin": 1796754093.4741232
+  "kalibrr": 1796754694.1851187,
+  "linkedin": 1796754694.1851187
  },
  "last_run": {
-  "at": "2026-12-08T18:29:34.088160+00:00",
+  "at": "2026-12-08T18:31:34.185101+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 0,
+  "passed_filter": 1,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -70,7 +71,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-08T18:29:34.088160+00:00",
+   "at": "2026-12-08T18:31:34.185101+00:00",
    "error": "",
    "fetched": 281,
    "newest_posted": "2026-12-08T09:43:38.776310+00:00",
@@ -82,22 +83,22 @@
     "Talent Acquisition Intern",
     "General Affairs Intern"
    ],
-   "unique_ids": 277
+   "unique_ids": 278
   },
   "linkedin": {
-   "at": "2026-12-08T18:21:33.474103+00:00",
+   "at": "2026-12-08T18:31:34.185101+00:00",
    "error": "",
-   "fetched": 10,
+   "fetched": 7,
    "newest_posted": "2026-12-08",
    "oldest_posted": "2026-12-07",
    "sample_titles": [
-    "Product Owner (Internship)",
     "Full Stack Engineer Intern",
-    "Finance ERP Systems Intern",
+    "Product Owner (Internship)",
     "Power Apps Consultant",
-    "Data Entry (Junior)"
+    "Software Engineer",
+    "iOS Developer Junior"
    ],
-   "unique_ids": 10
+   "unique_ids": 7
   }
  }
 }
