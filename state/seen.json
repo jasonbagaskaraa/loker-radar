@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796748573.3799775,
-  "linkedin": 1796748093.2860122
+  "kalibrr": 1796748693.874694,
+  "linkedin": 1796748693.874694
  },
  "last_run": {
-  "at": "2026-12-08T16:49:33.379959+00:00",
+  "at": "2026-12-08T16:51:33.874677+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -70,7 +71,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-08T16:49:33.379959+00:00",
+   "at": "2026-12-08T16:51:33.874677+00:00",
    "error": "",
    "fetched": 282,
    "newest_posted": "2026-12-08T09:43:38.776310+00:00",
@@ -85,19 +86,13 @@
    "unique_ids": 277
   },
   "linkedin": {
-   "at": "2026-12-08T16:41:33.285992+00:00",
-   "error": "",
-   "fetched": 10,
-   "newest_posted": "2026-12-08",
-   "oldest_posted": "2026-12-08",
-   "sample_titles": [
-    "Intern",
-    "Internship - Consulting - Workforce Transformation - Talent Pool",
-    "B2B Affiliate Intern",
-    "2026 Winter Internship (2027年2・3月夏季インターンシップ)",
-    "Finance ERP Systems Intern"
-   ],
-   "unique_ids": 10
+   "at": "2026-12-08T16:51:33.874677+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
