@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796768991.1835065,
-  "linkedin": 1796768510.3017602
+  "kalibrr": 1796769110.8520496,
+  "linkedin": 1796769110.8520496
  },
  "last_run": {
-  "at": "2026-12-08T22:29:51.183490+00:00",
+  "at": "2026-12-08T22:31:50.852034+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -70,7 +71,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-08T22:29:51.183490+00:00",
+   "at": "2026-12-08T22:31:50.852034+00:00",
    "error": "",
    "fetched": 281,
    "newest_posted": "2026-12-08T09:43:38.776310+00:00",
@@ -85,19 +86,13 @@
    "unique_ids": 277
   },
   "linkedin": {
-   "at": "2026-12-08T22:21:50.301745+00:00",
-   "error": "",
-   "fetched": 10,
-   "newest_posted": "2026-12-08",
-   "oldest_posted": "2026-12-08",
-   "sample_titles": [
-    "Full Stack Engineer Intern",
-    "Finance ERP Systems Intern",
-    "Power Apps Consultant",
-    "Intern",
-    "AI Content Creator (Paid Intern)"
-   ],
-   "unique_ids": 10
+   "at": "2026-12-08T22:31:50.852034+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
