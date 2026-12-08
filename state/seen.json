@@ -5,7 +5,7 @@
    "warned": false
   },
   "kalibrr": {
-   "fails": 1,
+   "fails": 0,
    "warned": false
   },
   "linkedin": {
@@ -15,11 +15,11 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796756733.3261318,
+  "kalibrr": 1796756854.194896,
   "linkedin": 1796756493.6384103
  },
  "last_run": {
-  "at": "2026-12-08T19:05:33.326102+00:00",
+  "at": "2026-12-08T19:07:34.194876+00:00",
   "checked": [
    "kalibrr"
   ],
@@ -70,13 +70,19 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-08T19:05:33.326102+00:00",
-   "error": "HTTP 521 dari https://www.kalibrr.com/kjs/job_board/search?limit=50&offset=50&text=intern&coun",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "at": "2026-12-08T19:07:34.194876+00:00",
+   "error": "",
+   "fetched": 281,
+   "newest_posted": "2026-12-08T09:43:38.776310+00:00",
+   "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
+   "sample_titles": [
+    "Recruitment Intern",
+    "Compliance Intern",
+    "Accounting Intern",
+    "Talent Acquisition Intern",
+    "General Affairs Intern"
+   ],
+   "unique_ids": 278
   },
   "linkedin": {
    "at": "2026-12-08T19:01:33.638388+00:00",
