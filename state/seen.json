@@ -15,12 +15,13 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796771390.4016092,
-  "linkedin": 1796770910.5022175
+  "kalibrr": 1796771511.046744,
+  "linkedin": 1796771511.046744
  },
  "last_run": {
-  "at": "2026-12-08T23:09:50.401594+00:00",
+  "at": "2026-12-08T23:11:51.046729+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -70,7 +71,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-08T23:09:50.401594+00:00",
+   "at": "2026-12-08T23:11:51.046729+00:00",
    "error": "",
    "fetched": 281,
    "newest_posted": "2026-12-08T09:43:38.776310+00:00",
@@ -85,19 +86,19 @@
    "unique_ids": 277
   },
   "linkedin": {
-   "at": "2026-12-08T23:01:50.502202+00:00",
+   "at": "2026-12-08T23:11:51.046729+00:00",
    "error": "",
-   "fetched": 7,
+   "fetched": 10,
    "newest_posted": "2026-12-08",
    "oldest_posted": "2026-12-08",
    "sample_titles": [
-    "Full Stack Engineer Intern",
-    "Power Apps Consultant",
-    "Software Engineer",
-    "iOS Developer Junior",
-    "Application Developer - Malang (.NET)"
+    "Intern",
+    "Internship - Consulting - Workforce Transformation - Talent Pool",
+    "B2B Affiliate Intern",
+    "Operations Intern - Work Process Improvement",
+    "Operations Intern - OPS Training"
    ],
-   "unique_ids": 7
+   "unique_ids": 10
   }
  }
 }
