@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796771990.9563577,
-  "linkedin": 1796771511.046744
+  "kalibrr": 1796772110.574427,
+  "linkedin": 1796772110.574427
  },
  "last_run": {
-  "at": "2026-12-08T23:19:50.956342+00:00",
+  "at": "2026-12-08T23:21:50.574412+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -70,7 +71,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-08T23:19:50.956342+00:00",
+   "at": "2026-12-08T23:21:50.574412+00:00",
    "error": "",
    "fetched": 281,
    "newest_posted": "2026-12-08T09:43:38.776310+00:00",
@@ -85,19 +86,13 @@
    "unique_ids": 278
   },
   "linkedin": {
-   "at": "2026-12-08T23:11:51.046729+00:00",
-   "error": "",
-   "fetched": 10,
-   "newest_posted": "2026-12-08",
-   "oldest_posted": "2026-12-08",
-   "sample_titles": [
-    "Intern",
-    "Internship - Consulting - Workforce Transformation - Talent Pool",
-    "B2B Affiliate Intern",
-    "Operations Intern - Work Process Improvement",
-    "Operations Intern - OPS Training"
-   ],
-   "unique_ids": 10
+   "at": "2026-12-08T23:21:50.574412+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
