@@ -9,22 +9,23 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 2,
+   "fails": 0,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796702348.8757362,
-  "linkedin": 1796701868.2814813
+  "kalibrr": 1796702468.248078,
+  "linkedin": 1796702468.248078
  },
  "last_run": {
-  "at": "2026-12-08T03:59:08.875715+00:00",
+  "at": "2026-12-08T04:01:08.248061+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 0,
+  "passed_filter": 1,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -66,7 +67,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-08T03:59:08.875715+00:00",
+   "at": "2026-12-08T04:01:08.248061+00:00",
    "error": "",
    "fetched": 281,
    "newest_posted": "2026-12-08T03:41:08.028003+00:00",
@@ -78,16 +79,22 @@
     "Talent Acquisition Intern",
     "General Affairs Intern"
    ],
-   "unique_ids": 278
+   "unique_ids": 277
   },
   "linkedin": {
-   "at": "2026-12-08T03:51:08.281464+00:00",
-   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "at": "2026-12-08T04:01:08.248061+00:00",
+   "error": "",
+   "fetched": 6,
+   "newest_posted": "2026-12-08",
+   "oldest_posted": "2026-12-07",
+   "sample_titles": [
+    "Cloud Engineer Intern",
+    "CX Operations Intern",
+    "Product Owner (Internship)",
+    "Power Apps Consultant",
+    "Application Developer - Malang (.NET)"
+   ],
+   "unique_ids": 6
   }
  }
 }
