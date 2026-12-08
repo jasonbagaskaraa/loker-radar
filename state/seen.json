@@ -9,22 +9,23 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 1,
+   "fails": 0,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796717960.5215352,
-  "linkedin": 1796717480.5065956
+  "kalibrr": 1796718080.99885,
+  "linkedin": 1796718080.99885
  },
  "last_run": {
-  "at": "2026-12-08T08:19:20.521518+00:00",
+  "at": "2026-12-08T08:21:20.998833+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 0,
+  "passed_filter": 1,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -66,7 +67,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-08T08:19:20.521518+00:00",
+   "at": "2026-12-08T08:21:20.998833+00:00",
    "error": "",
    "fetched": 281,
    "newest_posted": "2026-12-08T07:12:02.413063+00:00",
@@ -81,13 +82,19 @@
    "unique_ids": 278
   },
   "linkedin": {
-   "at": "2026-12-08T08:11:20.506577+00:00",
-   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "at": "2026-12-08T08:21:20.998833+00:00",
+   "error": "",
+   "fetched": 10,
+   "newest_posted": "2026-12-08",
+   "oldest_posted": "2026-12-07",
+   "sample_titles": [
+    "Cloud Engineer Intern",
+    "Product Owner (Internship)",
+    "CX Operations Intern",
+    "Finance ERP Systems Intern",
+    "Power Apps Consultant"
+   ],
+   "unique_ids": 10
   }
  }
 }
