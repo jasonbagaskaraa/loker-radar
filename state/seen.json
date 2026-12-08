@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796731760.8558888,
-  "linkedin": 1796731281.1194444
+  "kalibrr": 1796731880.5432909,
+  "linkedin": 1796731880.5432909
  },
  "last_run": {
-  "at": "2026-12-08T12:09:20.855870+00:00",
+  "at": "2026-12-08T12:11:20.543274+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -68,34 +69,28 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-08T12:09:20.855870+00:00",
+   "at": "2026-12-08T12:11:20.543274+00:00",
    "error": "",
    "fetched": 282,
    "newest_posted": "2026-12-08T09:43:38.776310+00:00",
    "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
    "sample_titles": [
     "Recruitment Intern",
-    "Compliance Intern",
     "Accounting Intern",
+    "Compliance Intern",
     "Talent Acquisition Intern",
     "General Affairs Intern"
    ],
-   "unique_ids": 279
+   "unique_ids": 278
   },
   "linkedin": {
-   "at": "2026-12-08T12:01:21.119426+00:00",
-   "error": "",
-   "fetched": 7,
-   "newest_posted": "2026-12-08",
-   "oldest_posted": "2026-12-07",
-   "sample_titles": [
-    "Cloud Engineer Intern",
-    "Product Owner (Internship)",
-    "Power Apps Consultant",
-    "Software Engineer",
-    "iOS Developer Junior"
-   ],
-   "unique_ids": 7
+   "at": "2026-12-08T12:11:20.543274+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
