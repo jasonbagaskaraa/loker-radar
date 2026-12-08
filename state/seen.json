@@ -5,26 +5,27 @@
    "warned": false
   },
   "kalibrr": {
-   "fails": 1,
+   "fails": 0,
    "warned": false
   },
   "linkedin": {
-   "fails": 4,
+   "fails": 0,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796722160.40798,
-  "linkedin": 1796721680.6258986
+  "kalibrr": 1796722281.0345712,
+  "linkedin": 1796722281.0345712
  },
  "last_run": {
-  "at": "2026-12-08T09:29:20.407960+00:00",
+  "at": "2026-12-08T09:31:21.034552+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 0,
+  "passed_filter": 1,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -66,22 +67,34 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-08T09:29:20.407960+00:00",
-   "error": "HTTP 502 dari https://www.kalibrr.com/kjs/job_board/search?limit=50&offset=250&text=intern&cou",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "at": "2026-12-08T09:31:21.034552+00:00",
+   "error": "",
+   "fetched": 281,
+   "newest_posted": "2026-12-08T07:12:02.413063+00:00",
+   "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
+   "sample_titles": [
+    "Recruitment Intern",
+    "Compliance Intern",
+    "Accounting Intern",
+    "Talent Acquisition Intern",
+    "General Affairs Intern"
+   ],
+   "unique_ids": 277
   },
   "linkedin": {
-   "at": "2026-12-08T09:21:20.625879+00:00",
-   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "at": "2026-12-08T09:31:21.034552+00:00",
+   "error": "",
+   "fetched": 7,
+   "newest_posted": "2026-12-08",
+   "oldest_posted": "2026-12-07",
+   "sample_titles": [
+    "Cloud Engineer Intern",
+    "CX Operations Intern",
+    "Product Owner (Internship)",
+    "Power Apps Consultant",
+    "iOS Developer Junior"
+   ],
+   "unique_ids": 7
   }
  }
 }
