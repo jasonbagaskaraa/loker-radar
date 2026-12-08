@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796743172.2844853,
-  "linkedin": 1796742692.3526964
+  "kalibrr": 1796743293.0404325,
+  "linkedin": 1796743293.0404325
  },
  "last_run": {
-  "at": "2026-12-08T15:19:32.284466+00:00",
+  "at": "2026-12-08T15:21:33.040415+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 0,
+  "passed_filter": 2,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -70,7 +71,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-08T15:19:32.284466+00:00",
+   "at": "2026-12-08T15:21:33.040415+00:00",
    "error": "",
    "fetched": 282,
    "newest_posted": "2026-12-08T09:43:38.776310+00:00",
@@ -82,20 +83,20 @@
     "Talent Acquisition Intern",
     "General Affairs Intern"
    ],
-   "unique_ids": 277
+   "unique_ids": 279
   },
   "linkedin": {
-   "at": "2026-12-08T15:11:32.352677+00:00",
+   "at": "2026-12-08T15:21:33.040415+00:00",
    "error": "",
    "fetched": 10,
    "newest_posted": "2026-12-08",
-   "oldest_posted": "2026-12-08",
+   "oldest_posted": "2026-12-07",
    "sample_titles": [
-    "Intern",
-    "Internship - Consulting - Workforce Transformation - Talent Pool",
-    "B2B Affiliate Intern",
-    "2026 Winter Internship (2027年2・3月夏季インターンシップ)",
-    "Finance ERP Systems Intern"
+    "Product Owner (Internship)",
+    "Full Stack Engineer Intern",
+    "Finance ERP Systems Intern",
+    "Power Apps Consultant",
+    "Data Entry (Junior)"
    ],
    "unique_ids": 10
   }
