@@ -9,22 +9,23 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 1,
+   "fails": 0,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796752173.9115944,
-  "linkedin": 1796751693.7322705
+  "kalibrr": 1796752294.1731007,
+  "linkedin": 1796752294.1731007
  },
  "last_run": {
-  "at": "2026-12-08T17:49:33.911576+00:00",
+  "at": "2026-12-08T17:51:34.173081+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 0,
+  "passed_filter": 2,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -70,7 +71,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-08T17:49:33.911576+00:00",
+   "at": "2026-12-08T17:51:34.173081+00:00",
    "error": "",
    "fetched": 281,
    "newest_posted": "2026-12-08T09:43:38.776310+00:00",
@@ -85,13 +86,19 @@
    "unique_ids": 277
   },
   "linkedin": {
-   "at": "2026-12-08T17:41:33.732250+00:00",
-   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "at": "2026-12-08T17:51:34.173081+00:00",
+   "error": "",
+   "fetched": 10,
+   "newest_posted": "2026-12-08",
+   "oldest_posted": "2026-12-07",
+   "sample_titles": [
+    "Product Owner (Internship)",
+    "Full Stack Engineer Intern",
+    "Finance ERP Systems Intern",
+    "Power Apps Consultant",
+    "Data Entry (Junior)"
+   ],
+   "unique_ids": 10
   }
  }
 }
