@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796842840.743155,
-  "linkedin": 1796842360.3850183
+  "kalibrr": 1796842960.4872947,
+  "linkedin": 1796842960.4872947
  },
  "last_run": {
-  "at": "2026-12-09T19:00:40.743133+00:00",
+  "at": "2026-12-09T19:02:40.487275+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -78,7 +79,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-09T19:00:40.743133+00:00",
+   "at": "2026-12-09T19:02:40.487275+00:00",
    "error": "",
    "fetched": 284,
    "newest_posted": "2026-12-09T11:42:23.611521+00:00",
@@ -90,22 +91,16 @@
     "Compliance Intern",
     "Talent Acquisition Intern"
    ],
-   "unique_ids": 279
+   "unique_ids": 281
   },
   "linkedin": {
-   "at": "2026-12-09T18:52:40.384993+00:00",
-   "error": "",
-   "fetched": 10,
-   "newest_posted": "2026-12-09",
-   "oldest_posted": "2026-12-08",
-   "sample_titles": [
-    "IT Intern (Period: January 2027)",
-    "Internship - Consulting - SAP",
-    "Knowledge Management & Digital Library Intern",
-    "Data Center Operations Trainee, AWS Data Center Operation",
-    "Internship"
-   ],
-   "unique_ids": 10
+   "at": "2026-12-09T19:02:40.487275+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
