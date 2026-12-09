@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796824227.4702206,
-  "linkedin": 1796823747.178414
+  "kalibrr": 1796824347.3065827,
+  "linkedin": 1796824347.3065827
  },
  "last_run": {
-  "at": "2026-12-09T13:50:27.470201+00:00",
+  "at": "2026-12-09T13:52:27.306565+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 1,
+  "passed_filter": 3,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -78,7 +79,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-09T13:50:27.470201+00:00",
+   "at": "2026-12-09T13:52:27.306565+00:00",
    "error": "",
    "fetched": 287,
    "newest_posted": "2026-12-09T11:42:23.611521+00:00",
@@ -93,16 +94,16 @@
    "unique_ids": 284
   },
   "linkedin": {
-   "at": "2026-12-09T13:42:27.178397+00:00",
+   "at": "2026-12-09T13:52:27.306565+00:00",
    "error": "",
    "fetched": 10,
    "newest_posted": "2026-12-09",
    "oldest_posted": "2026-12-08",
    "sample_titles": [
+    "IT Intern (Period: January 2027)",
     "Internship",
-    "Engineering Intern - Life Cycle Management (LCM)",
-    "Operations Intern - Work Process Improvement",
     "Operations Intern - OPS Training",
+    "Data Entry Junior (IT)",
     "AI & Robotics Engineering Intern"
    ],
    "unique_ids": 10
