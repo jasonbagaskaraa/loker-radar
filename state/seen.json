@@ -9,30 +9,31 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 2,
+   "fails": 0,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796789401.599748,
-  "linkedin": 1796788921.424263
+  "kalibrr": 1796789521.9855127,
+  "linkedin": 1796789521.9855127
  },
  "last_run": {
-  "at": "2026-12-09T04:10:01.599736+00:00",
+  "at": "2026-12-09T04:12:01.985501+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 1,
+  "passed_filter": 2,
   "profile_loaded": true,
   "skipped_old": 0
  },
  "query_diag": {
   "kalibrr:intern": {
-   "count": 259,
-   "n": 259,
-   "newest": "2026-12-09T03:40:50.667790+00:00",
+   "count": 260,
+   "n": 260,
+   "newest": "2026-12-09T04:11:53.479061+00:00",
    "pages": 6
   },
   "kalibrr:magang": {
@@ -74,28 +75,34 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-09T04:10:01.599736+00:00",
+   "at": "2026-12-09T04:12:01.985501+00:00",
    "error": "",
-   "fetched": 282,
-   "newest_posted": "2026-12-09T03:40:50.667790+00:00",
+   "fetched": 283,
+   "newest_posted": "2026-12-09T04:11:53.479061+00:00",
    "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
    "sample_titles": [
+    "Finance Intern",
     "Recruitment Intern",
-    "Compliance Intern",
     "Accounting Intern",
-    "Talent Acquisition Intern",
-    "General Affairs Intern"
+    "Compliance Intern",
+    "Talent Acquisition Intern"
    ],
-   "unique_ids": 278
+   "unique_ids": 231
   },
   "linkedin": {
-   "at": "2026-12-09T04:02:01.424251+00:00",
-   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "at": "2026-12-09T04:12:01.985501+00:00",
+   "error": "",
+   "fetched": 10,
+   "newest_posted": "2026-12-09",
+   "oldest_posted": "2026-12-08",
+   "sample_titles": [
+    "Data Intern",
+    "Intern",
+    "Internship - Consulting - Workforce Transformation - Talent Pool",
+    "B2B Affiliate Intern",
+    "Operations & Science Intern (CLIP)"
+   ],
+   "unique_ids": 10
   }
  }
 }
