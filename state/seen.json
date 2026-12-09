@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796800814.1512897,
-  "linkedin": 1796800333.4896395
+  "kalibrr": 1796800933.3175886,
+  "linkedin": 1796800933.3175886
  },
  "last_run": {
-  "at": "2026-12-09T07:20:14.151268+00:00",
+  "at": "2026-12-09T07:22:13.317567+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 1,
+  "passed_filter": 2,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -74,7 +75,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-09T07:20:14.151268+00:00",
+   "at": "2026-12-09T07:22:13.317567+00:00",
    "error": "",
    "fetched": 287,
    "newest_posted": "2026-12-09T06:14:57.640617+00:00",
@@ -86,20 +87,20 @@
     "Talent Acquisition Intern",
     "General Affairs Intern"
    ],
-   "unique_ids": 282
+   "unique_ids": 283
   },
   "linkedin": {
-   "at": "2026-12-09T07:12:13.489617+00:00",
+   "at": "2026-12-09T07:22:13.317567+00:00",
    "error": "",
    "fetched": 10,
    "newest_posted": "2026-12-09",
    "oldest_posted": "2026-12-08",
    "sample_titles": [
     "Internship",
+    "Operations Intern - OPS Training",
     "Intern",
-    "B2B Affiliate Intern",
-    "Operations Intern - Work Process Improvement",
-    "Operations Intern - OPS Training"
+    "Associate - Consulting - SAP (Talent Pool) - Placement Yogyakarta",
+    "AI Content Creator (Paid Intern)"
    ],
    "unique_ids": 10
   }
