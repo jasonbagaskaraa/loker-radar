@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 1,
+   "fails": 0,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796803213.427378,
-  "linkedin": 1796802733.7513888
+  "kalibrr": 1796803334.1126306,
+  "linkedin": 1796803334.1126306
  },
  "last_run": {
-  "at": "2026-12-09T08:00:13.427355+00:00",
+  "at": "2026-12-09T08:02:14.112606+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -74,7 +75,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-09T08:00:13.427355+00:00",
+   "at": "2026-12-09T08:02:14.112606+00:00",
    "error": "",
    "fetched": 287,
    "newest_posted": "2026-12-09T07:39:36.502128+00:00",
@@ -86,16 +87,20 @@
     "Talent Acquisition Intern",
     "General Affairs Intern"
    ],
-   "unique_ids": 283
+   "unique_ids": 284
   },
   "linkedin": {
-   "at": "2026-12-09T07:52:13.751369+00:00",
-   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "at": "2026-12-09T08:02:14.112606+00:00",
+   "error": "",
+   "fetched": 3,
+   "newest_posted": "2026-12-09",
+   "oldest_posted": "2026-12-08",
+   "sample_titles": [
+    "Internship",
+    "Software Engineer",
+    "Operations Intern - OPS Training"
+   ],
+   "unique_ids": 3
   }
  }
 }
