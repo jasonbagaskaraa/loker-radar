@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 1,
+   "fails": 2,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796788801.2986271,
-  "linkedin": 1796788321.5167177
+  "kalibrr": 1796788921.424263,
+  "linkedin": 1796788921.424263
  },
  "last_run": {
-  "at": "2026-12-09T04:00:01.298616+00:00",
+  "at": "2026-12-09T04:02:01.424251+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -74,7 +75,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-09T04:00:01.298616+00:00",
+   "at": "2026-12-09T04:02:01.424251+00:00",
    "error": "",
    "fetched": 282,
    "newest_posted": "2026-12-09T03:40:50.667790+00:00",
@@ -86,10 +87,10 @@
     "Talent Acquisition Intern",
     "General Affairs Intern"
    ],
-   "unique_ids": 278
+   "unique_ids": 279
   },
   "linkedin": {
-   "at": "2026-12-09T03:52:01.516704+00:00",
+   "at": "2026-12-09T04:02:01.424251+00:00",
    "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
    "fetched": 0,
    "newest_posted": "",
