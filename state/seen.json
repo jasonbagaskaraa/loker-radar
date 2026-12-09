@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796812814.7743554,
-  "linkedin": 1796812335.1785834
+  "kalibrr": 1796812935.1619477,
+  "linkedin": 1796812935.1619477
  },
  "last_run": {
-  "at": "2026-12-09T10:40:14.774336+00:00",
+  "at": "2026-12-09T10:42:15.161924+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 1,
+  "passed_filter": 2,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -76,7 +77,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-09T10:40:14.774336+00:00",
+   "at": "2026-12-09T10:42:15.161924+00:00",
    "error": "",
    "fetched": 286,
    "newest_posted": "2026-12-09T07:39:36.502128+00:00",
@@ -88,21 +89,22 @@
     "Compliance Intern",
     "Talent Acquisition Intern"
    ],
-   "unique_ids": 281
+   "unique_ids": 282
   },
   "linkedin": {
-   "at": "2026-12-09T10:32:15.178560+00:00",
+   "at": "2026-12-09T10:42:15.161924+00:00",
    "error": "",
-   "fetched": 4,
+   "fetched": 10,
    "newest_posted": "2026-12-09",
    "oldest_posted": "2026-12-08",
    "sample_titles": [
-    "AI & Robotics Engineering Intern",
     "Internship",
-    "Software Engineer",
+    "Engineering Intern - Life Cycle Management (LCM)",
+    "B2B Affiliate Intern",
+    "Operations Intern - Work Process Improvement",
     "Operations Intern - OPS Training"
    ],
-   "unique_ids": 4
+   "unique_ids": 10
   }
  }
 }
