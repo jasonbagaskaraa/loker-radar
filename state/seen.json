@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796791801.3644488,
-  "linkedin": 1796791321.2144415
+  "kalibrr": 1796791921.7383125,
+  "linkedin": 1796791921.7383125
  },
  "last_run": {
-  "at": "2026-12-09T04:50:01.364438+00:00",
+  "at": "2026-12-09T04:52:01.738301+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 1,
+  "passed_filter": 2,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -74,7 +75,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-09T04:50:01.364438+00:00",
+   "at": "2026-12-09T04:52:01.738301+00:00",
    "error": "",
    "fetched": 287,
    "newest_posted": "2026-12-09T04:37:09.310929+00:00",
@@ -86,20 +87,20 @@
     "Accounting Intern",
     "Talent Acquisition Intern"
    ],
-   "unique_ids": 284
+   "unique_ids": 283
   },
   "linkedin": {
-   "at": "2026-12-09T04:42:01.214431+00:00",
+   "at": "2026-12-09T04:52:01.738301+00:00",
    "error": "",
    "fetched": 10,
    "newest_posted": "2026-12-09",
    "oldest_posted": "2026-12-08",
    "sample_titles": [
-    "Data Intern",
+    "Internship",
+    "Operations Intern - OPS Training",
     "Intern",
-    "Internship - Consulting - Workforce Transformation - Talent Pool",
-    "B2B Affiliate Intern",
-    "Operations & Science Intern (CLIP)"
+    "Associate - Consulting - SAP (Talent Pool) - Placement Yogyakarta",
+    "AI Content Creator (Paid Intern)"
    ],
    "unique_ids": 10
   }
