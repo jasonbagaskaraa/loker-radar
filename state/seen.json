@@ -15,12 +15,13 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796792401.7167454,
-  "linkedin": 1796791921.7383125
+  "kalibrr": 1796792522.1091566,
+  "linkedin": 1796792522.1091566
  },
  "last_run": {
-  "at": "2026-12-09T05:00:01.716733+00:00",
+  "at": "2026-12-09T05:02:02.109145+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -74,34 +75,33 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-09T05:00:01.716733+00:00",
+   "at": "2026-12-09T05:02:02.109145+00:00",
    "error": "",
    "fetched": 287,
    "newest_posted": "2026-12-09T04:37:09.310929+00:00",
    "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
    "sample_titles": [
-    "Finance Intern",
     "Recruitment Intern",
     "Compliance Intern",
     "Accounting Intern",
-    "Talent Acquisition Intern"
+    "Talent Acquisition Intern",
+    "General Affairs Intern"
    ],
-   "unique_ids": 281
+   "unique_ids": 282
   },
   "linkedin": {
-   "at": "2026-12-09T04:52:01.738301+00:00",
+   "at": "2026-12-09T05:02:02.109145+00:00",
    "error": "",
-   "fetched": 10,
+   "fetched": 4,
    "newest_posted": "2026-12-09",
    "oldest_posted": "2026-12-08",
    "sample_titles": [
     "Internship",
-    "Operations Intern - OPS Training",
-    "Intern",
-    "Associate - Consulting - SAP (Talent Pool) - Placement Yogyakarta",
-    "AI Content Creator (Paid Intern)"
+    "Software Engineer",
+    "iOS Developer Junior",
+    "Operations Intern - OPS Training"
    ],
-   "unique_ids": 10
+   "unique_ids": 4
   }
  }
 }
