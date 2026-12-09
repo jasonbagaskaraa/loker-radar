@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796782201.6636767,
-  "linkedin": 1796781721.426153
+  "kalibrr": 1796782321.6509583,
+  "linkedin": 1796782321.6509583
  },
  "last_run": {
-  "at": "2026-12-09T02:10:01.663664+00:00",
+  "at": "2026-12-09T02:12:01.650938+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -32,7 +33,7 @@
   "kalibrr:intern": {
    "count": 258,
    "n": 258,
-   "newest": "2026-12-08T09:43:38.776310+00:00",
+   "newest": "2026-12-09T02:11:51.758414+00:00",
    "pages": 6
   },
   "kalibrr:magang": {
@@ -70,10 +71,10 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-09T02:10:01.663664+00:00",
+   "at": "2026-12-09T02:12:01.650938+00:00",
    "error": "",
    "fetched": 281,
-   "newest_posted": "2026-12-08T09:43:38.776310+00:00",
+   "newest_posted": "2026-12-09T02:11:51.758414+00:00",
    "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
    "sample_titles": [
     "Recruitment Intern",
@@ -85,19 +86,13 @@
    "unique_ids": 278
   },
   "linkedin": {
-   "at": "2026-12-09T02:02:01.426141+00:00",
-   "error": "",
-   "fetched": 7,
-   "newest_posted": "2026-12-08",
-   "oldest_posted": "2026-12-08",
-   "sample_titles": [
-    "Full Stack Engineer Intern",
-    "Power Apps Consultant",
-    "Software Engineer",
-    "iOS Developer Junior",
-    "Application Developer - Malang (.NET)"
-   ],
-   "unique_ids": 7
+   "at": "2026-12-09T02:12:01.650938+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
