@@ -15,12 +15,13 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796802014.1511984,
-  "linkedin": 1796801533.4546065
+  "kalibrr": 1796802133.2954018,
+  "linkedin": 1796802133.2954018
  },
  "last_run": {
-  "at": "2026-12-09T07:40:14.151178+00:00",
+  "at": "2026-12-09T07:42:13.295378+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -74,7 +75,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-09T07:40:14.151178+00:00",
+   "at": "2026-12-09T07:42:13.295378+00:00",
    "error": "",
    "fetched": 287,
    "newest_posted": "2026-12-09T07:39:36.502128+00:00",
@@ -89,17 +90,19 @@
    "unique_ids": 284
   },
   "linkedin": {
-   "at": "2026-12-09T07:32:13.454586+00:00",
+   "at": "2026-12-09T07:42:13.295378+00:00",
    "error": "",
-   "fetched": 3,
+   "fetched": 10,
    "newest_posted": "2026-12-09",
    "oldest_posted": "2026-12-08",
    "sample_titles": [
     "Internship",
-    "Software Engineer",
+    "Intern",
+    "B2B Affiliate Intern",
+    "Operations Intern - Work Process Improvement",
     "Operations Intern - OPS Training"
    ],
-   "unique_ids": 3
+   "unique_ids": 10
   }
  }
 }
