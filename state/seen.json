@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796850640.5616407,
-  "linkedin": 1796850160.4565141
+  "kalibrr": 1796850760.8554626,
+  "linkedin": 1796850760.8554626
  },
  "last_run": {
-  "at": "2026-12-09T21:10:40.561621+00:00",
+  "at": "2026-12-09T21:12:40.855442+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -78,7 +79,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-09T21:10:40.561621+00:00",
+   "at": "2026-12-09T21:12:40.855442+00:00",
    "error": "",
    "fetched": 284,
    "newest_posted": "2026-12-09T11:42:23.611521+00:00",
@@ -90,22 +91,16 @@
     "Compliance Intern",
     "Talent Acquisition Intern"
    ],
-   "unique_ids": 281
+   "unique_ids": 278
   },
   "linkedin": {
-   "at": "2026-12-09T21:02:40.456492+00:00",
-   "error": "",
-   "fetched": 5,
-   "newest_posted": "2026-12-09",
-   "oldest_posted": "2026-12-08",
-   "sample_titles": [
-    "Internship",
-    "Internship - Consulting - SAP",
-    "IT Intern (Period: January 2027)",
-    "Product Management Intern (Flight)",
-    "Operations Intern - OPS Training"
-   ],
-   "unique_ids": 5
+   "at": "2026-12-09T21:12:40.855442+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
