@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796847040.6607826,
-  "linkedin": 1796846561.1534321
+  "kalibrr": 1796847161.0740492,
+  "linkedin": 1796847161.0740492
  },
  "last_run": {
-  "at": "2026-12-09T20:10:40.660762+00:00",
+  "at": "2026-12-09T20:12:41.074027+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 1,
+  "passed_filter": 2,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -78,7 +79,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-09T20:10:40.660762+00:00",
+   "at": "2026-12-09T20:12:41.074027+00:00",
    "error": "",
    "fetched": 284,
    "newest_posted": "2026-12-09T11:42:23.611521+00:00",
@@ -90,22 +91,22 @@
     "Compliance Intern",
     "Talent Acquisition Intern"
    ],
-   "unique_ids": 279
+   "unique_ids": 278
   },
   "linkedin": {
-   "at": "2026-12-09T20:02:41.153411+00:00",
+   "at": "2026-12-09T20:12:41.074027+00:00",
    "error": "",
-   "fetched": 5,
+   "fetched": 10,
    "newest_posted": "2026-12-09",
    "oldest_posted": "2026-12-08",
    "sample_titles": [
     "Internship",
-    "Internship - Consulting - SAP",
-    "IT Intern (Period: January 2027)",
-    "Product Management Intern (Flight)",
-    "Operations Intern - OPS Training"
+    "Engineering Intern - Life Cycle Management (LCM)",
+    "Operations Intern - Work Process Improvement",
+    "Operations Intern - OPS Training",
+    "Knowledge Management & Digital Library Intern"
    ],
-   "unique_ids": 5
+   "unique_ids": 10
   }
  }
 }
