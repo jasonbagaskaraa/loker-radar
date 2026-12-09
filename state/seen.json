@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796810413.3615627,
-  "linkedin": 1796809934.0400293
+  "kalibrr": 1796810533.9884157,
+  "linkedin": 1796810533.9884157
  },
  "last_run": {
-  "at": "2026-12-09T10:00:13.361542+00:00",
+  "at": "2026-12-09T10:02:13.988395+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
-  "matched_new": 0,
-  "passed_filter": 1,
+  "matched_new": 1,
+  "passed_filter": 2,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -57,7 +58,9 @@
   "LinkedIn:4498632566": "2026-12-07T20:10:57.349765+00:00",
   "LinkedIn:4499072937": "2026-12-09T03:22:02.067467+00:00",
   "LinkedIn:4499226089": "2026-12-07T05:50:08.462758+00:00",
+  "LinkedIn:4499322131": "2026-12-09T10:02:13.988395+00:00",
   "x:ai content creator paid intern|asa indonesia": "2026-12-08T10:51:20.234040+00:00",
+  "x:ai robotics engineering intern|oriv global group": "2026-12-09T10:02:13.988395+00:00",
   "x:center of excellence coe data migration intern|smart": "2026-12-07T20:10:57.349765+00:00",
   "x:cloud engineer intern|cloudmile": "2026-12-07T14:20:44.005720+00:00",
   "x:data intern|tada": "2026-12-09T03:22:02.067467+00:00",
@@ -74,7 +77,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-09T10:00:13.361542+00:00",
+   "at": "2026-12-09T10:02:13.988395+00:00",
    "error": "",
    "fetched": 286,
    "newest_posted": "2026-12-09T07:39:36.502128+00:00",
@@ -86,22 +89,21 @@
     "Compliance Intern",
     "Talent Acquisition Intern"
    ],
-   "unique_ids": 281
+   "unique_ids": 282
   },
   "linkedin": {
-   "at": "2026-12-09T09:52:14.040008+00:00",
+   "at": "2026-12-09T10:02:13.988395+00:00",
    "error": "",
-   "fetched": 10,
+   "fetched": 4,
    "newest_posted": "2026-12-09",
    "oldest_posted": "2026-12-08",
    "sample_titles": [
+    "AI & Robotics Engineering Intern",
     "Internship",
-    "Operations Intern - OPS Training",
-    "Data Entry Junior (IT)",
-    "Intern",
-    "Associate - Consulting - SAP (Talent Pool) - Placement Yogyakarta"
+    "Software Engineer",
+    "Operations Intern - OPS Training"
    ],
-   "unique_ids": 10
+   "unique_ids": 4
   }
  }
 }
