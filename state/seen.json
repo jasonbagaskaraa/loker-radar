@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796794201.6107416,
-  "linkedin": 1796793722.0419548
+  "kalibrr": 1796794321.8228402,
+  "linkedin": 1796794321.8228402
  },
  "last_run": {
-  "at": "2026-12-09T05:30:01.610730+00:00",
+  "at": "2026-12-09T05:32:01.822828+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -74,7 +75,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-09T05:30:01.610730+00:00",
+   "at": "2026-12-09T05:32:01.822828+00:00",
    "error": "",
    "fetched": 287,
    "newest_posted": "2026-12-09T04:37:09.310929+00:00",
@@ -86,22 +87,16 @@
     "Talent Acquisition Intern",
     "General Affairs Intern"
    ],
-   "unique_ids": 284
+   "unique_ids": 283
   },
   "linkedin": {
-   "at": "2026-12-09T05:22:02.041943+00:00",
-   "error": "",
-   "fetched": 10,
-   "newest_posted": "2026-12-09",
-   "oldest_posted": "2026-12-08",
-   "sample_titles": [
-    "Internship",
-    "Operations Intern - OPS Training",
-    "Intern",
-    "Associate - Consulting - SAP (Talent Pool) - Placement Yogyakarta",
-    "AI Content Creator (Paid Intern)"
-   ],
-   "unique_ids": 10
+   "at": "2026-12-09T05:32:01.822828+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
