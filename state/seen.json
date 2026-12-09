@@ -9,22 +9,23 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 1,
+   "fails": 0,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796812215.017428,
-  "linkedin": 1796811734.8676252
+  "kalibrr": 1796812335.1785834,
+  "linkedin": 1796812335.1785834
  },
  "last_run": {
-  "at": "2026-12-09T10:30:15.017402+00:00",
+  "at": "2026-12-09T10:32:15.178560+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 1,
+  "passed_filter": 2,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -76,7 +77,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-09T10:30:15.017402+00:00",
+   "at": "2026-12-09T10:32:15.178560+00:00",
    "error": "",
    "fetched": 286,
    "newest_posted": "2026-12-09T07:39:36.502128+00:00",
@@ -88,16 +89,21 @@
     "Compliance Intern",
     "Talent Acquisition Intern"
    ],
-   "unique_ids": 277
+   "unique_ids": 283
   },
   "linkedin": {
-   "at": "2026-12-09T10:22:14.867598+00:00",
-   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "at": "2026-12-09T10:32:15.178560+00:00",
+   "error": "",
+   "fetched": 4,
+   "newest_posted": "2026-12-09",
+   "oldest_posted": "2026-12-08",
+   "sample_titles": [
+    "AI & Robotics Engineering Intern",
+    "Internship",
+    "Software Engineer",
+    "Operations Intern - OPS Training"
+   ],
+   "unique_ids": 4
   }
  }
 }
