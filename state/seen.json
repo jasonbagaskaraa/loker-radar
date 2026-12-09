@@ -9,22 +9,23 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 1,
+   "fails": 0,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796816414.451402,
-  "linkedin": 1796815934.7005157
+  "kalibrr": 1796816534.350557,
+  "linkedin": 1796816534.350557
  },
  "last_run": {
-  "at": "2026-12-09T11:40:14.451384+00:00",
+  "at": "2026-12-09T11:42:14.350539+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 1,
+  "passed_filter": 2,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -76,7 +77,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-09T11:40:14.451384+00:00",
+   "at": "2026-12-09T11:42:14.350539+00:00",
    "error": "",
    "fetched": 286,
    "newest_posted": "2026-12-09T07:39:36.502128+00:00",
@@ -91,13 +92,19 @@
    "unique_ids": 283
   },
   "linkedin": {
-   "at": "2026-12-09T11:32:14.700496+00:00",
-   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "at": "2026-12-09T11:42:14.350539+00:00",
+   "error": "",
+   "fetched": 10,
+   "newest_posted": "2026-12-09",
+   "oldest_posted": "2026-12-08",
+   "sample_titles": [
+    "Internship",
+    "Engineering Intern - Life Cycle Management (LCM)",
+    "B2B Affiliate Intern",
+    "Operations Intern - Work Process Improvement",
+    "Operations Intern - OPS Training"
+   ],
+   "unique_ids": 10
   }
  }
 }
