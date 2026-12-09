@@ -9,22 +9,23 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 1,
+   "fails": 0,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796777391.169767,
-  "linkedin": 1796776910.6657205
+  "kalibrr": 1796777511.1372366,
+  "linkedin": 1796777511.1372366
  },
  "last_run": {
-  "at": "2026-12-09T00:49:51.169752+00:00",
+  "at": "2026-12-09T00:51:51.137221+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 0,
+  "passed_filter": 2,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -70,7 +71,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-09T00:49:51.169752+00:00",
+   "at": "2026-12-09T00:51:51.137221+00:00",
    "error": "",
    "fetched": 281,
    "newest_posted": "2026-12-08T09:43:38.776310+00:00",
@@ -85,13 +86,19 @@
    "unique_ids": 278
   },
   "linkedin": {
-   "at": "2026-12-09T00:41:50.665705+00:00",
-   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "at": "2026-12-09T00:51:51.137221+00:00",
+   "error": "",
+   "fetched": 10,
+   "newest_posted": "2026-12-08",
+   "oldest_posted": "2026-12-08",
+   "sample_titles": [
+    "Full Stack Engineer Intern",
+    "Finance ERP Systems Intern",
+    "Operations Intern - OPS Training",
+    "Power Apps Consultant",
+    "Intern"
+   ],
+   "unique_ids": 10
   }
  }
 }
