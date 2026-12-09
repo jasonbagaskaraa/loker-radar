@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796804413.7356997,
-  "linkedin": 1796803933.96988
+  "kalibrr": 1796804533.339898,
+  "linkedin": 1796804533.339898
  },
  "last_run": {
-  "at": "2026-12-09T08:20:13.735675+00:00",
+  "at": "2026-12-09T08:22:13.339876+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 1,
+  "passed_filter": 2,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -74,32 +75,32 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-09T08:20:13.735675+00:00",
+   "at": "2026-12-09T08:22:13.339876+00:00",
    "error": "",
    "fetched": 286,
    "newest_posted": "2026-12-09T07:39:36.502128+00:00",
    "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
    "sample_titles": [
     "Recruitment Intern",
-    "Accounting Intern",
     "Compliance Intern",
+    "Accounting Intern",
     "Talent Acquisition Intern",
     "General Affairs Intern"
    ],
    "unique_ids": 282
   },
   "linkedin": {
-   "at": "2026-12-09T08:12:13.969854+00:00",
+   "at": "2026-12-09T08:22:13.339876+00:00",
    "error": "",
    "fetched": 10,
    "newest_posted": "2026-12-09",
    "oldest_posted": "2026-12-08",
    "sample_titles": [
     "Internship",
+    "Operations Intern - OPS Training",
+    "Data Entry Junior (IT)",
     "Intern",
-    "B2B Affiliate Intern",
-    "Operations Intern - Work Process Improvement",
-    "Operations Intern - OPS Training"
+    "Associate - Consulting - SAP (Talent Pool) - Placement Yogyakarta"
    ],
    "unique_ids": 10
   }
