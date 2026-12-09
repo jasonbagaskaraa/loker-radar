@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796790601.3332686,
-  "linkedin": 1796790121.1857884
+  "kalibrr": 1796790721.6771514,
+  "linkedin": 1796790721.6771514
  },
  "last_run": {
-  "at": "2026-12-09T04:30:01.333258+00:00",
+  "at": "2026-12-09T04:32:01.677141+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -30,9 +31,9 @@
  },
  "query_diag": {
   "kalibrr:intern": {
-   "count": 262,
-   "n": 262,
-   "newest": "2026-12-09T04:21:00.724404+00:00",
+   "count": 263,
+   "n": 263,
+   "newest": "2026-12-09T04:31:34.531080+00:00",
    "pages": 6
   },
   "kalibrr:magang": {
@@ -74,10 +75,10 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-09T04:30:01.333258+00:00",
+   "at": "2026-12-09T04:32:01.677141+00:00",
    "error": "",
-   "fetched": 285,
-   "newest_posted": "2026-12-09T04:21:00.724404+00:00",
+   "fetched": 286,
+   "newest_posted": "2026-12-09T04:31:34.531080+00:00",
    "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
    "sample_titles": [
     "Finance Intern",
@@ -89,19 +90,13 @@
    "unique_ids": 281
   },
   "linkedin": {
-   "at": "2026-12-09T04:22:01.185777+00:00",
-   "error": "",
-   "fetched": 10,
-   "newest_posted": "2026-12-09",
-   "oldest_posted": "2026-12-08",
-   "sample_titles": [
-    "Data Intern",
-    "Operations Intern - OPS Training",
-    "Intern",
-    "AI Content Creator (Paid Intern)",
-    "TS Implementation Engineer (L1)"
-   ],
-   "unique_ids": 10
+   "at": "2026-12-09T04:32:01.677141+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
