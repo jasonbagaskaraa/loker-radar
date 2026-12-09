@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 2,
+   "fails": 0,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796799613.3743963,
-  "linkedin": 1796799133.7766728
+  "kalibrr": 1796799733.9650424,
+  "linkedin": 1796799733.9650424
  },
  "last_run": {
-  "at": "2026-12-09T07:00:13.374375+00:00",
+  "at": "2026-12-09T07:02:13.965024+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -74,7 +75,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-09T07:00:13.374375+00:00",
+   "at": "2026-12-09T07:02:13.965024+00:00",
    "error": "",
    "fetched": 287,
    "newest_posted": "2026-12-09T06:14:57.640617+00:00",
@@ -89,13 +90,18 @@
    "unique_ids": 284
   },
   "linkedin": {
-   "at": "2026-12-09T06:52:13.776653+00:00",
-   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "at": "2026-12-09T07:02:13.965024+00:00",
+   "error": "",
+   "fetched": 4,
+   "newest_posted": "2026-12-09",
+   "oldest_posted": "2026-12-08",
+   "sample_titles": [
+    "Internship",
+    "Software Engineer",
+    "iOS Developer Junior",
+    "Operations Intern - OPS Training"
+   ],
+   "unique_ids": 4
   }
  }
 }
