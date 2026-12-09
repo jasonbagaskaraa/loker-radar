@@ -15,25 +15,24 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796816534.350557,
+  "kalibrr": 1796816654.2181535,
   "linkedin": 1796816534.350557
  },
  "last_run": {
-  "at": "2026-12-09T11:42:14.350539+00:00",
+  "at": "2026-12-09T11:44:14.218135+00:00",
   "checked": [
-   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 2,
+  "passed_filter": 1,
   "profile_loaded": true,
   "skipped_old": 0
  },
  "query_diag": {
   "kalibrr:intern": {
-   "count": 263,
-   "n": 263,
-   "newest": "2026-12-09T07:39:36.502128+00:00",
+   "count": 264,
+   "n": 264,
+   "newest": "2026-12-09T11:42:23.611521+00:00",
    "pages": 6
   },
   "kalibrr:magang": {
@@ -77,10 +76,10 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-09T11:42:14.350539+00:00",
+   "at": "2026-12-09T11:44:14.218135+00:00",
    "error": "",
-   "fetched": 286,
-   "newest_posted": "2026-12-09T07:39:36.502128+00:00",
+   "fetched": 287,
+   "newest_posted": "2026-12-09T11:42:23.611521+00:00",
    "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
    "sample_titles": [
     "Finance Intern",
