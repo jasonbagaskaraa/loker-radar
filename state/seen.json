@@ -15,24 +15,25 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796787602.014585,
-  "linkedin": 1796787122.1189675
+  "kalibrr": 1796787721.1943295,
+  "linkedin": 1796787721.1943295
  },
  "last_run": {
-  "at": "2026-12-09T03:40:02.014563+00:00",
+  "at": "2026-12-09T03:42:01.194319+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
-  "matched_new": 0,
-  "passed_filter": 0,
+  "matched_new": 1,
+  "passed_filter": 2,
   "profile_loaded": true,
   "skipped_old": 0
  },
  "query_diag": {
   "kalibrr:intern": {
-   "count": 258,
-   "n": 258,
-   "newest": "2026-12-09T02:11:51.758414+00:00",
+   "count": 259,
+   "n": 259,
+   "newest": "2026-12-09T03:40:50.667790+00:00",
    "pages": 6
   },
   "kalibrr:magang": {
@@ -43,6 +44,7 @@
   }
  },
  "seen": {
+  "Kalibrr:273000": "2026-12-09T03:42:01.194319+00:00",
   "LinkedIn:4479300586": "2026-12-08T14:31:32.928421+00:00",
   "LinkedIn:4496146344": "2026-12-05T16:28:49.377148+00:00",
   "LinkedIn:4496149223": "2026-12-05T16:28:49.377148+00:00",
@@ -65,6 +67,7 @@
   "x:goto financial data scientist intern kyc|goto group": "2026-12-04T13:43:45.595516+00:00",
   "x:information technology intern|kyoraku blowmolding indonesia": "2026-12-05T03:05:23.832167+00:00",
   "x:internship post sales master data penjamin kfd|kimia farma": "2026-12-07T06:10:08.233171+00:00",
+  "x:it governance strategy intern|kawasan industri indonesia": "2026-12-09T03:42:01.194319+00:00",
   "x:it helpdesk intern a176753|ai rudder": "2026-12-07T05:50:08.462758+00:00",
   "x:software engineer intern|astrnt": "2026-12-04T13:43:45.595516+00:00",
   "x:tencent cloud ai native solution architecture intern 6 months indonesia|tencent": "2026-12-04T13:43:45.595516+00:00",
@@ -72,34 +75,34 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-09T03:40:02.014563+00:00",
+   "at": "2026-12-09T03:42:01.194319+00:00",
    "error": "",
-   "fetched": 281,
-   "newest_posted": "2026-12-09T02:11:51.758414+00:00",
+   "fetched": 282,
+   "newest_posted": "2026-12-09T03:40:50.667790+00:00",
    "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
    "sample_titles": [
     "Recruitment Intern",
-    "Compliance Intern",
     "Accounting Intern",
+    "Compliance Intern",
     "Talent Acquisition Intern",
     "General Affairs Intern"
    ],
-   "unique_ids": 277
+   "unique_ids": 278
   },
   "linkedin": {
-   "at": "2026-12-09T03:32:02.118947+00:00",
+   "at": "2026-12-09T03:42:01.194319+00:00",
    "error": "",
-   "fetched": 6,
-   "newest_posted": "2026-12-08",
+   "fetched": 10,
+   "newest_posted": "2026-12-09",
    "oldest_posted": "2026-12-08",
    "sample_titles": [
-    "Power Apps Consultant",
-    "Software Engineer",
-    "iOS Developer Junior",
-    "Application Developer - Malang (.NET)",
-    "Operations Intern - OPS Training"
+    "Data Intern",
+    "Intern",
+    "Internship - Consulting - Workforce Transformation - Talent Pool",
+    "B2B Affiliate Intern",
+    "Operations Intern - Work Process Improvement"
    ],
-   "unique_ids": 6
+   "unique_ids": 10
   }
  }
 }
