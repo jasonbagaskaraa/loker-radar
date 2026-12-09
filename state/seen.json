@@ -9,22 +9,23 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 1,
+   "fails": 0,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796838027.5304625,
-  "linkedin": 1796837547.8640509
+  "kalibrr": 1796838147.456367,
+  "linkedin": 1796838147.456367
  },
  "last_run": {
-  "at": "2026-12-09T17:40:27.530444+00:00",
+  "at": "2026-12-09T17:42:27.456347+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 1,
+  "passed_filter": 3,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -78,7 +79,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-09T17:40:27.530444+00:00",
+   "at": "2026-12-09T17:42:27.456347+00:00",
    "error": "",
    "fetched": 284,
    "newest_posted": "2026-12-09T11:42:23.611521+00:00",
@@ -90,16 +91,22 @@
     "Compliance Intern",
     "Talent Acquisition Intern"
    ],
-   "unique_ids": 280
+   "unique_ids": 278
   },
   "linkedin": {
-   "at": "2026-12-09T17:32:27.864032+00:00",
-   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "at": "2026-12-09T17:42:27.456347+00:00",
+   "error": "",
+   "fetched": 10,
+   "newest_posted": "2026-12-09",
+   "oldest_posted": "2026-12-08",
+   "sample_titles": [
+    "Internship",
+    "Engineering Intern - Life Cycle Management (LCM)",
+    "Operations Intern - Work Process Improvement",
+    "Operations Intern - OPS Training",
+    "Knowledge Management & Digital Library Intern"
+   ],
+   "unique_ids": 10
   }
  }
 }
