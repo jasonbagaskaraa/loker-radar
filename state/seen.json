@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796844640.280982,
-  "linkedin": 1796844160.5250986
+  "kalibrr": 1796844760.527747,
+  "linkedin": 1796844760.527747
  },
  "last_run": {
-  "at": "2026-12-09T19:30:40.280960+00:00",
+  "at": "2026-12-09T19:32:40.527726+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 1,
+  "passed_filter": 2,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -78,7 +79,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-09T19:30:40.280960+00:00",
+   "at": "2026-12-09T19:32:40.527726+00:00",
    "error": "",
    "fetched": 284,
    "newest_posted": "2026-12-09T11:42:23.611521+00:00",
@@ -90,22 +91,22 @@
     "Compliance Intern",
     "Talent Acquisition Intern"
    ],
-   "unique_ids": 281
+   "unique_ids": 278
   },
   "linkedin": {
-   "at": "2026-12-09T19:22:40.525078+00:00",
+   "at": "2026-12-09T19:32:40.527726+00:00",
    "error": "",
-   "fetched": 10,
+   "fetched": 5,
    "newest_posted": "2026-12-09",
    "oldest_posted": "2026-12-08",
    "sample_titles": [
-    "IT Intern (Period: January 2027)",
+    "Internship",
     "Internship - Consulting - SAP",
-    "Knowledge Management & Digital Library Intern",
-    "Data Center Operations Trainee, AWS Data Center Operation",
-    "Internship"
+    "IT Intern (Period: January 2027)",
+    "Product Management Intern (Flight)",
+    "Operations Intern - OPS Training"
    ],
-   "unique_ids": 10
+   "unique_ids": 5
   }
  }
 }
