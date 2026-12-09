@@ -15,12 +15,13 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796805014.057566,
-  "linkedin": 1796804533.339898
+  "kalibrr": 1796805133.2330282,
+  "linkedin": 1796805133.2330282
  },
  "last_run": {
-  "at": "2026-12-09T08:30:14.057542+00:00",
+  "at": "2026-12-09T08:32:13.233006+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -74,7 +75,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-09T08:30:14.057542+00:00",
+   "at": "2026-12-09T08:32:13.233006+00:00",
    "error": "",
    "fetched": 286,
    "newest_posted": "2026-12-09T07:39:36.502128+00:00",
@@ -89,19 +90,17 @@
    "unique_ids": 282
   },
   "linkedin": {
-   "at": "2026-12-09T08:22:13.339876+00:00",
+   "at": "2026-12-09T08:32:13.233006+00:00",
    "error": "",
-   "fetched": 10,
+   "fetched": 3,
    "newest_posted": "2026-12-09",
    "oldest_posted": "2026-12-08",
    "sample_titles": [
     "Internship",
-    "Operations Intern - OPS Training",
-    "Data Entry Junior (IT)",
-    "Intern",
-    "Associate - Consulting - SAP (Talent Pool) - Placement Yogyakarta"
+    "Software Engineer",
+    "Operations Intern - OPS Training"
    ],
-   "unique_ids": 10
+   "unique_ids": 3
   }
  }
 }
