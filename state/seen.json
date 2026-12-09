@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796796601.277065,
-  "linkedin": 1796796121.4867594
+  "kalibrr": 1796796721.8426855,
+  "linkedin": 1796796721.8426855
  },
  "last_run": {
-  "at": "2026-12-09T06:10:01.277048+00:00",
+  "at": "2026-12-09T06:12:01.842674+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -30,9 +31,9 @@
  },
  "query_diag": {
   "kalibrr:intern": {
-   "count": 264,
-   "n": 264,
-   "newest": "2026-12-09T04:37:09.310929+00:00",
+   "count": 265,
+   "n": 265,
+   "newest": "2026-12-09T06:11:24.062251+00:00",
    "pages": 6
   },
   "kalibrr:magang": {
@@ -74,10 +75,10 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-09T06:10:01.277048+00:00",
+   "at": "2026-12-09T06:12:01.842674+00:00",
    "error": "",
-   "fetched": 287,
-   "newest_posted": "2026-12-09T04:37:09.310929+00:00",
+   "fetched": 288,
+   "newest_posted": "2026-12-09T06:11:24.062251+00:00",
    "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
    "sample_titles": [
     "Recruitment Intern",
@@ -86,21 +87,16 @@
     "Talent Acquisition Intern",
     "General Affairs Intern"
    ],
-   "unique_ids": 283
+   "unique_ids": 285
   },
   "linkedin": {
-   "at": "2026-12-09T06:02:01.486748+00:00",
-   "error": "",
-   "fetched": 4,
-   "newest_posted": "2026-12-09",
-   "oldest_posted": "2026-12-08",
-   "sample_titles": [
-    "Internship",
-    "Software Engineer",
-    "iOS Developer Junior",
-    "Operations Intern - OPS Training"
-   ],
-   "unique_ids": 4
+   "at": "2026-12-09T06:12:01.842674+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
