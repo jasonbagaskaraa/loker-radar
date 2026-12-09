@@ -9,22 +9,23 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 1,
+   "fails": 0,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796776190.8721948,
-  "linkedin": 1796775710.9032145
+  "kalibrr": 1796776310.482842,
+  "linkedin": 1796776310.482842
  },
  "last_run": {
-  "at": "2026-12-09T00:29:50.872180+00:00",
+  "at": "2026-12-09T00:31:50.482826+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 0,
+  "passed_filter": 1,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -70,28 +71,34 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-09T00:29:50.872180+00:00",
+   "at": "2026-12-09T00:31:50.482826+00:00",
    "error": "",
    "fetched": 281,
    "newest_posted": "2026-12-08T09:43:38.776310+00:00",
    "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
    "sample_titles": [
     "Recruitment Intern",
-    "Compliance Intern",
     "Accounting Intern",
+    "Compliance Intern",
     "Talent Acquisition Intern",
     "General Affairs Intern"
    ],
-   "unique_ids": 277
+   "unique_ids": 278
   },
   "linkedin": {
-   "at": "2026-12-09T00:21:50.903198+00:00",
-   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "at": "2026-12-09T00:31:50.482826+00:00",
+   "error": "",
+   "fetched": 7,
+   "newest_posted": "2026-12-08",
+   "oldest_posted": "2026-12-08",
+   "sample_titles": [
+    "Full Stack Engineer Intern",
+    "Power Apps Consultant",
+    "Software Engineer",
+    "iOS Developer Junior",
+    "Application Developer - Malang (.NET)"
+   ],
+   "unique_ids": 7
   }
  }
 }
