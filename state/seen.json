@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796815814.2510035,
-  "linkedin": 1796815334.5520623
+  "kalibrr": 1796815934.7005157,
+  "linkedin": 1796815934.7005157
  },
  "last_run": {
-  "at": "2026-12-09T11:30:14.250982+00:00",
+  "at": "2026-12-09T11:32:14.700496+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -76,7 +77,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-09T11:30:14.250982+00:00",
+   "at": "2026-12-09T11:32:14.700496+00:00",
    "error": "",
    "fetched": 286,
    "newest_posted": "2026-12-09T07:39:36.502128+00:00",
@@ -88,22 +89,16 @@
     "Compliance Intern",
     "Talent Acquisition Intern"
    ],
-   "unique_ids": 281
+   "unique_ids": 279
   },
   "linkedin": {
-   "at": "2026-12-09T11:22:14.552037+00:00",
-   "error": "",
-   "fetched": 10,
-   "newest_posted": "2026-12-09",
-   "oldest_posted": "2026-12-08",
-   "sample_titles": [
-    "Internship",
-    "Operations Intern - OPS Training",
-    "Data Entry Junior (IT)",
-    "AI & Robotics Engineering Intern",
-    "Associate - Consulting - SAP (Talent Pool) - Placement Yogyakarta"
-   ],
-   "unique_ids": 10
+   "at": "2026-12-09T11:32:14.700496+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
