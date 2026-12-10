@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796879452.9214773,
-  "linkedin": 1796878972.2147627
+  "kalibrr": 1796879573.1259997,
+  "linkedin": 1796879573.1259997
  },
  "last_run": {
-  "at": "2026-12-10T05:10:52.921463+00:00",
+  "at": "2026-12-10T05:12:53.125985+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 1,
+  "passed_filter": 2,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -80,7 +81,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-10T05:10:52.921463+00:00",
+   "at": "2026-12-10T05:12:53.125985+00:00",
    "error": "",
    "fetched": 284,
    "newest_posted": "2026-12-10T01:37:28.871299+00:00",
@@ -92,22 +93,22 @@
     "Compliance Intern",
     "Talent Acquisition Intern"
    ],
-   "unique_ids": 278
+   "unique_ids": 280
   },
   "linkedin": {
-   "at": "2026-12-10T05:02:52.214748+00:00",
+   "at": "2026-12-10T05:12:53.125985+00:00",
    "error": "",
-   "fetched": 5,
-   "newest_posted": "2026-12-10",
+   "fetched": 10,
+   "newest_posted": "2026-12-09",
    "oldest_posted": "2026-12-09",
    "sample_titles": [
+    "Internship",
+    "Engineering Intern - Life Cycle Management (LCM)",
+    "Knowledge Management & Digital Library Intern",
     "Internship - Consulting - SAP",
-    "IT Intern (Period: January 2027)",
-    "Software Engineer",
-    "Product Management Intern (Flight)",
-    "IT Engineer Intern ."
+    "IT Intern (Period: January 2027)"
    ],
-   "unique_ids": 5
+   "unique_ids": 10
   }
  }
 }
