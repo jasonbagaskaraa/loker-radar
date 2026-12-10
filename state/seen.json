@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796934089.38929,
-  "linkedin": 1796933609.2291908
+  "kalibrr": 1796934209.992039,
+  "linkedin": 1796934209.992039
  },
  "last_run": {
-  "at": "2026-12-10T20:21:29.389273+00:00",
+  "at": "2026-12-10T20:23:29.992022+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
-  "matched_new": 0,
-  "passed_filter": 1,
+  "matched_new": 1,
+  "passed_filter": 4,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -61,6 +62,7 @@
   "LinkedIn:4499339554": "2026-12-09T12:02:15.179117+00:00",
   "LinkedIn:4499646466": "2026-12-10T04:22:51.940072+00:00",
   "LinkedIn:4499650439": "2026-12-10T12:03:16.150501+00:00",
+  "LinkedIn:4499758363": "2026-12-10T20:23:29.992022+00:00",
   "LinkedIn:4500670200": "2026-12-10T07:13:02.282117+00:00",
   "x:ai application engineering intern|cloudmile": "2026-12-10T07:13:02.282117+00:00",
   "x:ai content creator paid intern|asa indonesia": "2026-12-08T10:51:20.234040+00:00",
@@ -79,12 +81,13 @@
   "x:it helpdesk intern a176753|ai rudder": "2026-12-07T05:50:08.462758+00:00",
   "x:it intern period january 2027|surya semesta internusa": "2026-12-09T12:02:15.179117+00:00",
   "x:software engineer intern|astrnt": "2026-12-04T13:43:45.595516+00:00",
+  "x:software engineer intern|dexa group": "2026-12-10T20:23:29.992022+00:00",
   "x:tencent cloud ai native solution architecture intern 6 months indonesia|tencent": "2026-12-04T13:43:45.595516+00:00",
   "x:test engineer intern|qwiik": "2026-12-05T16:28:49.377148+00:00"
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-10T20:21:29.389273+00:00",
+   "at": "2026-12-10T20:23:29.992022+00:00",
    "error": "",
    "fetched": 286,
    "newest_posted": "2026-12-10T09:54:15.379420+00:00",
@@ -99,17 +102,17 @@
    "unique_ids": 282
   },
   "linkedin": {
-   "at": "2026-12-10T20:13:29.229174+00:00",
+   "at": "2026-12-10T20:23:29.992022+00:00",
    "error": "",
    "fetched": 10,
    "newest_posted": "2026-12-10",
    "oldest_posted": "2026-12-10",
    "sample_titles": [
-    "AML and Regulatory Reporting Intern",
-    "PRGM Intern",
-    "Intern - Kaizen / Digitization Support",
+    "IT Business Analyst Intern (Period: January 2027)",
+    "Product Engineer Support Intern",
+    "Software Engineer Intern",
     "AI Application Engineering Intern",
-    "Actuarial Intern"
+    "Intern - Kaizen / Digitization Support"
    ],
    "unique_ids": 10
   }
