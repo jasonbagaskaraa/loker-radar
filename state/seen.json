@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796901062.7111537,
-  "linkedin": 1796900582.2210798
+  "kalibrr": 1796901182.7901447,
+  "linkedin": 1796901182.7901447
  },
  "last_run": {
-  "at": "2026-12-10T11:11:02.711139+00:00",
+  "at": "2026-12-10T11:13:02.790131+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -82,7 +83,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-10T11:11:02.711139+00:00",
+   "at": "2026-12-10T11:13:02.790131+00:00",
    "error": "",
    "fetched": 286,
    "newest_posted": "2026-12-10T09:54:15.379420+00:00",
@@ -97,19 +98,13 @@
    "unique_ids": 281
   },
   "linkedin": {
-   "at": "2026-12-10T11:03:02.221065+00:00",
-   "error": "",
-   "fetched": 6,
-   "newest_posted": "2026-12-10",
-   "oldest_posted": "2026-12-09",
-   "sample_titles": [
-    "AI Application Engineering Intern",
-    "Internship - Consulting - SAP",
-    "IT Intern (Period: January 2027)",
-    "Software Engineer",
-    "Product Engineer Support Intern"
-   ],
-   "unique_ids": 6
+   "at": "2026-12-10T11:13:02.790131+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
