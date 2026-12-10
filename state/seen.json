@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796887262.1904597,
-  "linkedin": 1796886782.2821302
+  "kalibrr": 1796887382.669075,
+  "linkedin": 1796887382.669075
  },
  "last_run": {
-  "at": "2026-12-10T07:21:02.190446+00:00",
+  "at": "2026-12-10T07:23:02.669062+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -82,7 +83,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-10T07:21:02.190446+00:00",
+   "at": "2026-12-10T07:23:02.669062+00:00",
    "error": "",
    "fetched": 284,
    "newest_posted": "2026-12-10T01:37:28.871299+00:00",
@@ -94,22 +95,16 @@
     "Compliance Intern",
     "Talent Acquisition Intern"
    ],
-   "unique_ids": 280
+   "unique_ids": 279
   },
   "linkedin": {
-   "at": "2026-12-10T07:13:02.282117+00:00",
-   "error": "",
-   "fetched": 10,
-   "newest_posted": "2026-12-10",
-   "oldest_posted": "2026-12-09",
-   "sample_titles": [
-    "Engineering Intern - Life Cycle Management (LCM)",
-    "AI Application Engineering Intern",
-    "Knowledge Management & Digital Library Intern",
-    "Internship - Consulting - SAP",
-    "IT Intern (Period: January 2027)"
-   ],
-   "unique_ids": 10
+   "at": "2026-12-10T07:23:02.669062+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
