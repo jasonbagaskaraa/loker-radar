@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796866851.5143793,
-  "linkedin": 1796866371.5194387
+  "kalibrr": 1796866971.3481297,
+  "linkedin": 1796866971.3481297
  },
  "last_run": {
-  "at": "2026-12-10T01:40:51.514364+00:00",
+  "at": "2026-12-10T01:42:51.348115+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 1,
+  "passed_filter": 2,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -78,7 +79,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-10T01:40:51.514364+00:00",
+   "at": "2026-12-10T01:42:51.348115+00:00",
    "error": "",
    "fetched": 284,
    "newest_posted": "2026-12-10T01:37:28.871299+00:00",
@@ -93,19 +94,19 @@
    "unique_ids": 281
   },
   "linkedin": {
-   "at": "2026-12-10T01:32:51.519424+00:00",
+   "at": "2026-12-10T01:42:51.348115+00:00",
    "error": "",
-   "fetched": 5,
+   "fetched": 10,
    "newest_posted": "2026-12-09",
    "oldest_posted": "2026-12-09",
    "sample_titles": [
     "Internship",
+    "Engineering Intern - Life Cycle Management (LCM)",
+    "Knowledge Management & Digital Library Intern",
     "Internship - Consulting - SAP",
-    "IT Intern (Period: January 2027)",
-    "Software Engineer",
-    "Product Management Intern (Flight)"
+    "IT Intern (Period: January 2027)"
    ],
-   "unique_ids": 5
+   "unique_ids": 10
   }
  }
 }
