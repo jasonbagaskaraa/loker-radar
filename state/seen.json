@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796908875.3823762,
-  "linkedin": 1796908395.9639325
+  "kalibrr": 1796908995.882154,
+  "linkedin": 1796908995.882154
  },
  "last_run": {
-  "at": "2026-12-10T13:21:15.382355+00:00",
+  "at": "2026-12-10T13:23:15.882133+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -84,7 +85,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-10T13:21:15.382355+00:00",
+   "at": "2026-12-10T13:23:15.882133+00:00",
    "error": "",
    "fetched": 286,
    "newest_posted": "2026-12-10T09:54:15.379420+00:00",
@@ -92,26 +93,20 @@
    "sample_titles": [
     "Finance Intern",
     "Recruitment Intern",
-    "Compliance Intern",
     "Accounting Intern",
+    "Compliance Intern",
     "Talent Acquisition Intern"
    ],
    "unique_ids": 280
   },
   "linkedin": {
-   "at": "2026-12-10T13:13:15.963909+00:00",
-   "error": "",
-   "fetched": 10,
-   "newest_posted": "2026-12-10",
-   "oldest_posted": "2026-12-09",
-   "sample_titles": [
-    "AML and Regulatory Reporting Intern",
-    "PRGM Intern",
-    "AI Application Engineering Intern",
-    "Knowledge Management & Digital Library Intern",
-    "Internship - Consulting - SAP"
-   ],
-   "unique_ids": 10
+   "at": "2026-12-10T13:23:15.882133+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
