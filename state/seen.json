@@ -9,22 +9,23 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 1,
+   "fails": 0,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796880652.5875938,
-  "linkedin": 1796880172.913717
+  "kalibrr": 1796880772.9760518,
+  "linkedin": 1796880772.9760518
  },
  "last_run": {
-  "at": "2026-12-10T05:30:52.587578+00:00",
+  "at": "2026-12-10T05:32:52.976037+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 1,
+  "passed_filter": 3,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -80,7 +81,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-10T05:30:52.587578+00:00",
+   "at": "2026-12-10T05:32:52.976037+00:00",
    "error": "",
    "fetched": 284,
    "newest_posted": "2026-12-10T01:37:28.871299+00:00",
@@ -92,16 +93,22 @@
     "Compliance Intern",
     "Talent Acquisition Intern"
    ],
-   "unique_ids": 276
+   "unique_ids": 280
   },
   "linkedin": {
-   "at": "2026-12-10T05:22:52.913702+00:00",
-   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "at": "2026-12-10T05:32:52.976037+00:00",
+   "error": "",
+   "fetched": 5,
+   "newest_posted": "2026-12-10",
+   "oldest_posted": "2026-12-09",
+   "sample_titles": [
+    "Internship - Consulting - SAP",
+    "IT Intern (Period: January 2027)",
+    "Software Engineer",
+    "Product Management Intern (Flight)",
+    "IT Engineer Intern ."
+   ],
+   "unique_ids": 5
   }
  }
 }
