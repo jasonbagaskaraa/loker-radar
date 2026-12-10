@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796926889.7757957,
-  "linkedin": 1796926409.3371084
+  "kalibrr": 1796927010.067068,
+  "linkedin": 1796927010.067068
  },
  "last_run": {
-  "at": "2026-12-10T18:21:29.775778+00:00",
+  "at": "2026-12-10T18:23:30.067048+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 1,
+  "passed_filter": 3,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -84,7 +85,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-10T18:21:29.775778+00:00",
+   "at": "2026-12-10T18:23:30.067048+00:00",
    "error": "",
    "fetched": 286,
    "newest_posted": "2026-12-10T09:54:15.379420+00:00",
@@ -99,17 +100,17 @@
    "unique_ids": 282
   },
   "linkedin": {
-   "at": "2026-12-10T18:13:29.337093+00:00",
+   "at": "2026-12-10T18:23:30.067048+00:00",
    "error": "",
    "fetched": 10,
    "newest_posted": "2026-12-10",
    "oldest_posted": "2026-12-10",
    "sample_titles": [
-    "AML and Regulatory Reporting Intern",
-    "PRGM Intern",
-    "Intern - Kaizen / Digitization Support",
+    "IT Business Analyst Intern (Period: January 2027)",
+    "Product Engineer Support Intern",
     "AI Application Engineering Intern",
-    "Actuarial Intern"
+    "Intern - Kaizen / Digitization Support",
+    "Security Managed Services Engineer (L1)"
    ],
    "unique_ids": 10
   }
