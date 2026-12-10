@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796927489.7298715,
-  "linkedin": 1796927010.067068
+  "kalibrr": 1796927609.7816715,
+  "linkedin": 1796927609.7816715
  },
  "last_run": {
-  "at": "2026-12-10T18:31:29.729852+00:00",
+  "at": "2026-12-10T18:33:29.781651+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -84,7 +85,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-10T18:31:29.729852+00:00",
+   "at": "2026-12-10T18:33:29.781651+00:00",
    "error": "",
    "fetched": 286,
    "newest_posted": "2026-12-10T09:54:15.379420+00:00",
@@ -96,22 +97,16 @@
     "Accounting Intern",
     "Talent Acquisition Intern"
    ],
-   "unique_ids": 283
+   "unique_ids": 282
   },
   "linkedin": {
-   "at": "2026-12-10T18:23:30.067048+00:00",
-   "error": "",
-   "fetched": 10,
-   "newest_posted": "2026-12-10",
-   "oldest_posted": "2026-12-10",
-   "sample_titles": [
-    "IT Business Analyst Intern (Period: January 2027)",
-    "Product Engineer Support Intern",
-    "AI Application Engineering Intern",
-    "Intern - Kaizen / Digitization Support",
-    "Security Managed Services Engineer (L1)"
-   ],
-   "unique_ids": 10
+   "at": "2026-12-10T18:33:29.781651+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
