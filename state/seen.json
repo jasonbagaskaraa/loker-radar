@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796886662.4723196,
-  "linkedin": 1796886183.0336537
+  "kalibrr": 1796886782.2821302,
+  "linkedin": 1796886782.2821302
  },
  "last_run": {
-  "at": "2026-12-10T07:11:02.472306+00:00",
+  "at": "2026-12-10T07:13:02.282117+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
-  "matched_new": 0,
-  "passed_filter": 1,
+  "matched_new": 1,
+  "passed_filter": 3,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -60,6 +61,8 @@
   "LinkedIn:4499322131": "2026-12-09T10:02:13.988395+00:00",
   "LinkedIn:4499339554": "2026-12-09T12:02:15.179117+00:00",
   "LinkedIn:4499646466": "2026-12-10T04:22:51.940072+00:00",
+  "LinkedIn:4500670200": "2026-12-10T07:13:02.282117+00:00",
+  "x:ai application engineering intern|cloudmile": "2026-12-10T07:13:02.282117+00:00",
   "x:ai content creator paid intern|asa indonesia": "2026-12-08T10:51:20.234040+00:00",
   "x:ai robotics engineering intern|oriv global group": "2026-12-09T10:02:13.988395+00:00",
   "x:center of excellence coe data migration intern|smart": "2026-12-07T20:10:57.349765+00:00",
@@ -80,7 +83,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-10T07:11:02.472306+00:00",
+   "at": "2026-12-10T07:13:02.282117+00:00",
    "error": "",
    "fetched": 284,
    "newest_posted": "2026-12-10T01:37:28.871299+00:00",
@@ -92,22 +95,22 @@
     "Accounting Intern",
     "Talent Acquisition Intern"
    ],
-   "unique_ids": 281
+   "unique_ids": 278
   },
   "linkedin": {
-   "at": "2026-12-10T07:03:03.033640+00:00",
+   "at": "2026-12-10T07:13:02.282117+00:00",
    "error": "",
-   "fetched": 5,
+   "fetched": 10,
    "newest_posted": "2026-12-10",
    "oldest_posted": "2026-12-09",
    "sample_titles": [
+    "Engineering Intern - Life Cycle Management (LCM)",
+    "AI Application Engineering Intern",
+    "Knowledge Management & Digital Library Intern",
     "Internship - Consulting - SAP",
-    "IT Intern (Period: January 2027)",
-    "Software Engineer",
-    "Product Engineer Support Intern",
-    "Product Management Intern (Flight)"
+    "IT Intern (Period: January 2027)"
    ],
-   "unique_ids": 5
+   "unique_ids": 10
   }
  }
 }
