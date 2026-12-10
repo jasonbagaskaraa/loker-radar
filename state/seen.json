@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796907075.4403806,
-  "linkedin": 1796906595.403824
+  "kalibrr": 1796907195.2293782,
+  "linkedin": 1796907195.2293782
  },
  "last_run": {
-  "at": "2026-12-10T12:51:15.440362+00:00",
+  "at": "2026-12-10T12:53:15.229362+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 1,
+  "passed_filter": 3,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -84,7 +85,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-10T12:51:15.440362+00:00",
+   "at": "2026-12-10T12:53:15.229362+00:00",
    "error": "",
    "fetched": 286,
    "newest_posted": "2026-12-10T09:54:15.379420+00:00",
@@ -96,20 +97,20 @@
     "Accounting Intern",
     "Talent Acquisition Intern"
    ],
-   "unique_ids": 282
+   "unique_ids": 283
   },
   "linkedin": {
-   "at": "2026-12-10T12:43:15.403805+00:00",
+   "at": "2026-12-10T12:53:15.229362+00:00",
    "error": "",
    "fetched": 10,
    "newest_posted": "2026-12-10",
    "oldest_posted": "2026-12-09",
    "sample_titles": [
-    "AML and Regulatory Reporting Intern",
-    "AI Application Engineering Intern",
-    "Knowledge Management & Digital Library Intern",
+    "IT Business Analyst Intern (Period: January 2027)",
+    "Product Engineer Support Intern",
     "Internship - Consulting - SAP",
-    "Actuarial Intern"
+    "AI Application Engineering Intern",
+    "Knowledge Management & Digital Library Intern"
    ],
    "unique_ids": 10
   }
