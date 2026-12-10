@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796876451.7036672,
-  "linkedin": 1796875972.1736653
+  "kalibrr": 1796876571.940087,
+  "linkedin": 1796876571.940087
  },
  "last_run": {
-  "at": "2026-12-10T04:20:51.703652+00:00",
+  "at": "2026-12-10T04:22:51.940072+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
-  "matched_new": 0,
-  "passed_filter": 1,
+  "matched_new": 1,
+  "passed_filter": 3,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -59,6 +60,7 @@
   "LinkedIn:4499226089": "2026-12-07T05:50:08.462758+00:00",
   "LinkedIn:4499322131": "2026-12-09T10:02:13.988395+00:00",
   "LinkedIn:4499339554": "2026-12-09T12:02:15.179117+00:00",
+  "LinkedIn:4499646466": "2026-12-10T04:22:51.940072+00:00",
   "x:ai content creator paid intern|asa indonesia": "2026-12-08T10:51:20.234040+00:00",
   "x:ai robotics engineering intern|oriv global group": "2026-12-09T10:02:13.988395+00:00",
   "x:center of excellence coe data migration intern|smart": "2026-12-07T20:10:57.349765+00:00",
@@ -69,6 +71,7 @@
   "x:goto financial data scientist intern kyc|goto group": "2026-12-04T13:43:45.595516+00:00",
   "x:information technology intern|kyoraku blowmolding indonesia": "2026-12-05T03:05:23.832167+00:00",
   "x:internship post sales master data penjamin kfd|kimia farma": "2026-12-07T06:10:08.233171+00:00",
+  "x:it engineer intern|kpn corp": "2026-12-10T04:22:51.940072+00:00",
   "x:it governance strategy intern|kawasan industri indonesia": "2026-12-09T03:42:01.194319+00:00",
   "x:it helpdesk intern a176753|ai rudder": "2026-12-07T05:50:08.462758+00:00",
   "x:it intern period january 2027|surya semesta internusa": "2026-12-09T12:02:15.179117+00:00",
@@ -78,7 +81,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-10T04:20:51.703652+00:00",
+   "at": "2026-12-10T04:22:51.940072+00:00",
    "error": "",
    "fetched": 284,
    "newest_posted": "2026-12-10T01:37:28.871299+00:00",
@@ -90,20 +93,20 @@
     "Compliance Intern",
     "Talent Acquisition Intern"
    ],
-   "unique_ids": 273
+   "unique_ids": 272
   },
   "linkedin": {
-   "at": "2026-12-10T04:12:52.173651+00:00",
+   "at": "2026-12-10T04:22:51.940072+00:00",
    "error": "",
    "fetched": 10,
-   "newest_posted": "2026-12-09",
+   "newest_posted": "2026-12-10",
    "oldest_posted": "2026-12-09",
    "sample_titles": [
-    "Internship",
-    "Engineering Intern - Life Cycle Management (LCM)",
-    "Knowledge Management & Digital Library Intern",
+    "IT Intern (Period: January 2027)",
+    "IT Engineer Intern .",
     "Internship - Consulting - SAP",
-    "IT Intern (Period: January 2027)"
+    "Knowledge Management & Digital Library Intern",
+    "Data Center Operations Trainee, AWS Data Center Operation"
    ],
    "unique_ids": 10
   }
