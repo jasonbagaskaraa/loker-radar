@@ -5,26 +5,27 @@
    "warned": false
   },
   "kalibrr": {
-   "fails": 1,
+   "fails": 0,
    "warned": false
   },
   "linkedin": {
-   "fails": 2,
+   "fails": 0,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796910075.607509,
-  "linkedin": 1796909595.6495006
+  "kalibrr": 1796910195.34399,
+  "linkedin": 1796910195.34399
  },
  "last_run": {
-  "at": "2026-12-10T13:41:15.607486+00:00",
+  "at": "2026-12-10T13:43:15.343968+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 0,
+  "passed_filter": 2,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -84,22 +85,34 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-10T13:41:15.607486+00:00",
-   "error": "HTTP 521 dari https://www.kalibrr.com/kjs/job_board/search?limit=50&offset=0&text=magang&count",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "at": "2026-12-10T13:43:15.343968+00:00",
+   "error": "",
+   "fetched": 286,
+   "newest_posted": "2026-12-10T09:54:15.379420+00:00",
+   "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
+   "sample_titles": [
+    "Finance Intern",
+    "Recruitment Intern",
+    "Compliance Intern",
+    "Accounting Intern",
+    "Talent Acquisition Intern"
+   ],
+   "unique_ids": 280
   },
   "linkedin": {
-   "at": "2026-12-10T13:33:15.649483+00:00",
-   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "at": "2026-12-10T13:43:15.343968+00:00",
+   "error": "",
+   "fetched": 10,
+   "newest_posted": "2026-12-10",
+   "oldest_posted": "2026-12-09",
+   "sample_titles": [
+    "AML and Regulatory Reporting Intern",
+    "PRGM Intern",
+    "AI Application Engineering Intern",
+    "Knowledge Management & Digital Library Intern",
+    "Internship - Consulting - SAP"
+   ],
+   "unique_ids": 10
   }
  }
 }
