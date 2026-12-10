@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796902262.5539348,
-  "linkedin": 1796901783.0099273
+  "kalibrr": 1796902395.6258647,
+  "linkedin": 1796902395.6258647
  },
  "last_run": {
-  "at": "2026-12-10T11:31:02.553921+00:00",
+  "at": "2026-12-10T11:33:15.625846+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -82,7 +83,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-10T11:31:02.553921+00:00",
+   "at": "2026-12-10T11:33:15.625846+00:00",
    "error": "",
    "fetched": 286,
    "newest_posted": "2026-12-10T09:54:15.379420+00:00",
@@ -90,26 +91,20 @@
    "sample_titles": [
     "Finance Intern",
     "Recruitment Intern",
-    "Accounting Intern",
     "Compliance Intern",
+    "Accounting Intern",
     "General Affairs Intern"
    ],
-   "unique_ids": 240
+   "unique_ids": 271
   },
   "linkedin": {
-   "at": "2026-12-10T11:23:03.009908+00:00",
-   "error": "",
-   "fetched": 10,
-   "newest_posted": "2026-12-10",
-   "oldest_posted": "2026-12-09",
-   "sample_titles": [
-    "IT Intern (Period: January 2027)",
-    "Product Engineer Support Intern",
-    "Internship - Consulting - SAP",
-    "AI Application Engineering Intern",
-    "Knowledge Management & Digital Library Intern"
-   ],
-   "unique_ids": 10
+   "at": "2026-12-10T11:33:15.625846+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
