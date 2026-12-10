@@ -5,7 +5,7 @@
    "warned": false
   },
   "kalibrr": {
-   "fails": 1,
+   "fails": 2,
    "warned": false
   },
   "linkedin": {
@@ -15,11 +15,11 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796861692.1166177,
+  "kalibrr": 1796861811.7538218,
   "linkedin": 1796861571.5937254
  },
  "last_run": {
-  "at": "2026-12-10T00:14:52.116603+00:00",
+  "at": "2026-12-10T00:16:51.753807+00:00",
   "checked": [
    "kalibrr"
   ],
@@ -78,7 +78,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-10T00:14:52.116603+00:00",
+   "at": "2026-12-10T00:16:51.753807+00:00",
    "error": "request gagal: HTTPSConnectionPool(host='www.kalibrr.com', port=443): Read timed out. (read timeout=20)",
    "fetched": 0,
    "newest_posted": "",
