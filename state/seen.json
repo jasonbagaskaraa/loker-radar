@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796900462.4474468,
-  "linkedin": 1796899982.219098
+  "kalibrr": 1796900582.2210798,
+  "linkedin": 1796900582.2210798
  },
  "last_run": {
-  "at": "2026-12-10T11:01:02.447434+00:00",
+  "at": "2026-12-10T11:03:02.221065+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 1,
+  "passed_filter": 3,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -82,7 +83,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-10T11:01:02.447434+00:00",
+   "at": "2026-12-10T11:03:02.221065+00:00",
    "error": "",
    "fetched": 286,
    "newest_posted": "2026-12-10T09:54:15.379420+00:00",
@@ -90,26 +91,26 @@
    "sample_titles": [
     "Finance Intern",
     "Recruitment Intern",
-    "Accounting Intern",
     "Compliance Intern",
+    "Accounting Intern",
     "Talent Acquisition Intern"
    ],
-   "unique_ids": 280
+   "unique_ids": 281
   },
   "linkedin": {
-   "at": "2026-12-10T10:53:02.219082+00:00",
+   "at": "2026-12-10T11:03:02.221065+00:00",
    "error": "",
-   "fetched": 10,
+   "fetched": 6,
    "newest_posted": "2026-12-10",
    "oldest_posted": "2026-12-09",
    "sample_titles": [
-    "IT Intern (Period: January 2027)",
-    "Product Engineer Support Intern",
-    "Internship - Consulting - SAP",
     "AI Application Engineering Intern",
-    "Knowledge Management & Digital Library Intern"
+    "Internship - Consulting - SAP",
+    "IT Intern (Period: January 2027)",
+    "Software Engineer",
+    "Product Engineer Support Intern"
    ],
-   "unique_ids": 10
+   "unique_ids": 6
   }
  }
 }
