@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796908275.925841,
-  "linkedin": 1796907796.13196
+  "kalibrr": 1796908395.9639325,
+  "linkedin": 1796908395.9639325
  },
  "last_run": {
-  "at": "2026-12-10T13:11:15.925814+00:00",
+  "at": "2026-12-10T13:13:15.963909+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 1,
+  "passed_filter": 2,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -84,7 +85,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-10T13:11:15.925814+00:00",
+   "at": "2026-12-10T13:13:15.963909+00:00",
    "error": "",
    "fetched": 286,
    "newest_posted": "2026-12-10T09:54:15.379420+00:00",
@@ -92,26 +93,26 @@
    "sample_titles": [
     "Finance Intern",
     "Recruitment Intern",
-    "Compliance Intern",
     "Accounting Intern",
+    "Compliance Intern",
     "Talent Acquisition Intern"
    ],
-   "unique_ids": 281
+   "unique_ids": 282
   },
   "linkedin": {
-   "at": "2026-12-10T13:03:16.131934+00:00",
+   "at": "2026-12-10T13:13:15.963909+00:00",
    "error": "",
-   "fetched": 6,
+   "fetched": 10,
    "newest_posted": "2026-12-10",
    "oldest_posted": "2026-12-09",
    "sample_titles": [
+    "AML and Regulatory Reporting Intern",
+    "PRGM Intern",
     "AI Application Engineering Intern",
-    "Internship - Consulting - SAP",
-    "Jr Developer",
-    "Software Engineer",
-    "Product Engineer Support Intern"
+    "Knowledge Management & Digital Library Intern",
+    "Internship - Consulting - SAP"
    ],
-   "unique_ids": 6
+   "unique_ids": 10
   }
  }
 }
