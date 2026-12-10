@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796920875.4267373,
-  "linkedin": 1796920395.5503287
+  "kalibrr": 1796920996.0326788,
+  "linkedin": 1796920996.0326788
  },
  "last_run": {
-  "at": "2026-12-10T16:41:15.426719+00:00",
+  "at": "2026-12-10T16:43:16.032658+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 1,
+  "passed_filter": 2,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -84,7 +85,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-10T16:41:15.426719+00:00",
+   "at": "2026-12-10T16:43:16.032658+00:00",
    "error": "",
    "fetched": 286,
    "newest_posted": "2026-12-10T09:54:15.379420+00:00",
@@ -99,19 +100,19 @@
    "unique_ids": 282
   },
   "linkedin": {
-   "at": "2026-12-10T16:33:15.550311+00:00",
+   "at": "2026-12-10T16:43:16.032658+00:00",
    "error": "",
-   "fetched": 6,
+   "fetched": 10,
    "newest_posted": "2026-12-10",
    "oldest_posted": "2026-12-09",
    "sample_titles": [
-    "AI Application Engineering Intern",
-    "Jr Developer",
+    "AML and Regulatory Reporting Intern",
+    "PRGM Intern",
     "Intern - Kaizen / Digitization Support",
-    "Software Engineer",
-    "Product Engineer Support Intern"
+    "AI Application Engineering Intern",
+    "Internship - Consulting - SAP"
    ],
-   "unique_ids": 6
+   "unique_ids": 10
   }
  }
 }
