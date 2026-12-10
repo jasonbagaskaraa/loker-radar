@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796878852.2020717,
-  "linkedin": 1796878372.2604034
+  "kalibrr": 1796878972.2147627,
+  "linkedin": 1796878972.2147627
  },
  "last_run": {
-  "at": "2026-12-10T05:00:52.202057+00:00",
+  "at": "2026-12-10T05:02:52.214748+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 1,
+  "passed_filter": 3,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -80,7 +81,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-10T05:00:52.202057+00:00",
+   "at": "2026-12-10T05:02:52.214748+00:00",
    "error": "",
    "fetched": 284,
    "newest_posted": "2026-12-10T01:37:28.871299+00:00",
@@ -95,19 +96,19 @@
    "unique_ids": 278
   },
   "linkedin": {
-   "at": "2026-12-10T04:52:52.260389+00:00",
+   "at": "2026-12-10T05:02:52.214748+00:00",
    "error": "",
-   "fetched": 10,
+   "fetched": 5,
    "newest_posted": "2026-12-10",
    "oldest_posted": "2026-12-09",
    "sample_titles": [
-    "IT Intern (Period: January 2027)",
-    "IT Engineer Intern .",
     "Internship - Consulting - SAP",
-    "Knowledge Management & Digital Library Intern",
-    "Data Center Operations Trainee, AWS Data Center Operation"
+    "IT Intern (Period: January 2027)",
+    "Software Engineer",
+    "Product Management Intern (Flight)",
+    "IT Engineer Intern ."
    ],
-   "unique_ids": 10
+   "unique_ids": 5
   }
  }
 }
