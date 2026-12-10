@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796895662.7788663,
-  "linkedin": 1796895183.000947
+  "kalibrr": 1796895782.335538,
+  "linkedin": 1796895782.335538
  },
  "last_run": {
-  "at": "2026-12-10T09:41:02.778853+00:00",
+  "at": "2026-12-10T09:43:02.335525+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 1,
+  "passed_filter": 3,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -82,7 +83,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-10T09:41:02.778853+00:00",
+   "at": "2026-12-10T09:43:02.335525+00:00",
    "error": "",
    "fetched": 285,
    "newest_posted": "2026-12-10T08:01:01.026303+00:00",
@@ -97,19 +98,19 @@
    "unique_ids": 281
   },
   "linkedin": {
-   "at": "2026-12-10T09:33:03.000933+00:00",
+   "at": "2026-12-10T09:43:02.335525+00:00",
    "error": "",
-   "fetched": 6,
+   "fetched": 10,
    "newest_posted": "2026-12-10",
    "oldest_posted": "2026-12-09",
    "sample_titles": [
+    "AML and Regulatory Reporting Intern",
+    "Engineering Intern - Life Cycle Management (LCM)",
     "AI Application Engineering Intern",
-    "Internship - Consulting - SAP",
-    "IT Intern (Period: January 2027)",
-    "Software Engineer",
-    "Product Engineer Support Intern"
+    "Knowledge Management & Digital Library Intern",
+    "Internship - Consulting - SAP"
    ],
-   "unique_ids": 6
+   "unique_ids": 10
   }
  }
 }
