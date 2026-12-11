@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796979115.851877,
-  "linkedin": 1796978635.264587
+  "kalibrr": 1796979235.9277678,
+  "linkedin": 1796979235.9277678
  },
  "last_run": {
-  "at": "2026-12-11T08:51:55.851856+00:00",
+  "at": "2026-12-11T08:53:55.927748+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 1,
+  "passed_filter": 5,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -92,7 +93,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-11T08:51:55.851856+00:00",
+   "at": "2026-12-11T08:53:55.927748+00:00",
    "error": "",
    "fetched": 286,
    "newest_posted": "2026-12-11T08:26:55.747965+00:00",
@@ -104,20 +105,20 @@
     "Accounting Intern",
     "Talent Acquisition Intern"
    ],
-   "unique_ids": 282
+   "unique_ids": 281
   },
   "linkedin": {
-   "at": "2026-12-11T08:43:55.264567+00:00",
+   "at": "2026-12-11T08:53:55.927748+00:00",
    "error": "",
    "fetched": 10,
    "newest_posted": "2026-12-11",
    "oldest_posted": "2026-12-10",
    "sample_titles": [
-    "Data Analyst Intern",
-    "PRGM Intern",
-    "Intern - Kaizen / Digitization Support",
-    "Product Intern (User Research & Data)",
-    "Business & Clinical Support Intern"
+    "IT Business Analyst Intern (Period: January 2027)",
+    "Mobile Programmer - Intern",
+    "Mobile Programmer Intern",
+    "Apprenticeship - Smart Claim",
+    "Intern - Kaizen / Digitization Support"
    ],
    "unique_ids": 10
   }
