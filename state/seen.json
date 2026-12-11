@@ -9,22 +9,23 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 1,
+   "fails": 0,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797020547.5410903,
-  "linkedin": 1797020067.8930626
+  "kalibrr": 1797020667.9623888,
+  "linkedin": 1797020667.9623888
  },
  "last_run": {
-  "at": "2026-12-11T20:22:27.541069+00:00",
+  "at": "2026-12-11T20:24:27.962367+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 1,
+  "passed_filter": 4,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -92,7 +93,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-11T20:22:27.541069+00:00",
+   "at": "2026-12-11T20:24:27.962367+00:00",
    "error": "",
    "fetched": 284,
    "newest_posted": "2026-12-11T10:49:35.867260+00:00",
@@ -104,16 +105,22 @@
     "Compliance Intern",
     "Talent Acquisition Intern"
    ],
-   "unique_ids": 282
+   "unique_ids": 281
   },
   "linkedin": {
-   "at": "2026-12-11T20:14:27.893041+00:00",
-   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "at": "2026-12-11T20:24:27.962367+00:00",
+   "error": "",
+   "fetched": 10,
+   "newest_posted": "2026-12-11",
+   "oldest_posted": "2026-12-11",
+   "sample_titles": [
+    "Mobile Programmer - Intern",
+    "Mobile Programmer Intern",
+    "Apprenticeship - Smart Claim",
+    "Finance Digitalization Intern",
+    "Intern - Test Engineering"
+   ],
+   "unique_ids": 10
   }
  }
 }
