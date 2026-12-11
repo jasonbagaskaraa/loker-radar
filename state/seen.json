@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796986931.5223641,
-  "linkedin": 1796986451.9400015
+  "kalibrr": 1796987051.3183262,
+  "linkedin": 1796987051.3183262
  },
  "last_run": {
-  "at": "2026-12-11T11:02:11.522348+00:00",
+  "at": "2026-12-11T11:04:11.318311+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 1,
+  "passed_filter": 4,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -92,7 +93,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-11T11:02:11.522348+00:00",
+   "at": "2026-12-11T11:04:11.318311+00:00",
    "error": "",
    "fetched": 286,
    "newest_posted": "2026-12-11T10:49:35.867260+00:00",
@@ -104,22 +105,22 @@
     "Accounting Intern",
     "Talent Acquisition Intern"
    ],
-   "unique_ids": 282
+   "unique_ids": 284
   },
   "linkedin": {
-   "at": "2026-12-11T10:54:11.939986+00:00",
+   "at": "2026-12-11T11:04:11.318311+00:00",
    "error": "",
-   "fetched": 10,
+   "fetched": 6,
    "newest_posted": "2026-12-11",
    "oldest_posted": "2026-12-10",
    "sample_titles": [
-    "IT Business Analyst Intern (Period: January 2027)",
     "Mobile Programmer - Intern",
     "Mobile Programmer Intern",
+    "Intern - Test Engineering",
     "Apprenticeship - Smart Claim",
-    "Intern - Test Engineering"
+    "Jr Developer"
    ],
-   "unique_ids": 10
+   "unique_ids": 6
   }
  }
 }
