@@ -5,7 +5,7 @@
    "warned": false
   },
   "kalibrr": {
-   "fails": 1,
+   "fails": 0,
    "warned": false
   },
   "linkedin": {
@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796995332.5688589,
-  "linkedin": 1796994852.2683008
+  "kalibrr": 1796995452.332204,
+  "linkedin": 1796995452.332204
  },
  "last_run": {
-  "at": "2026-12-11T13:22:12.568843+00:00",
+  "at": "2026-12-11T13:24:12.332188+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 0,
+  "passed_filter": 4,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -92,26 +93,32 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-11T13:22:12.568843+00:00",
-   "error": "HTTP 503 dari https://www.kalibrr.com/kjs/job_board/search?limit=50&offset=0&text=intern&count",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "at": "2026-12-11T13:24:12.332188+00:00",
+   "error": "",
+   "fetched": 286,
+   "newest_posted": "2026-12-11T10:49:35.867260+00:00",
+   "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
+   "sample_titles": [
+    "Finance Intern",
+    "Recruitment Intern",
+    "Accounting Intern",
+    "Compliance Intern",
+    "Talent Acquisition Intern"
+   ],
+   "unique_ids": 276
   },
   "linkedin": {
-   "at": "2026-12-11T13:14:12.268284+00:00",
+   "at": "2026-12-11T13:24:12.332188+00:00",
    "error": "",
    "fetched": 10,
    "newest_posted": "2026-12-11",
-   "oldest_posted": "2026-12-10",
+   "oldest_posted": "2026-12-11",
    "sample_titles": [
-    "Data Analyst Intern",
-    "PRGM Intern",
+    "Mobile Programmer - Intern",
+    "Mobile Programmer Intern",
+    "Apprenticeship - Smart Claim",
     "Intern - Test Engineering",
-    "Product Intern (User Research & Data)",
-    "E-Commerce Intern"
+    "Data Entry (IT)"
    ],
    "unique_ids": 10
   }
