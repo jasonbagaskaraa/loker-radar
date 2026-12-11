@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796958702.8402622,
-  "linkedin": 1796958222.4296522
+  "kalibrr": 1796958822.7658162,
+  "linkedin": 1796958822.7658162
  },
  "last_run": {
-  "at": "2026-12-11T03:11:42.840245+00:00",
+  "at": "2026-12-11T03:13:42.765804+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -86,7 +87,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-11T03:11:42.840245+00:00",
+   "at": "2026-12-11T03:13:42.765804+00:00",
    "error": "",
    "fetched": 284,
    "newest_posted": "2026-12-11T02:44:59.774001+00:00",
@@ -98,22 +99,16 @@
     "Accounting Intern",
     "Talent Acquisition Intern"
    ],
-   "unique_ids": 282
+   "unique_ids": 280
   },
   "linkedin": {
-   "at": "2026-12-11T03:03:42.429632+00:00",
-   "error": "",
-   "fetched": 5,
-   "newest_posted": "2026-12-10",
-   "oldest_posted": "2026-12-10",
-   "sample_titles": [
-    "AI Application Engineering Intern",
-    "Jr Developer",
-    "Intern - Kaizen / Digitization Support",
-    "Product Engineer Support Intern",
-    "IT Business Analyst Intern (Period: January 2027)"
-   ],
-   "unique_ids": 5
+   "at": "2026-12-11T03:13:42.765804+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
