@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797021748.0967455,
-  "linkedin": 1797021267.2722116
+  "kalibrr": 1797021867.2904332,
+  "linkedin": 1797021867.2904332
  },
  "last_run": {
-  "at": "2026-12-11T20:42:28.096725+00:00",
+  "at": "2026-12-11T20:44:27.290410+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
-  "matched_new": 0,
-  "passed_filter": 1,
+  "matched_new": 1,
+  "passed_filter": 3,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -65,6 +66,7 @@
   "LinkedIn:4499799860": "2026-12-11T08:43:55.264567+00:00",
   "LinkedIn:4500107843": "2026-12-11T08:43:55.264567+00:00",
   "LinkedIn:4500121056": "2026-12-11T07:23:56.106488+00:00",
+  "LinkedIn:4500500619": "2026-12-11T20:44:27.290410+00:00",
   "LinkedIn:4500670200": "2026-12-10T07:13:02.282117+00:00",
   "x:ai application engineering intern|cloudmile": "2026-12-10T07:13:02.282117+00:00",
   "x:ai content creator paid intern|asa indonesia": "2026-12-08T10:51:20.234040+00:00",
@@ -84,6 +86,7 @@
   "x:it helpdesk intern a176753|ai rudder": "2026-12-07T05:50:08.462758+00:00",
   "x:it intern period january 2027|surya semesta internusa": "2026-12-09T12:02:15.179117+00:00",
   "x:mobile programmer intern|smp technology": "2026-12-11T07:23:56.106488+00:00",
+  "x:performance data management internship|bank digital bca bca digital": "2026-12-11T20:44:27.290410+00:00",
   "x:product intern user research data|tuntun sekuritas indonesia": "2026-12-11T08:43:55.264567+00:00",
   "x:software engineer intern|astrnt": "2026-12-04T13:43:45.595516+00:00",
   "x:software engineer intern|dexa group": "2026-12-10T20:23:29.992022+00:00",
@@ -92,7 +95,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-11T20:42:28.096725+00:00",
+   "at": "2026-12-11T20:44:27.290410+00:00",
    "error": "",
    "fetched": 284,
    "newest_posted": "2026-12-11T10:49:35.867260+00:00",
@@ -100,26 +103,26 @@
    "sample_titles": [
     "Finance Intern",
     "Recruitment Intern",
-    "Compliance Intern",
     "Accounting Intern",
+    "Compliance Intern",
     "Talent Acquisition Intern"
    ],
-   "unique_ids": 281
+   "unique_ids": 282
   },
   "linkedin": {
-   "at": "2026-12-11T20:34:27.272188+00:00",
+   "at": "2026-12-11T20:44:27.290410+00:00",
    "error": "",
-   "fetched": 5,
+   "fetched": 10,
    "newest_posted": "2026-12-11",
    "oldest_posted": "2026-12-11",
    "sample_titles": [
-    "Mobile Programmer - Intern",
-    "Mobile Programmer Intern",
+    "Data Analyst Intern",
+    "Performance & Data Management (Internship)",
+    "Finance Digitalization Intern",
     "Intern - Test Engineering",
-    "Apprenticeship - Smart Claim",
-    "Finance Digitalization Intern"
+    "Material Management Intern"
    ],
-   "unique_ids": 5
+   "unique_ids": 10
   }
  }
 }
