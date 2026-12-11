@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796976715.5819612,
-  "linkedin": 1796976235.2720292
+  "kalibrr": 1796976835.6773717,
+  "linkedin": 1796976835.6773717
  },
  "last_run": {
-  "at": "2026-12-11T08:11:55.581940+00:00",
+  "at": "2026-12-11T08:13:55.677352+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -88,7 +89,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-11T08:11:55.581940+00:00",
+   "at": "2026-12-11T08:13:55.677352+00:00",
    "error": "",
    "fetched": 285,
    "newest_posted": "2026-12-11T07:37:29.213695+00:00",
@@ -96,26 +97,20 @@
    "sample_titles": [
     "Finance Intern",
     "Recruitment Intern",
-    "Accounting Intern",
     "Compliance Intern",
+    "Accounting Intern",
     "Talent Acquisition Intern"
    ],
-   "unique_ids": 281
+   "unique_ids": 282
   },
   "linkedin": {
-   "at": "2026-12-11T08:03:55.272009+00:00",
-   "error": "",
-   "fetched": 6,
-   "newest_posted": "2026-12-11",
-   "oldest_posted": "2026-12-10",
-   "sample_titles": [
-    "Mobile Programmer - Intern",
-    "Mobile Programmer Intern",
-    "Apprenticeship - Smart Claim",
-    "Jr Developer",
-    "Intern - Kaizen / Digitization Support"
-   ],
-   "unique_ids": 6
+   "at": "2026-12-11T08:13:55.677352+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
