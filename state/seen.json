@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796984516.3337355,
-  "linkedin": 1796984036.3365436
+  "kalibrr": 1796984636.7279396,
+  "linkedin": 1796984636.7279396
  },
  "last_run": {
-  "at": "2026-12-11T10:21:56.333716+00:00",
+  "at": "2026-12-11T10:23:56.727918+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -92,7 +93,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-11T10:21:56.333716+00:00",
+   "at": "2026-12-11T10:23:56.727918+00:00",
    "error": "",
    "fetched": 286,
    "newest_posted": "2026-12-11T08:26:55.747965+00:00",
@@ -104,22 +105,16 @@
     "Accounting Intern",
     "Talent Acquisition Intern"
    ],
-   "unique_ids": 281
+   "unique_ids": 282
   },
   "linkedin": {
-   "at": "2026-12-11T10:13:56.336515+00:00",
-   "error": "",
-   "fetched": 10,
-   "newest_posted": "2026-12-11",
-   "oldest_posted": "2026-12-10",
-   "sample_titles": [
-    "Data Analyst Intern",
-    "PRGM Intern",
-    "Intern - Kaizen / Digitization Support",
-    "Intern - Test Engineering",
-    "Product Intern (User Research & Data)"
-   ],
-   "unique_ids": 10
+   "at": "2026-12-11T10:23:56.727918+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
