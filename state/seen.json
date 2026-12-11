@@ -5,26 +5,27 @@
    "warned": false
   },
   "kalibrr": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   },
   "linkedin": {
-   "fails": 1,
+   "fails": 0,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796978515.7267554,
-  "linkedin": 1796978035.577372
+  "kalibrr": 1796978635.264587,
+  "linkedin": 1796978635.264587
  },
  "last_run": {
-  "at": "2026-12-11T08:41:55.726735+00:00",
+  "at": "2026-12-11T08:43:55.264567+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
-  "matched_new": 0,
-  "passed_filter": 1,
+  "matched_new": 2,
+  "passed_filter": 2,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -62,6 +63,8 @@
   "LinkedIn:4499646466": "2026-12-10T04:22:51.940072+00:00",
   "LinkedIn:4499650439": "2026-12-10T12:03:16.150501+00:00",
   "LinkedIn:4499758363": "2026-12-10T20:23:29.992022+00:00",
+  "LinkedIn:4499799860": "2026-12-11T08:43:55.264567+00:00",
+  "LinkedIn:4500107843": "2026-12-11T08:43:55.264567+00:00",
   "LinkedIn:4500121056": "2026-12-11T07:23:56.106488+00:00",
   "LinkedIn:4500670200": "2026-12-10T07:13:02.282117+00:00",
   "x:ai application engineering intern|cloudmile": "2026-12-10T07:13:02.282117+00:00",
@@ -69,6 +72,7 @@
   "x:ai robotics engineering intern|oriv global group": "2026-12-09T10:02:13.988395+00:00",
   "x:center of excellence coe data migration intern|smart": "2026-12-07T20:10:57.349765+00:00",
   "x:cloud engineer intern|cloudmile": "2026-12-07T14:20:44.005720+00:00",
+  "x:data analyst intern|polytama propindo": "2026-12-11T08:43:55.264567+00:00",
   "x:data intern|tada": "2026-12-09T03:22:02.067467+00:00",
   "x:devsecops intern next level internship|mekari": "2026-12-05T16:28:49.377148+00:00",
   "x:full stack engineer intern|wolftagon": "2026-12-08T14:31:32.928421+00:00",
@@ -81,6 +85,7 @@
   "x:it helpdesk intern a176753|ai rudder": "2026-12-07T05:50:08.462758+00:00",
   "x:it intern period january 2027|surya semesta internusa": "2026-12-09T12:02:15.179117+00:00",
   "x:mobile programmer intern|smp technology": "2026-12-11T07:23:56.106488+00:00",
+  "x:product intern user research data|tuntun sekuritas indonesia": "2026-12-11T08:43:55.264567+00:00",
   "x:software engineer intern|astrnt": "2026-12-04T13:43:45.595516+00:00",
   "x:software engineer intern|dexa group": "2026-12-10T20:23:29.992022+00:00",
   "x:tencent cloud ai native solution architecture intern 6 months indonesia|tencent": "2026-12-04T13:43:45.595516+00:00",
@@ -88,28 +93,28 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-11T08:41:55.726735+00:00",
-   "error": "",
-   "fetched": 286,
-   "newest_posted": "2026-12-11T08:26:55.747965+00:00",
-   "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
-   "sample_titles": [
-    "Finance Intern",
-    "Recruitment Intern",
-    "Compliance Intern",
-    "Accounting Intern",
-    "Talent Acquisition Intern"
-   ],
-   "unique_ids": 283
-  },
-  "linkedin": {
-   "at": "2026-12-11T08:33:55.577352+00:00",
-   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "at": "2026-12-11T08:43:55.264567+00:00",
+   "error": "HTTP 521 dari https://www.kalibrr.com/kjs/job_board/search?limit=50&offset=200&text=intern&cou",
    "fetched": 0,
    "newest_posted": "",
    "oldest_posted": "",
    "sample_titles": [],
    "unique_ids": 0
+  },
+  "linkedin": {
+   "at": "2026-12-11T08:43:55.264567+00:00",
+   "error": "",
+   "fetched": 10,
+   "newest_posted": "2026-12-11",
+   "oldest_posted": "2026-12-10",
+   "sample_titles": [
+    "Data Analyst Intern",
+    "PRGM Intern",
+    "Intern - Kaizen / Digitization Support",
+    "Product Intern (User Research & Data)",
+    "Business & Clinical Support Intern"
+   ],
+   "unique_ids": 10
   }
  }
 }
