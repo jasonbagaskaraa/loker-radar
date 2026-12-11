@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796977915.8725514,
-  "linkedin": 1796977435.1839273
+  "kalibrr": 1796978035.577372,
+  "linkedin": 1796978035.577372
  },
  "last_run": {
-  "at": "2026-12-11T08:31:55.872521+00:00",
+  "at": "2026-12-11T08:33:55.577352+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -88,7 +89,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-11T08:31:55.872521+00:00",
+   "at": "2026-12-11T08:33:55.577352+00:00",
    "error": "",
    "fetched": 286,
    "newest_posted": "2026-12-11T08:26:55.747965+00:00",
@@ -103,19 +104,13 @@
    "unique_ids": 283
   },
   "linkedin": {
-   "at": "2026-12-11T08:23:55.183907+00:00",
-   "error": "",
-   "fetched": 10,
-   "newest_posted": "2026-12-11",
-   "oldest_posted": "2026-12-10",
-   "sample_titles": [
-    "IT Business Analyst Intern (Period: January 2027)",
-    "Mobile Programmer - Intern",
-    "Mobile Programmer Intern",
-    "Intern - Kaizen / Digitization Support",
-    "Data Entry (IT)"
-   ],
-   "unique_ids": 10
+   "at": "2026-12-11T08:33:55.577352+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
