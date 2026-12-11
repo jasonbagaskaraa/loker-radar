@@ -9,22 +9,23 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 2,
+   "fails": 0,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796965914.8522646,
-  "linkedin": 1796965434.844585
+  "kalibrr": 1796966035.161794,
+  "linkedin": 1796966035.161794
  },
  "last_run": {
-  "at": "2026-12-11T05:11:54.852243+00:00",
+  "at": "2026-12-11T05:13:55.161772+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 1,
+  "passed_filter": 2,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -86,7 +87,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-11T05:11:54.852243+00:00",
+   "at": "2026-12-11T05:13:55.161772+00:00",
    "error": "",
    "fetched": 284,
    "newest_posted": "2026-12-11T03:22:04.576698+00:00",
@@ -96,18 +97,24 @@
     "Recruitment Intern",
     "Compliance Intern",
     "Accounting Intern",
-    "General Affairs Intern"
+    "Talent Acquisition Intern"
    ],
-   "unique_ids": 263
+   "unique_ids": 282
   },
   "linkedin": {
-   "at": "2026-12-11T05:03:54.844563+00:00",
-   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "at": "2026-12-11T05:13:55.161772+00:00",
+   "error": "",
+   "fetched": 10,
+   "newest_posted": "2026-12-11",
+   "oldest_posted": "2026-12-10",
+   "sample_titles": [
+    "AML and Regulatory Reporting Intern",
+    "PRGM Intern",
+    "Intern - Kaizen / Digitization Support",
+    "AI Application Engineering Intern",
+    "Actuarial Intern"
+   ],
+   "unique_ids": 10
   }
  }
 }
