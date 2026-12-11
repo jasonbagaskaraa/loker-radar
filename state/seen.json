@@ -9,22 +9,23 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 2,
+   "fails": 0,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797003732.8295646,
-  "linkedin": 1797003252.6745167
+  "kalibrr": 1797003852.2668488,
+  "linkedin": 1797003852.2668488
  },
  "last_run": {
-  "at": "2026-12-11T15:42:12.829547+00:00",
+  "at": "2026-12-11T15:44:12.266832+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 1,
+  "passed_filter": 3,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -92,7 +93,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-11T15:42:12.829547+00:00",
+   "at": "2026-12-11T15:44:12.266832+00:00",
    "error": "",
    "fetched": 286,
    "newest_posted": "2026-12-11T10:49:35.867260+00:00",
@@ -102,18 +103,24 @@
     "Recruitment Intern",
     "Compliance Intern",
     "Accounting Intern",
-    "Talent Acquisition Intern"
+    "General Affairs Intern"
    ],
-   "unique_ids": 284
+   "unique_ids": 282
   },
   "linkedin": {
-   "at": "2026-12-11T15:34:12.674499+00:00",
-   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "at": "2026-12-11T15:44:12.266832+00:00",
+   "error": "",
+   "fetched": 10,
+   "newest_posted": "2026-12-11",
+   "oldest_posted": "2026-12-10",
+   "sample_titles": [
+    "Data Analyst Intern",
+    "Intern - Test Engineering",
+    "Material Management Intern",
+    "Product Intern (User Research & Data)",
+    "E-Commerce Intern"
+   ],
+   "unique_ids": 10
   }
  }
 }
