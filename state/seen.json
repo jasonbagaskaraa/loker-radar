@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797013347.9946306,
-  "linkedin": 1797012867.9162123
+  "kalibrr": 1797013467.4733446,
+  "linkedin": 1797013467.4733446
  },
  "last_run": {
-  "at": "2026-12-11T18:22:27.994609+00:00",
+  "at": "2026-12-11T18:24:27.473324+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 1,
+  "passed_filter": 4,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -92,7 +93,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-11T18:22:27.994609+00:00",
+   "at": "2026-12-11T18:24:27.473324+00:00",
    "error": "",
    "fetched": 284,
    "newest_posted": "2026-12-11T10:49:35.867260+00:00",
@@ -104,20 +105,20 @@
     "Accounting Intern",
     "Talent Acquisition Intern"
    ],
-   "unique_ids": 281
+   "unique_ids": 282
   },
   "linkedin": {
-   "at": "2026-12-11T18:14:27.916192+00:00",
+   "at": "2026-12-11T18:24:27.473324+00:00",
    "error": "",
    "fetched": 10,
    "newest_posted": "2026-12-11",
-   "oldest_posted": "2026-12-10",
+   "oldest_posted": "2026-12-11",
    "sample_titles": [
-    "Data Analyst Intern",
-    "Finance Digitalization Intern",
+    "Mobile Programmer - Intern",
+    "Mobile Programmer Intern",
+    "Apprenticeship - Smart Claim",
     "Intern - Test Engineering",
-    "Material Management Intern",
-    "E-Commerce Intern"
+    "Data Entry (IT)"
    ],
    "unique_ids": 10
   }
