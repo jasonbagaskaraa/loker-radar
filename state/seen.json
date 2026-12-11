@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 2,
+   "fails": 3,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797011546.530406,
-  "linkedin": 1797011066.5810797
+  "kalibrr": 1797011666.689544,
+  "linkedin": 1797011666.689544
  },
  "last_run": {
-  "at": "2026-12-11T17:52:26.530384+00:00",
+  "at": "2026-12-11T17:54:26.689524+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -92,7 +93,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-11T17:52:26.530384+00:00",
+   "at": "2026-12-11T17:54:26.689524+00:00",
    "error": "",
    "fetched": 284,
    "newest_posted": "2026-12-11T10:49:35.867260+00:00",
@@ -100,14 +101,14 @@
    "sample_titles": [
     "Finance Intern",
     "Recruitment Intern",
-    "Accounting Intern",
     "Compliance Intern",
-    "General Affairs Intern"
+    "Accounting Intern",
+    "Talent Acquisition Intern"
    ],
    "unique_ids": 281
   },
   "linkedin": {
-   "at": "2026-12-11T17:44:26.581060+00:00",
+   "at": "2026-12-11T17:54:26.689524+00:00",
    "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
    "fetched": 0,
    "newest_posted": "",
