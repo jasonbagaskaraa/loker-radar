@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796947301.899395,
-  "linkedin": 1796946820.4754107
+  "kalibrr": 1796947421.408671,
+  "linkedin": 1796947421.408671
  },
  "last_run": {
-  "at": "2026-12-11T00:01:41.899373+00:00",
+  "at": "2026-12-11T00:03:41.408651+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 1,
+  "passed_filter": 4,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -86,7 +87,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-11T00:01:41.899373+00:00",
+   "at": "2026-12-11T00:03:41.408651+00:00",
    "error": "",
    "fetched": 286,
    "newest_posted": "2026-12-10T09:54:15.379420+00:00",
@@ -101,19 +102,19 @@
    "unique_ids": 282
   },
   "linkedin": {
-   "at": "2026-12-10T23:53:40.475391+00:00",
+   "at": "2026-12-11T00:03:41.408651+00:00",
    "error": "",
-   "fetched": 10,
+   "fetched": 6,
    "newest_posted": "2026-12-10",
    "oldest_posted": "2026-12-10",
    "sample_titles": [
-    "IT Business Analyst Intern (Period: January 2027)",
-    "Product Engineer Support Intern",
-    "Software Engineer Intern",
     "AI Application Engineering Intern",
-    "Intern - Kaizen / Digitization Support"
+    "Software Engineer Intern",
+    "Jr Developer",
+    "Intern - Kaizen / Digitization Support",
+    "Product Engineer Support Intern"
    ],
-   "unique_ids": 10
+   "unique_ids": 6
   }
  }
 }
