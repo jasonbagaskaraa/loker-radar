@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796972515.8475435,
-  "linkedin": 1796972036.121085
+  "kalibrr": 1796972635.7015412,
+  "linkedin": 1796972635.7015412
  },
  "last_run": {
-  "at": "2026-12-11T07:01:55.847514+00:00",
+  "at": "2026-12-11T07:03:55.701511+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -86,7 +87,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-11T07:01:55.847514+00:00",
+   "at": "2026-12-11T07:03:55.701511+00:00",
    "error": "",
    "fetched": 284,
    "newest_posted": "2026-12-11T06:59:58.448383+00:00",
@@ -98,22 +99,16 @@
     "Accounting Intern",
     "Talent Acquisition Intern"
    ],
-   "unique_ids": 281
+   "unique_ids": 280
   },
   "linkedin": {
-   "at": "2026-12-11T06:53:56.121065+00:00",
-   "error": "",
-   "fetched": 10,
-   "newest_posted": "2026-12-11",
-   "oldest_posted": "2026-12-10",
-   "sample_titles": [
-    "IT Business Analyst Intern (Period: January 2027)",
-    "AI Application Engineering Intern",
-    "Intern - Kaizen / Digitization Support",
-    "Data Entry (IT)",
-    "Website Admin Intern"
-   ],
-   "unique_ids": 10
+   "at": "2026-12-11T07:03:55.701511+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
