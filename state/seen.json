@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797027161.185069,
-  "linkedin": 1797026667.903291
+  "kalibrr": 1797027281.0717406,
+  "linkedin": 1797027281.0717406
  },
  "last_run": {
-  "at": "2026-12-11T22:12:41.185057+00:00",
+  "at": "2026-12-11T22:14:41.071728+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 1,
+  "passed_filter": 3,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -94,7 +95,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-11T22:12:41.185057+00:00",
+   "at": "2026-12-11T22:14:41.071728+00:00",
    "error": "",
    "fetched": 284,
    "newest_posted": "2026-12-11T10:49:35.867260+00:00",
@@ -106,22 +107,22 @@
     "Accounting Intern",
     "Talent Acquisition Intern"
    ],
-   "unique_ids": 282
+   "unique_ids": 281
   },
   "linkedin": {
-   "at": "2026-12-11T22:04:27.903273+00:00",
+   "at": "2026-12-11T22:14:41.071728+00:00",
    "error": "",
-   "fetched": 5,
+   "fetched": 10,
    "newest_posted": "2026-12-11",
    "oldest_posted": "2026-12-11",
    "sample_titles": [
-    "Mobile Programmer - Intern",
-    "Mobile Programmer Intern",
+    "Data Analyst Intern",
+    "Performance & Data Management (Internship)",
+    "Finance Digitalization Intern",
     "Intern - Test Engineering",
-    "Apprenticeship - Smart Claim",
-    "Finance Digitalization Intern"
+    "Material Management Intern"
    ],
-   "unique_ids": 5
+   "unique_ids": 10
   }
  }
 }
