@@ -5,7 +5,7 @@
    "warned": false
   },
   "kalibrr": {
-   "fails": 1,
+   "fails": 0,
    "warned": false
   },
   "linkedin": {
@@ -15,17 +15,16 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1796978635.264587,
+  "kalibrr": 1796978755.417235,
   "linkedin": 1796978635.264587
  },
  "last_run": {
-  "at": "2026-12-11T08:43:55.264567+00:00",
+  "at": "2026-12-11T08:45:55.417214+00:00",
   "checked": [
-   "linkedin",
    "kalibrr"
   ],
-  "matched_new": 2,
-  "passed_filter": 2,
+  "matched_new": 0,
+  "passed_filter": 1,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -93,13 +92,19 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-11T08:43:55.264567+00:00",
-   "error": "HTTP 521 dari https://www.kalibrr.com/kjs/job_board/search?limit=50&offset=200&text=intern&cou",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "at": "2026-12-11T08:45:55.417214+00:00",
+   "error": "",
+   "fetched": 286,
+   "newest_posted": "2026-12-11T08:26:55.747965+00:00",
+   "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
+   "sample_titles": [
+    "Finance Intern",
+    "Recruitment Intern",
+    "Compliance Intern",
+    "Accounting Intern",
+    "Talent Acquisition Intern"
+   ],
+   "unique_ids": 284
   },
   "linkedin": {
    "at": "2026-12-11T08:43:55.264567+00:00",
