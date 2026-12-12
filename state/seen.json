@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797080595.6769595,
-  "linkedin": 1797080115.348332
+  "kalibrr": 1797080715.6369088,
+  "linkedin": 1797080715.6369088
  },
  "last_run": {
-  "at": "2026-12-12T13:03:15.676937+00:00",
+  "at": "2026-12-12T13:05:15.636886+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -94,7 +95,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-12T13:03:15.676937+00:00",
+   "at": "2026-12-12T13:05:15.636886+00:00",
    "error": "",
    "fetched": 284,
    "newest_posted": "2026-12-11T10:49:35.867260+00:00",
@@ -102,26 +103,20 @@
    "sample_titles": [
     "Finance Intern",
     "Recruitment Intern",
-    "Accounting Intern",
     "Compliance Intern",
+    "Accounting Intern",
     "Talent Acquisition Intern"
    ],
    "unique_ids": 282
   },
   "linkedin": {
-   "at": "2026-12-12T12:55:15.348311+00:00",
-   "error": "",
-   "fetched": 10,
-   "newest_posted": "2026-12-12",
-   "oldest_posted": "2026-12-11",
-   "sample_titles": [
-    "IT Engineer Intern  .",
-    "Manufacture Digitalization Intern",
-    "Manufacture Digitalization Intern #2",
-    "Mobile Programmer Intern",
-    "Coding Instructor Internship (PAID)"
-   ],
-   "unique_ids": 10
+   "at": "2026-12-12T13:05:15.636886+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
