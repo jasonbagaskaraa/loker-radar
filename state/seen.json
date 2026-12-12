@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797082395.4662817,
-  "linkedin": 1797081915.9524527
+  "kalibrr": 1797082516.051095,
+  "linkedin": 1797082516.051095
  },
  "last_run": {
-  "at": "2026-12-12T13:33:15.466259+00:00",
+  "at": "2026-12-12T13:35:16.051069+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 1,
+  "passed_filter": 3,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -94,7 +95,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-12T13:33:15.466259+00:00",
+   "at": "2026-12-12T13:35:16.051069+00:00",
    "error": "",
    "fetched": 284,
    "newest_posted": "2026-12-11T10:49:35.867260+00:00",
@@ -109,19 +110,19 @@
    "unique_ids": 282
   },
   "linkedin": {
-   "at": "2026-12-12T13:25:15.952433+00:00",
+   "at": "2026-12-12T13:35:16.051069+00:00",
    "error": "",
-   "fetched": 10,
+   "fetched": 7,
    "newest_posted": "2026-12-12",
    "oldest_posted": "2026-12-11",
    "sample_titles": [
-    "IT Engineer Intern  .",
-    "Manufacture Digitalization Intern",
     "Mobile Programmer Intern",
-    "Finance Digitalization Intern",
-    "Coding Instructor Internship (PAID)"
+    "Manufacture Digitalization Intern",
+    "Manufacture Digitalization Intern #2",
+    "Coding Instructor Internship (PAID)",
+    "IT Engineer Intern  ."
    ],
-   "unique_ids": 10
+   "unique_ids": 7
   }
  }
 }
