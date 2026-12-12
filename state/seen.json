@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797076995.824452,
-  "linkedin": 1797076515.2212298
+  "kalibrr": 1797077115.6785557,
+  "linkedin": 1797077115.6785557
  },
  "last_run": {
-  "at": "2026-12-12T12:03:15.824429+00:00",
+  "at": "2026-12-12T12:05:15.678521+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -94,7 +95,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-12T12:03:15.824429+00:00",
+   "at": "2026-12-12T12:05:15.678521+00:00",
    "error": "",
    "fetched": 284,
    "newest_posted": "2026-12-11T10:49:35.867260+00:00",
@@ -109,19 +110,13 @@
    "unique_ids": 281
   },
   "linkedin": {
-   "at": "2026-12-12T11:55:15.221206+00:00",
-   "error": "",
-   "fetched": 10,
-   "newest_posted": "2026-12-12",
-   "oldest_posted": "2026-12-11",
-   "sample_titles": [
-    "IT Engineer Intern  .",
-    "Manufacture Digitalization Intern",
-    "Mobile Programmer Intern",
-    "Finance Digitalization Intern",
-    "Coding Instructor Internship (PAID)"
-   ],
-   "unique_ids": 10
+   "at": "2026-12-12T12:05:15.678521+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
