@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797108811.8445451,
-  "linkedin": 1797108331.4366825
+  "kalibrr": 1797108931.7387364,
+  "linkedin": 1797108931.7387364
  },
  "last_run": {
-  "at": "2026-12-12T20:53:31.844526+00:00",
+  "at": "2026-12-12T20:55:31.738717+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -94,7 +95,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-12T20:53:31.844526+00:00",
+   "at": "2026-12-12T20:55:31.738717+00:00",
    "error": "",
    "fetched": 282,
    "newest_posted": "2026-12-11T10:49:35.867260+00:00",
@@ -109,19 +110,13 @@
    "unique_ids": 279
   },
   "linkedin": {
-   "at": "2026-12-12T20:45:31.436666+00:00",
-   "error": "",
-   "fetched": 10,
-   "newest_posted": "2026-12-12",
-   "oldest_posted": "2026-12-11",
-   "sample_titles": [
-    "Performance & Data Management (Internship)",
-    "Apprenticeship - Financial Risk Management",
-    "Special Project Intern (TikTok Shop by Tokopedia) - 2026 Start",
-    "Actuarial Intern",
-    "Manufacture Engineer Intern"
-   ],
-   "unique_ids": 10
+   "at": "2026-12-12T20:55:31.738717+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
