@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797043960.282513,
-  "linkedin": 1797043481.004653
+  "kalibrr": 1797044080.791305,
+  "linkedin": 1797044080.791305
  },
  "last_run": {
-  "at": "2026-12-12T02:52:40.282500+00:00",
+  "at": "2026-12-12T02:54:40.791291+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -94,7 +95,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-12T02:52:40.282500+00:00",
+   "at": "2026-12-12T02:54:40.791291+00:00",
    "error": "",
    "fetched": 284,
    "newest_posted": "2026-12-11T10:49:35.867260+00:00",
@@ -102,26 +103,20 @@
    "sample_titles": [
     "Finance Intern",
     "Recruitment Intern",
-    "Compliance Intern",
     "Accounting Intern",
+    "Compliance Intern",
     "Talent Acquisition Intern"
    ],
-   "unique_ids": 281
+   "unique_ids": 280
   },
   "linkedin": {
-   "at": "2026-12-12T02:44:41.004640+00:00",
-   "error": "",
-   "fetched": 10,
-   "newest_posted": "2026-12-11",
-   "oldest_posted": "2026-12-11",
-   "sample_titles": [
-    "Data Analyst Intern",
-    "Performance & Data Management (Internship)",
-    "Finance Digitalization Intern",
-    "Intern - Test Engineering",
-    "Material Management Intern"
-   ],
-   "unique_ids": 10
+   "at": "2026-12-12T02:54:40.791291+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
