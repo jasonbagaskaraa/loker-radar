@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797069195.5831397,
-  "linkedin": 1797068715.1417062
+  "kalibrr": 1797069315.508903,
+  "linkedin": 1797069315.508903
  },
  "last_run": {
-  "at": "2026-12-12T09:53:15.583118+00:00",
+  "at": "2026-12-12T09:55:15.508878+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -94,7 +95,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-12T09:53:15.583118+00:00",
+   "at": "2026-12-12T09:55:15.508878+00:00",
    "error": "",
    "fetched": 284,
    "newest_posted": "2026-12-11T10:49:35.867260+00:00",
@@ -102,26 +103,20 @@
    "sample_titles": [
     "Finance Intern",
     "Recruitment Intern",
-    "Compliance Intern",
     "Accounting Intern",
+    "Compliance Intern",
     "Talent Acquisition Intern"
    ],
-   "unique_ids": 281
+   "unique_ids": 282
   },
   "linkedin": {
-   "at": "2026-12-12T09:45:15.141684+00:00",
-   "error": "",
-   "fetched": 9,
-   "newest_posted": "2026-12-12",
-   "oldest_posted": "2026-12-11",
-   "sample_titles": [
-    "Performance & Data Management (Internship)",
-    "Finance Digitalization Intern",
-    "Material Management Intern",
-    "Associate, Internship, Indonesia",
-    "Coding Instructor Internship (PAID)"
-   ],
-   "unique_ids": 9
+   "at": "2026-12-12T09:55:15.508878+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
