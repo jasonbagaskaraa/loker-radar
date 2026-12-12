@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797074595.9318435,
-  "linkedin": 1797074115.1856363
+  "kalibrr": 1797074715.900963,
+  "linkedin": 1797074715.900963
  },
  "last_run": {
-  "at": "2026-12-12T11:23:15.931826+00:00",
+  "at": "2026-12-12T11:25:15.900943+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -32,7 +33,7 @@
   "kalibrr:intern": {
    "count": 263,
    "n": 263,
-   "newest": "2026-12-11T10:49:35.867260+00:00",
+   "newest": "2026-12-11T08:26:55.747965+00:00",
    "pages": 6
   },
   "kalibrr:magang": {
@@ -94,34 +95,28 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-12T11:23:15.931826+00:00",
+   "at": "2026-12-12T11:25:15.900943+00:00",
    "error": "",
    "fetched": 284,
-   "newest_posted": "2026-12-11T10:49:35.867260+00:00",
+   "newest_posted": "2026-12-11T08:26:55.747965+00:00",
    "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
    "sample_titles": [
     "Finance Intern",
     "Recruitment Intern",
-    "Compliance Intern",
     "Accounting Intern",
+    "Compliance Intern",
     "Talent Acquisition Intern"
    ],
    "unique_ids": 269
   },
   "linkedin": {
-   "at": "2026-12-12T11:15:15.185622+00:00",
-   "error": "",
-   "fetched": 8,
-   "newest_posted": "2026-12-12",
-   "oldest_posted": "2026-12-11",
-   "sample_titles": [
-    "Performance & Data Management (Internship)",
-    "Finance Digitalization Intern",
-    "Special Project Intern (TikTok Shop by Tokopedia) - 2026 Start",
-    "Material Management Intern",
-    "Associate, Internship, Indonesia"
-   ],
-   "unique_ids": 8
+   "at": "2026-12-12T11:25:15.900943+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
