@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797040360.5659113,
-  "linkedin": 1797039880.390994
+  "kalibrr": 1797040481.1708472,
+  "linkedin": 1797040481.1708472
  },
  "last_run": {
-  "at": "2026-12-12T01:52:40.565899+00:00",
+  "at": "2026-12-12T01:54:41.170834+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 1,
+  "passed_filter": 5,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -32,7 +33,7 @@
   "kalibrr:intern": {
    "count": 263,
    "n": 263,
-   "newest": "2026-12-11T08:26:55.747965+00:00",
+   "newest": "2026-12-11T10:49:35.867260+00:00",
    "pages": 6
   },
   "kalibrr:magang": {
@@ -94,32 +95,32 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-12T01:52:40.565899+00:00",
+   "at": "2026-12-12T01:54:41.170834+00:00",
    "error": "",
    "fetched": 284,
-   "newest_posted": "2026-12-11T08:26:55.747965+00:00",
+   "newest_posted": "2026-12-11T10:49:35.867260+00:00",
    "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
    "sample_titles": [
     "Finance Intern",
     "Recruitment Intern",
-    "Accounting Intern",
     "Compliance Intern",
-    "Talent Acquisition Intern"
+    "Accounting Intern",
+    "General Affairs Intern"
    ],
-   "unique_ids": 254
+   "unique_ids": 252
   },
   "linkedin": {
-   "at": "2026-12-12T01:44:40.390980+00:00",
+   "at": "2026-12-12T01:54:41.170834+00:00",
    "error": "",
    "fetched": 10,
    "newest_posted": "2026-12-11",
    "oldest_posted": "2026-12-11",
    "sample_titles": [
-    "Data Analyst Intern",
-    "Performance & Data Management (Internship)",
+    "Mobile Programmer - Intern",
+    "Mobile Programmer Intern",
+    "Apprenticeship - Smart Claim",
     "Finance Digitalization Intern",
-    "Intern - Test Engineering",
-    "Material Management Intern"
+    "Intern - Test Engineering"
    ],
    "unique_ids": 10
   }
