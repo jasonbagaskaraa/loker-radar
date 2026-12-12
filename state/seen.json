@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797058982.472131,
-  "linkedin": 1797058502.151847
+  "kalibrr": 1797059102.6642368,
+  "linkedin": 1797059102.6642368
  },
  "last_run": {
-  "at": "2026-12-12T07:03:02.472114+00:00",
+  "at": "2026-12-12T07:05:02.664219+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -94,7 +95,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-12T07:03:02.472114+00:00",
+   "at": "2026-12-12T07:05:02.664219+00:00",
    "error": "",
    "fetched": 284,
    "newest_posted": "2026-12-11T10:49:35.867260+00:00",
@@ -102,26 +103,20 @@
    "sample_titles": [
     "Finance Intern",
     "Recruitment Intern",
-    "Accounting Intern",
     "Compliance Intern",
+    "Accounting Intern",
     "Talent Acquisition Intern"
    ],
    "unique_ids": 282
   },
   "linkedin": {
-   "at": "2026-12-12T06:55:02.151830+00:00",
-   "error": "",
-   "fetched": 10,
-   "newest_posted": "2026-12-11",
-   "oldest_posted": "2026-12-11",
-   "sample_titles": [
-    "Mobile Programmer Intern",
-    "Apprenticeship - Smart Claim",
-    "Finance Digitalization Intern",
-    "Intern - Test Engineering",
-    "Performance & Data Management (Internship)"
-   ],
-   "unique_ids": 10
+   "at": "2026-12-12T07:05:02.664219+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
