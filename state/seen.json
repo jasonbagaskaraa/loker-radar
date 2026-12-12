@@ -15,17 +15,16 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797049502.4977362,
+  "kalibrr": 1797049622.955092,
   "linkedin": 1797049502.4977362
  },
  "last_run": {
-  "at": "2026-12-12T04:25:02.497722+00:00",
+  "at": "2026-12-12T04:27:02.955078+00:00",
   "checked": [
-   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 5,
+  "passed_filter": 1,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -95,7 +94,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-12T04:25:02.497722+00:00",
+   "at": "2026-12-12T04:27:02.955078+00:00",
    "error": "",
    "fetched": 284,
    "newest_posted": "2026-12-11T10:49:35.867260+00:00",
@@ -107,7 +106,7 @@
     "Accounting Intern",
     "General Affairs Intern"
    ],
-   "unique_ids": 278
+   "unique_ids": 282
   },
   "linkedin": {
    "at": "2026-12-12T04:25:02.497722+00:00",
