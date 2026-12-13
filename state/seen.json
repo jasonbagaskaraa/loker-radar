@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 1,
+   "fails": 0,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797165260.0844266,
-  "linkedin": 1797164779.640298
+  "kalibrr": 1797165379.2611198,
+  "linkedin": 1797165379.2611198
  },
  "last_run": {
-  "at": "2026-12-13T12:34:20.084411+00:00",
+  "at": "2026-12-13T12:36:19.261104+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -94,7 +95,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-13T12:34:20.084411+00:00",
+   "at": "2026-12-13T12:36:19.261104+00:00",
    "error": "",
    "fetched": 282,
    "newest_posted": "2026-12-11T10:49:35.867260+00:00",
@@ -102,20 +103,25 @@
    "sample_titles": [
     "Finance Intern",
     "Recruitment Intern",
-    "Compliance Intern",
     "Accounting Intern",
+    "Compliance Intern",
     "Talent Acquisition Intern"
    ],
-   "unique_ids": 280
+   "unique_ids": 279
   },
   "linkedin": {
-   "at": "2026-12-13T12:26:19.640281+00:00",
-   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "at": "2026-12-13T12:36:19.261104+00:00",
+   "error": "",
+   "fetched": 4,
+   "newest_posted": "2026-12-13",
+   "oldest_posted": "2026-12-12",
+   "sample_titles": [
+    "Manufacture Digitalization Intern #2",
+    "Junior Software Engineer",
+    "Software Developer",
+    "Digital Industries - Project and Service Execution Intern"
+   ],
+   "unique_ids": 4
   }
  }
 }
