@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797129826.2714179,
-  "linkedin": 1797129346.2006483
+  "kalibrr": 1797129946.7651901,
+  "linkedin": 1797129946.7651901
  },
  "last_run": {
-  "at": "2026-12-13T02:43:46.271399+00:00",
+  "at": "2026-12-13T02:45:46.765169+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -94,7 +95,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-13T02:43:46.271399+00:00",
+   "at": "2026-12-13T02:45:46.765169+00:00",
    "error": "",
    "fetched": 282,
    "newest_posted": "2026-12-11T10:49:35.867260+00:00",
@@ -102,26 +103,20 @@
    "sample_titles": [
     "Finance Intern",
     "Recruitment Intern",
-    "Accounting Intern",
     "Compliance Intern",
+    "Accounting Intern",
     "Talent Acquisition Intern"
    ],
    "unique_ids": 279
   },
   "linkedin": {
-   "at": "2026-12-13T02:35:46.200627+00:00",
-   "error": "",
-   "fetched": 6,
-   "newest_posted": "2026-12-12",
-   "oldest_posted": "2026-12-12",
-   "sample_titles": [
-    "Manufacture Digitalization Intern",
-    "Manufacture Digitalization Intern #2",
-    "Coding Instructor Internship (PAID)",
-    "Junior Software Engineer",
-    "Developer"
-   ],
-   "unique_ids": 6
+   "at": "2026-12-13T02:45:46.765169+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
