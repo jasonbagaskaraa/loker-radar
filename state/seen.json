@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797141841.0059695,
-  "linkedin": 1797141360.3181305
+  "kalibrr": 1797141960.611973,
+  "linkedin": 1797141960.611973
  },
  "last_run": {
-  "at": "2026-12-13T06:04:01.005950+00:00",
+  "at": "2026-12-13T06:06:00.611956+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -94,7 +95,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-13T06:04:01.005950+00:00",
+   "at": "2026-12-13T06:06:00.611956+00:00",
    "error": "",
    "fetched": 282,
    "newest_posted": "2026-12-11T10:49:35.867260+00:00",
@@ -102,26 +103,20 @@
    "sample_titles": [
     "Finance Intern",
     "Recruitment Intern",
-    "Accounting Intern",
     "Compliance Intern",
+    "Accounting Intern",
     "Talent Acquisition Intern"
    ],
    "unique_ids": 279
   },
   "linkedin": {
-   "at": "2026-12-13T05:56:00.318111+00:00",
-   "error": "",
-   "fetched": 10,
-   "newest_posted": "2026-12-12",
-   "oldest_posted": "2026-12-12",
-   "sample_titles": [
-    "Manufacture Digitalization Intern",
-    "Manufacture Digitalization Intern #2",
-    "Coding Instructor Internship (PAID)",
-    "Special Project Intern (TikTok Shop by Tokopedia) - 2026 Start",
-    "Business Analyst, Internship, Indonesia"
-   ],
-   "unique_ids": 10
+   "at": "2026-12-13T06:06:00.611956+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
