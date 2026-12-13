@@ -15,12 +15,13 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797178477.4602945,
-  "linkedin": 1797177997.3746524
+  "kalibrr": 1797178597.2400844,
+  "linkedin": 1797178597.2400844
  },
  "last_run": {
-  "at": "2026-12-13T16:14:37.460276+00:00",
+  "at": "2026-12-13T16:16:37.240065+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -94,7 +95,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-13T16:14:37.460276+00:00",
+   "at": "2026-12-13T16:16:37.240065+00:00",
    "error": "",
    "fetched": 282,
    "newest_posted": "2026-12-11T10:49:35.867260+00:00",
@@ -109,16 +110,17 @@
    "unique_ids": 280
   },
   "linkedin": {
-   "at": "2026-12-13T16:06:37.374631+00:00",
+   "at": "2026-12-13T16:16:37.240065+00:00",
    "error": "",
-   "fetched": 2,
+   "fetched": 3,
    "newest_posted": "2026-12-13",
    "oldest_posted": "2026-12-12",
    "sample_titles": [
-    "Junior Software Engineer",
-    "Software Developer"
+    "Business Analyst, Internship, Indonesia",
+    "Finance Executive Intern",
+    "Strategy & Operations Lead"
    ],
-   "unique_ids": 2
+   "unique_ids": 3
   }
  }
 }
