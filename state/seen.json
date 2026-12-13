@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 2,
+   "fails": 0,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797137040.6151528,
-  "linkedin": 1797136560.7884936
+  "kalibrr": 1797137160.3223162,
+  "linkedin": 1797137160.3223162
  },
  "last_run": {
-  "at": "2026-12-13T04:44:00.615133+00:00",
+  "at": "2026-12-13T04:46:00.322301+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -94,7 +95,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-13T04:44:00.615133+00:00",
+   "at": "2026-12-13T04:46:00.322301+00:00",
    "error": "",
    "fetched": 282,
    "newest_posted": "2026-12-11T10:49:35.867260+00:00",
@@ -102,20 +103,26 @@
    "sample_titles": [
     "Finance Intern",
     "Recruitment Intern",
-    "Accounting Intern",
     "Compliance Intern",
+    "Accounting Intern",
     "Talent Acquisition Intern"
    ],
    "unique_ids": 279
   },
   "linkedin": {
-   "at": "2026-12-13T04:36:00.788476+00:00",
-   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "at": "2026-12-13T04:46:00.322301+00:00",
+   "error": "",
+   "fetched": 10,
+   "newest_posted": "2026-12-12",
+   "oldest_posted": "2026-12-12",
+   "sample_titles": [
+    "Apprenticeship - Financial Risk Management",
+    "Special Project Intern (TikTok Shop by Tokopedia) - 2026 Start",
+    "Actuarial Intern",
+    "Manufacture Engineer Intern",
+    "Manufacture Digitalization Intern #2"
+   ],
+   "unique_ids": 10
   }
  }
 }
