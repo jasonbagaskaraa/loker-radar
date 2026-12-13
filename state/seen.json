@@ -15,12 +15,13 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797176078.1381478,
-  "linkedin": 1797175598.1000035
+  "kalibrr": 1797176197.9832397,
+  "linkedin": 1797176197.9832397
  },
  "last_run": {
-  "at": "2026-12-13T15:34:38.138131+00:00",
+  "at": "2026-12-13T15:36:37.983221+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -94,7 +95,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-13T15:34:38.138131+00:00",
+   "at": "2026-12-13T15:36:37.983221+00:00",
    "error": "",
    "fetched": 282,
    "newest_posted": "2026-12-11T10:49:35.867260+00:00",
@@ -109,17 +110,16 @@
    "unique_ids": 280
   },
   "linkedin": {
-   "at": "2026-12-13T15:26:38.099984+00:00",
+   "at": "2026-12-13T15:36:37.983221+00:00",
    "error": "",
-   "fetched": 3,
-   "newest_posted": "2026-12-12",
+   "fetched": 2,
+   "newest_posted": "2026-12-13",
    "oldest_posted": "2026-12-12",
    "sample_titles": [
-    "Business Analyst, Internship, Indonesia",
-    "Data Center Technician",
-    "Junior Software Engineer"
+    "Junior Software Engineer",
+    "Software Developer"
    ],
-   "unique_ids": 3
+   "unique_ids": 2
   }
  }
 }
