@@ -15,12 +15,13 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797140040.4990778,
-  "linkedin": 1797139560.2837396
+  "kalibrr": 1797140160.545145,
+  "linkedin": 1797140160.545145
  },
  "last_run": {
-  "at": "2026-12-13T05:34:00.499060+00:00",
+  "at": "2026-12-13T05:36:00.545127+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -94,7 +95,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-13T05:34:00.499060+00:00",
+   "at": "2026-12-13T05:36:00.545127+00:00",
    "error": "",
    "fetched": 282,
    "newest_posted": "2026-12-11T10:49:35.867260+00:00",
@@ -109,19 +110,19 @@
    "unique_ids": 280
   },
   "linkedin": {
-   "at": "2026-12-13T05:26:00.283722+00:00",
+   "at": "2026-12-13T05:36:00.545127+00:00",
    "error": "",
-   "fetched": 10,
+   "fetched": 6,
    "newest_posted": "2026-12-12",
    "oldest_posted": "2026-12-12",
    "sample_titles": [
     "Manufacture Digitalization Intern",
     "Manufacture Digitalization Intern #2",
     "Coding Instructor Internship (PAID)",
-    "Special Project Intern (TikTok Shop by Tokopedia) - 2026 Start",
-    "Business Analyst, Internship, Indonesia"
+    "Junior Software Engineer",
+    "Developer"
    ],
-   "unique_ids": 10
+   "unique_ids": 6
   }
  }
 }
