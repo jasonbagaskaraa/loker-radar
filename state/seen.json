@@ -15,12 +15,13 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797120826.4926121,
-  "linkedin": 1797120346.477103
+  "kalibrr": 1797120946.1911385,
+  "linkedin": 1797120946.1911385
  },
  "last_run": {
-  "at": "2026-12-13T00:13:46.492591+00:00",
+  "at": "2026-12-13T00:15:46.191119+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -94,7 +95,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-13T00:13:46.492591+00:00",
+   "at": "2026-12-13T00:15:46.191119+00:00",
    "error": "",
    "fetched": 282,
    "newest_posted": "2026-12-11T10:49:35.867260+00:00",
@@ -102,26 +103,26 @@
    "sample_titles": [
     "Finance Intern",
     "Recruitment Intern",
-    "Accounting Intern",
     "Compliance Intern",
+    "Accounting Intern",
     "Talent Acquisition Intern"
    ],
-   "unique_ids": 279
+   "unique_ids": 280
   },
   "linkedin": {
-   "at": "2026-12-13T00:05:46.477083+00:00",
+   "at": "2026-12-13T00:15:46.191119+00:00",
    "error": "",
-   "fetched": 7,
+   "fetched": 10,
    "newest_posted": "2026-12-12",
    "oldest_posted": "2026-12-12",
    "sample_titles": [
-    "Mobile Programmer Intern",
-    "Manufacture Digitalization Intern",
-    "Manufacture Digitalization Intern #2",
-    "Coding Instructor Internship (PAID)",
-    "Junior Software Engineer"
+    "Apprenticeship - Financial Risk Management",
+    "Special Project Intern (TikTok Shop by Tokopedia) - 2026 Start",
+    "Actuarial Intern",
+    "Manufacture Engineer Intern",
+    "Manufacture Digitalization Intern #2"
    ],
-   "unique_ids": 7
+   "unique_ids": 10
   }
  }
 }
