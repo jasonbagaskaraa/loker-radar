@@ -15,12 +15,13 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797132239.3672018,
-  "linkedin": 1797131759.492005
+  "kalibrr": 1797132359.3173234,
+  "linkedin": 1797132359.3173234
  },
  "last_run": {
-  "at": "2026-12-13T03:23:59.367182+00:00",
+  "at": "2026-12-13T03:25:59.317305+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -94,7 +95,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-13T03:23:59.367182+00:00",
+   "at": "2026-12-13T03:25:59.317305+00:00",
    "error": "",
    "fetched": 282,
    "newest_posted": "2026-12-11T10:49:35.867260+00:00",
@@ -109,17 +110,17 @@
    "unique_ids": 280
   },
   "linkedin": {
-   "at": "2026-12-13T03:15:59.491987+00:00",
+   "at": "2026-12-13T03:25:59.317305+00:00",
    "error": "",
    "fetched": 10,
    "newest_posted": "2026-12-12",
    "oldest_posted": "2026-12-12",
    "sample_titles": [
-    "Apprenticeship - Financial Risk Management",
+    "Manufacture Digitalization Intern",
+    "Manufacture Digitalization Intern #2",
+    "Coding Instructor Internship (PAID)",
     "Special Project Intern (TikTok Shop by Tokopedia) - 2026 Start",
-    "Actuarial Intern",
-    "Manufacture Engineer Intern",
-    "Manufacture Digitalization Intern #2"
+    "Business Analyst, Internship, Indonesia"
    ],
    "unique_ids": 10
   }
