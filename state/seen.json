@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797161659.2220318,
-  "linkedin": 1797161179.3306592
+  "kalibrr": 1797161779.6409173,
+  "linkedin": 1797161779.6409173
  },
  "last_run": {
-  "at": "2026-12-13T11:34:19.222015+00:00",
+  "at": "2026-12-13T11:36:19.640900+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -94,7 +95,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-13T11:34:19.222015+00:00",
+   "at": "2026-12-13T11:36:19.640900+00:00",
    "error": "",
    "fetched": 282,
    "newest_posted": "2026-12-11T10:49:35.867260+00:00",
@@ -102,26 +103,20 @@
    "sample_titles": [
     "Finance Intern",
     "Recruitment Intern",
-    "Compliance Intern",
     "Accounting Intern",
+    "Compliance Intern",
     "Talent Acquisition Intern"
    ],
    "unique_ids": 280
   },
   "linkedin": {
-   "at": "2026-12-13T11:26:19.330643+00:00",
-   "error": "",
-   "fetched": 10,
-   "newest_posted": "2026-12-13",
-   "oldest_posted": "2026-12-12",
-   "sample_titles": [
-    "Manufacture Digitalization Intern",
-    "Manufacture Digitalization Intern #2",
-    "Product Operations Intern",
-    "Business Analyst, Internship, Indonesia",
-    "Data Center Technician"
-   ],
-   "unique_ids": 10
+   "at": "2026-12-13T11:36:19.640900+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
