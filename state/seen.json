@@ -15,12 +15,13 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797150840.7100606,
-  "linkedin": 1797150361.1870942
+  "kalibrr": 1797150961.1569762,
+  "linkedin": 1797150961.1569762
  },
  "last_run": {
-  "at": "2026-12-13T08:34:00.710043+00:00",
+  "at": "2026-12-13T08:36:01.156959+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -94,7 +95,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-13T08:34:00.710043+00:00",
+   "at": "2026-12-13T08:36:01.156959+00:00",
    "error": "",
    "fetched": 282,
    "newest_posted": "2026-12-11T10:49:35.867260+00:00",
@@ -102,26 +103,26 @@
    "sample_titles": [
     "Finance Intern",
     "Recruitment Intern",
-    "Compliance Intern",
     "Accounting Intern",
+    "Compliance Intern",
     "Talent Acquisition Intern"
    ],
    "unique_ids": 280
   },
   "linkedin": {
-   "at": "2026-12-13T08:26:01.187075+00:00",
+   "at": "2026-12-13T08:36:01.156959+00:00",
    "error": "",
-   "fetched": 10,
+   "fetched": 5,
    "newest_posted": "2026-12-12",
    "oldest_posted": "2026-12-12",
    "sample_titles": [
     "Manufacture Digitalization Intern",
     "Manufacture Digitalization Intern #2",
     "Coding Instructor Internship (PAID)",
-    "Special Project Intern (TikTok Shop by Tokopedia) - 2026 Start",
-    "Business Analyst, Internship, Indonesia"
+    "Junior Software Engineer",
+    "Digital Industries - Project and Service Execution Intern"
    ],
-   "unique_ids": 10
+   "unique_ids": 5
   }
  }
 }
