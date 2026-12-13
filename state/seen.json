@@ -5,26 +5,27 @@
    "warned": false
   },
   "kalibrr": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   },
   "linkedin": {
-   "fails": 3,
+   "fails": 0,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797171859.8487773,
-  "linkedin": 1797171379.5629742
+  "kalibrr": 1797171979.9634016,
+  "linkedin": 1797171979.9634016
  },
  "last_run": {
-  "at": "2026-12-13T14:24:19.848756+00:00",
+  "at": "2026-12-13T14:26:19.963384+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 1,
+  "passed_filter": 0,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -94,28 +95,26 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-13T14:24:19.848756+00:00",
-   "error": "",
-   "fetched": 282,
-   "newest_posted": "2026-12-11T10:49:35.867260+00:00",
-   "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
-   "sample_titles": [
-    "Finance Intern",
-    "Recruitment Intern",
-    "Accounting Intern",
-    "Compliance Intern",
-    "Talent Acquisition Intern"
-   ],
-   "unique_ids": 280
-  },
-  "linkedin": {
-   "at": "2026-12-13T14:16:19.562957+00:00",
-   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "at": "2026-12-13T14:26:19.963384+00:00",
+   "error": "HTTP 521 dari https://www.kalibrr.com/kjs/job_board/search?limit=50&offset=0&text=intern&count",
    "fetched": 0,
    "newest_posted": "",
    "oldest_posted": "",
    "sample_titles": [],
    "unique_ids": 0
+  },
+  "linkedin": {
+   "at": "2026-12-13T14:26:19.963384+00:00",
+   "error": "",
+   "fetched": 3,
+   "newest_posted": "2026-12-12",
+   "oldest_posted": "2026-12-12",
+   "sample_titles": [
+    "Business Analyst, Internship, Indonesia",
+    "Data Center Technician",
+    "Junior Software Engineer"
+   ],
+   "unique_ids": 3
   }
  }
 }
