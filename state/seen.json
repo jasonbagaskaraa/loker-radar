@@ -15,12 +15,13 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797227701.5681915,
-  "linkedin": 1797227221.285248
+  "kalibrr": 1797227821.990923,
+  "linkedin": 1797227821.990923
  },
  "last_run": {
-  "at": "2026-12-14T05:55:01.568173+00:00",
+  "at": "2026-12-14T05:57:01.990893+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -94,7 +95,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-14T05:55:01.568173+00:00",
+   "at": "2026-12-14T05:57:01.990893+00:00",
    "error": "",
    "fetched": 279,
    "newest_posted": "2026-12-14T04:59:22.880486+00:00",
@@ -102,26 +103,26 @@
    "sample_titles": [
     "Finance Intern",
     "Recruitment Intern",
-    "Accounting Intern",
     "Compliance Intern",
+    "Accounting Intern",
     "Talent Acquisition Intern"
    ],
    "unique_ids": 276
   },
   "linkedin": {
-   "at": "2026-12-14T05:47:01.285228+00:00",
+   "at": "2026-12-14T05:57:01.990893+00:00",
    "error": "",
-   "fetched": 8,
+   "fetched": 9,
    "newest_posted": "2026-12-14",
-   "oldest_posted": "2026-12-13",
+   "oldest_posted": "2026-12-14",
    "sample_titles": [
-    "Intern",
-    "Business & Clinical Support Intern",
-    "Finance Executive Intern",
-    "SR&T Intern, M&A Transaction Diligence, Execution & Rpt - ID",
-    "Payroll Intern"
+    "Product Ops Intern (Bali Based)",
+    "Apprenticeship - Customer Experience",
+    "System Engineer L1",
+    "Data Center NOC",
+    "(Insurance System) Application Support"
    ],
-   "unique_ids": 8
+   "unique_ids": 9
   }
  }
 }
