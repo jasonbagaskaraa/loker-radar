@@ -15,12 +15,13 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797218701.575825,
-  "linkedin": 1797218222.0417302
+  "kalibrr": 1797218821.3935428,
+  "linkedin": 1797218821.3935428
  },
  "last_run": {
-  "at": "2026-12-14T03:25:01.575807+00:00",
+  "at": "2026-12-14T03:27:01.393522+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -94,7 +95,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-14T03:25:01.575807+00:00",
+   "at": "2026-12-14T03:27:01.393522+00:00",
    "error": "",
    "fetched": 280,
    "newest_posted": "2026-12-14T02:10:17.535149+00:00",
@@ -109,17 +110,15 @@
    "unique_ids": 278
   },
   "linkedin": {
-   "at": "2026-12-14T03:17:02.041710+00:00",
+   "at": "2026-12-14T03:27:01.393522+00:00",
    "error": "",
-   "fetched": 3,
+   "fetched": 1,
    "newest_posted": "2026-12-14",
-   "oldest_posted": "2026-12-13",
+   "oldest_posted": "2026-12-14",
    "sample_titles": [
-    "Marketing Ops Intern",
-    "Finance Executive Intern",
-    "Payroll Intern"
+    "Security Operations Center Analyst (Level 1)"
    ],
-   "unique_ids": 3
+   "unique_ids": 1
   }
  }
 }
