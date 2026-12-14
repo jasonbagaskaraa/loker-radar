@@ -15,12 +15,13 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797245123.9099407,
-  "linkedin": 1797244643.1988595
+  "kalibrr": 1797245243.264749,
+  "linkedin": 1797245243.264749
  },
  "last_run": {
-  "at": "2026-12-14T10:45:23.909923+00:00",
+  "at": "2026-12-14T10:47:23.264729+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -96,7 +97,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-14T10:45:23.909923+00:00",
+   "at": "2026-12-14T10:47:23.264729+00:00",
    "error": "",
    "fetched": 279,
    "newest_posted": "2026-12-14T10:01:40.906478+00:00",
@@ -111,19 +112,19 @@
    "unique_ids": 277
   },
   "linkedin": {
-   "at": "2026-12-14T10:37:23.198842+00:00",
+   "at": "2026-12-14T10:47:23.264729+00:00",
    "error": "",
-   "fetched": 5,
+   "fetched": 10,
    "newest_posted": "2026-12-14",
    "oldest_posted": "2026-12-13",
    "sample_titles": [
-    "Product Engineer Support Intern",
-    "Software Developer",
-    "IT Intern",
-    "Test & Validation Mechatronic Engineer Intern",
-    "Product Ops Intern (Bali Based)"
+    "Intern",
+    "Business & Clinical Support Intern",
+    "CRM Intern [Internship]",
+    "Apprenticeship - HRIS",
+    "Finance Executive Intern"
    ],
-   "unique_ids": 5
+   "unique_ids": 10
   }
  }
 }
