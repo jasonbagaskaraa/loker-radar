@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797246924.0003314,
-  "linkedin": 1797246443.9631624
+  "kalibrr": 1797247043.795493,
+  "linkedin": 1797247043.795493
  },
  "last_run": {
-  "at": "2026-12-14T11:15:24.000312+00:00",
+  "at": "2026-12-14T11:17:23.795477+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -100,7 +101,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-14T11:15:24.000312+00:00",
+   "at": "2026-12-14T11:17:23.795477+00:00",
    "error": "",
    "fetched": 280,
    "newest_posted": "2026-12-14T11:08:30.860006+00:00",
@@ -108,24 +109,20 @@
    "sample_titles": [
     "Finance Intern",
     "Recruitment Intern",
-    "Accounting Intern",
     "Compliance Intern",
+    "Accounting Intern",
     "General Affairs Intern"
    ],
    "unique_ids": 278
   },
   "linkedin": {
-   "at": "2026-12-14T11:07:23.963147+00:00",
-   "error": "",
-   "fetched": 3,
-   "newest_posted": "2026-12-14",
-   "oldest_posted": "2026-12-13",
-   "sample_titles": [
-    "Product Engineer Support Intern",
-    "Software Developer",
-    "Product Ops Intern (Bali Based)"
-   ],
-   "unique_ids": 3
+   "at": "2026-12-14T11:17:23.795477+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
