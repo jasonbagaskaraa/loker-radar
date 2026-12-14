@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797243323.4832914,
-  "linkedin": 1797242843.9786508
+  "kalibrr": 1797243443.9221025,
+  "linkedin": 1797243443.9221025
  },
  "last_run": {
-  "at": "2026-12-14T10:15:23.483277+00:00",
+  "at": "2026-12-14T10:17:23.922087+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -94,7 +95,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-14T10:15:23.483277+00:00",
+   "at": "2026-12-14T10:17:23.922087+00:00",
    "error": "",
    "fetched": 279,
    "newest_posted": "2026-12-14T10:01:40.906478+00:00",
@@ -106,20 +107,16 @@
     "Compliance Intern",
     "General Affairs Intern"
    ],
-   "unique_ids": 276
+   "unique_ids": 277
   },
   "linkedin": {
-   "at": "2026-12-14T10:07:23.978629+00:00",
-   "error": "",
-   "fetched": 3,
-   "newest_posted": "2026-12-14",
-   "oldest_posted": "2026-12-13",
-   "sample_titles": [
-    "Product Engineer Support Intern",
-    "Software Developer",
-    "Product Ops Intern (Bali Based)"
-   ],
-   "unique_ids": 3
+   "at": "2026-12-14T10:17:23.922087+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
