@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797249924.058584,
-  "linkedin": 1797249443.1532342
+  "kalibrr": 1797250043.642014,
+  "linkedin": 1797250043.642014
  },
  "last_run": {
-  "at": "2026-12-14T12:05:24.058556+00:00",
+  "at": "2026-12-14T12:07:23.642000+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -100,7 +101,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-14T12:05:24.058556+00:00",
+   "at": "2026-12-14T12:07:23.642000+00:00",
    "error": "",
    "fetched": 281,
    "newest_posted": "2026-12-14T11:55:05.197648+00:00",
@@ -115,19 +116,13 @@
    "unique_ids": 279
   },
   "linkedin": {
-   "at": "2026-12-14T11:57:23.153215+00:00",
-   "error": "",
-   "fetched": 10,
-   "newest_posted": "2026-12-14",
-   "oldest_posted": "2026-12-14",
-   "sample_titles": [
-    "IT Intern",
-    "IT Support Operational Intern",
-    "Product Engineer Support Intern",
-    "Data Entry IT (Junior)",
-    "Product Ops Intern (Bali Based)"
-   ],
-   "unique_ids": 10
+   "at": "2026-12-14T12:07:23.642000+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
