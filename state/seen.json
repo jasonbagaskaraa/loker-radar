@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797214501.5334873,
-  "linkedin": 1797214022.16189
+  "kalibrr": 1797214621.7411373,
+  "linkedin": 1797214621.7411373
  },
  "last_run": {
-  "at": "2026-12-14T02:15:01.533468+00:00",
+  "at": "2026-12-14T02:17:01.741117+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -94,7 +95,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-14T02:15:01.533468+00:00",
+   "at": "2026-12-14T02:17:01.741117+00:00",
    "error": "",
    "fetched": 281,
    "newest_posted": "2026-12-14T02:10:17.535149+00:00",
@@ -109,15 +110,13 @@
    "unique_ids": 279
   },
   "linkedin": {
-   "at": "2026-12-14T02:07:02.161869+00:00",
-   "error": "",
-   "fetched": 1,
-   "newest_posted": "2026-12-13",
-   "oldest_posted": "2026-12-13",
-   "sample_titles": [
-    "Software Developer"
-   ],
-   "unique_ids": 1
+   "at": "2026-12-14T02:17:01.741117+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
