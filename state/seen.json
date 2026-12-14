@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797216902.0779378,
-  "linkedin": 1797216421.4128907
+  "kalibrr": 1797217021.8428702,
+  "linkedin": 1797217021.8428702
  },
  "last_run": {
-  "at": "2026-12-14T02:55:02.077902+00:00",
+  "at": "2026-12-14T02:57:01.842850+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -94,7 +95,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-14T02:55:02.077902+00:00",
+   "at": "2026-12-14T02:57:01.842850+00:00",
    "error": "",
    "fetched": 280,
    "newest_posted": "2026-12-14T02:10:17.535149+00:00",
@@ -102,23 +103,20 @@
    "sample_titles": [
     "Finance Intern",
     "Recruitment Intern",
-    "Accounting Intern",
     "Compliance Intern",
+    "Accounting Intern",
     "Talent Acquisition Intern"
    ],
    "unique_ids": 278
   },
   "linkedin": {
-   "at": "2026-12-14T02:47:01.412875+00:00",
-   "error": "",
-   "fetched": 2,
-   "newest_posted": "2026-12-13",
-   "oldest_posted": "2026-12-13",
-   "sample_titles": [
-    "Finance Executive Intern",
-    "Payroll Intern"
-   ],
-   "unique_ids": 2
+   "at": "2026-12-14T02:57:01.842850+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
