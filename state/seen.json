@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797245723.4131107,
-  "linkedin": 1797245243.264749
+  "kalibrr": 1797245844.101778,
+  "linkedin": 1797245844.101778
  },
  "last_run": {
-  "at": "2026-12-14T10:55:23.413092+00:00",
+  "at": "2026-12-14T10:57:24.101757+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
-  "matched_new": 0,
-  "passed_filter": 1,
+  "matched_new": 1,
+  "passed_filter": 3,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -68,6 +69,7 @@
   "LinkedIn:4500500619": "2026-12-11T20:44:27.290410+00:00",
   "LinkedIn:4500670200": "2026-12-10T07:13:02.282117+00:00",
   "LinkedIn:4500967724": "2026-12-14T10:37:23.198842+00:00",
+  "LinkedIn:4500976495": "2026-12-14T10:57:24.101757+00:00",
   "x:ai application engineering intern|cloudmile": "2026-12-10T07:13:02.282117+00:00",
   "x:ai content creator paid intern|asa indonesia": "2026-12-08T10:51:20.234040+00:00",
   "x:ai robotics engineering intern|oriv global group": "2026-12-09T10:02:13.988395+00:00",
@@ -86,6 +88,7 @@
   "x:it helpdesk intern a176753|ai rudder": "2026-12-07T05:50:08.462758+00:00",
   "x:it intern period january 2027|surya semesta internusa": "2026-12-09T12:02:15.179117+00:00",
   "x:it intern|app group": "2026-12-14T10:37:23.198842+00:00",
+  "x:it support operational intern|kpn corp": "2026-12-14T10:57:24.101757+00:00",
   "x:mobile programmer intern|smp technology": "2026-12-11T07:23:56.106488+00:00",
   "x:performance data management internship|bank digital bca bca digital": "2026-12-11T20:44:27.290410+00:00",
   "x:product intern user research data|tuntun sekuritas indonesia": "2026-12-11T08:43:55.264567+00:00",
@@ -96,7 +99,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-14T10:55:23.413092+00:00",
+   "at": "2026-12-14T10:57:24.101757+00:00",
    "error": "",
    "fetched": 279,
    "newest_posted": "2026-12-14T10:01:40.906478+00:00",
@@ -104,24 +107,24 @@
    "sample_titles": [
     "Finance Intern",
     "Recruitment Intern",
-    "Accounting Intern",
     "Compliance Intern",
+    "Accounting Intern",
     "Talent Acquisition Intern"
    ],
-   "unique_ids": 277
+   "unique_ids": 276
   },
   "linkedin": {
-   "at": "2026-12-14T10:47:23.264729+00:00",
+   "at": "2026-12-14T10:57:24.101757+00:00",
    "error": "",
    "fetched": 10,
    "newest_posted": "2026-12-14",
-   "oldest_posted": "2026-12-13",
+   "oldest_posted": "2026-12-14",
    "sample_titles": [
-    "Intern",
-    "Business & Clinical Support Intern",
-    "CRM Intern [Internship]",
-    "Apprenticeship - HRIS",
-    "Finance Executive Intern"
+    "IT Intern",
+    "IT Support Operational Intern",
+    "Product Engineer Support Intern",
+    "Data Entry IT (Junior)",
+    "Product Ops Intern (Bali Based)"
    ],
    "unique_ids": 10
   }
