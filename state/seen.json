@@ -9,22 +9,23 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 1,
+   "fails": 0,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797253523.3687065,
-  "linkedin": 1797253043.8265588
+  "kalibrr": 1797253643.2025409,
+  "linkedin": 1797253643.2025409
  },
  "last_run": {
-  "at": "2026-12-14T13:05:23.368688+00:00",
+  "at": "2026-12-14T13:07:23.202526+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 2,
+  "passed_filter": 3,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -100,7 +101,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-14T13:05:23.368688+00:00",
+   "at": "2026-12-14T13:07:23.202526+00:00",
    "error": "",
    "fetched": 281,
    "newest_posted": "2026-12-14T11:55:05.197648+00:00",
@@ -108,20 +109,25 @@
    "sample_titles": [
     "Finance Intern",
     "Recruitment Intern",
-    "Compliance Intern",
     "Accounting Intern",
+    "Compliance Intern",
     "Talent Acquisition Intern"
    ],
-   "unique_ids": 275
+   "unique_ids": 279
   },
   "linkedin": {
-   "at": "2026-12-14T12:57:23.826541+00:00",
-   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "at": "2026-12-14T13:07:23.202526+00:00",
+   "error": "",
+   "fetched": 4,
+   "newest_posted": "2026-12-14",
+   "oldest_posted": "2026-12-14",
+   "sample_titles": [
+    "Product Engineer Support Intern",
+    "IT Intern",
+    "Test & Validation Mechatronic Engineer Intern",
+    "Product Ops Intern (Bali Based)"
+   ],
+   "unique_ids": 4
   }
  }
 }
