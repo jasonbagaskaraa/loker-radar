@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797231301.9432023,
-  "linkedin": 1797230821.4514322
+  "kalibrr": 1797231421.775465,
+  "linkedin": 1797231421.775465
  },
  "last_run": {
-  "at": "2026-12-14T06:55:01.943182+00:00",
+  "at": "2026-12-14T06:57:01.775445+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -94,7 +95,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-14T06:55:01.943182+00:00",
+   "at": "2026-12-14T06:57:01.775445+00:00",
    "error": "",
    "fetched": 280,
    "newest_posted": "2026-12-14T06:46:17.838820+00:00",
@@ -102,26 +103,20 @@
    "sample_titles": [
     "Finance Intern",
     "Recruitment Intern",
-    "Compliance Intern",
     "Accounting Intern",
+    "Compliance Intern",
     "Talent Acquisition Intern"
    ],
    "unique_ids": 277
   },
   "linkedin": {
-   "at": "2026-12-14T06:47:01.451405+00:00",
-   "error": "",
-   "fetched": 9,
-   "newest_posted": "2026-12-14",
-   "oldest_posted": "2026-12-13",
-   "sample_titles": [
-    "Intern",
-    "Business & Clinical Support Intern",
-    "Finance Executive Intern",
-    "SR&T Intern, M&A Transaction Diligence, Execution & Rpt - ID",
-    "Payroll Intern"
-   ],
-   "unique_ids": 9
+   "at": "2026-12-14T06:57:01.775445+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
