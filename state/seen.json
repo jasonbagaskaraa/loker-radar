@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797229501.6333165,
-  "linkedin": 1797229022.132975
+  "kalibrr": 1797229621.8506594,
+  "linkedin": 1797229621.8506594
  },
  "last_run": {
-  "at": "2026-12-14T06:25:01.633298+00:00",
+  "at": "2026-12-14T06:27:01.850639+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -94,7 +95,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-14T06:25:01.633298+00:00",
+   "at": "2026-12-14T06:27:01.850639+00:00",
    "error": "",
    "fetched": 278,
    "newest_posted": "2026-12-14T04:59:22.880486+00:00",
@@ -109,19 +110,13 @@
    "unique_ids": 276
   },
   "linkedin": {
-   "at": "2026-12-14T06:17:02.132954+00:00",
-   "error": "",
-   "fetched": 9,
-   "newest_posted": "2026-12-14",
-   "oldest_posted": "2026-12-13",
-   "sample_titles": [
-    "Intern",
-    "Business & Clinical Support Intern",
-    "Finance Executive Intern",
-    "SR&T Intern, M&A Transaction Diligence, Execution & Rpt - ID",
-    "Payroll Intern"
-   ],
-   "unique_ids": 9
+   "at": "2026-12-14T06:27:01.850639+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
