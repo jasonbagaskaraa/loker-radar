@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 2,
+   "fails": 0,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797232501.7217968,
-  "linkedin": 1797232021.6258018
+  "kalibrr": 1797232621.514079,
+  "linkedin": 1797232621.514079
  },
  "last_run": {
-  "at": "2026-12-14T07:15:01.721775+00:00",
+  "at": "2026-12-14T07:17:01.514057+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -36,9 +37,9 @@
    "pages": 6
   },
   "kalibrr:magang": {
-   "count": 22,
-   "n": 22,
-   "newest": "2026-12-14T06:46:17.838820+00:00",
+   "count": 21,
+   "n": 21,
+   "newest": "2026-12-08T06:36:00.188299+00:00",
    "pages": 1
   }
  },
@@ -94,28 +95,34 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-14T07:15:01.721775+00:00",
+   "at": "2026-12-14T07:17:01.514057+00:00",
    "error": "",
-   "fetched": 280,
-   "newest_posted": "2026-12-14T06:46:17.838820+00:00",
+   "fetched": 279,
+   "newest_posted": "2026-12-14T06:42:45.097810+00:00",
    "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
    "sample_titles": [
     "Finance Intern",
     "Recruitment Intern",
-    "Accounting Intern",
     "Compliance Intern",
+    "Accounting Intern",
     "Talent Acquisition Intern"
    ],
-   "unique_ids": 278
+   "unique_ids": 277
   },
   "linkedin": {
-   "at": "2026-12-14T07:07:01.625785+00:00",
-   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "at": "2026-12-14T07:17:01.514057+00:00",
+   "error": "",
+   "fetched": 9,
+   "newest_posted": "2026-12-14",
+   "oldest_posted": "2026-12-13",
+   "sample_titles": [
+    "Intern",
+    "Business & Clinical Support Intern",
+    "Finance Executive Intern",
+    "SR&T Intern, M&A Transaction Diligence, Execution & Rpt - ID",
+    "Payroll Intern"
+   ],
+   "unique_ids": 9
   }
  }
 }
