@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 1,
+   "fails": 0,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797212691.771913,
-  "linkedin": 1797212211.8801706
+  "kalibrr": 1797212811.2712123,
+  "linkedin": 1797212811.2712123
  },
  "last_run": {
-  "at": "2026-12-14T01:44:51.771892+00:00",
+  "at": "2026-12-14T01:46:51.271191+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -94,7 +95,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-14T01:44:51.771892+00:00",
+   "at": "2026-12-14T01:46:51.271191+00:00",
    "error": "",
    "fetched": 280,
    "newest_posted": "2026-12-14T01:33:10.756965+00:00",
@@ -109,13 +110,16 @@
    "unique_ids": 278
   },
   "linkedin": {
-   "at": "2026-12-14T01:36:51.880151+00:00",
-   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "at": "2026-12-14T01:46:51.271191+00:00",
+   "error": "",
+   "fetched": 2,
+   "newest_posted": "2026-12-13",
+   "oldest_posted": "2026-12-13",
+   "sample_titles": [
+    "Finance Executive Intern",
+    "Payroll Intern"
+   ],
+   "unique_ids": 2
   }
  }
 }
