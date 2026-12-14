@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797265539.0636604,
-  "linkedin": 1797265059.0876338
+  "kalibrr": 1797265658.4453886,
+  "linkedin": 1797265658.4453886
  },
  "last_run": {
-  "at": "2026-12-14T16:25:39.063640+00:00",
+  "at": "2026-12-14T16:27:38.445366+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -100,7 +101,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-14T16:25:39.063640+00:00",
+   "at": "2026-12-14T16:27:38.445366+00:00",
    "error": "",
    "fetched": 281,
    "newest_posted": "2026-12-14T11:55:05.197648+00:00",
@@ -110,24 +111,18 @@
     "Recruitment Intern",
     "Compliance Intern",
     "Accounting Intern",
-    "General Affairs Intern"
+    "Talent Acquisition Intern"
    ],
-   "unique_ids": 277
+   "unique_ids": 278
   },
   "linkedin": {
-   "at": "2026-12-14T16:17:39.087613+00:00",
-   "error": "",
-   "fetched": 10,
-   "newest_posted": "2026-12-14",
-   "oldest_posted": "2026-12-14",
-   "sample_titles": [
-    "Project Management Support Ethical Intern - KFA",
-    "Intern",
-    "Business & Clinical Support Intern",
-    "Intern - Finance",
-    "CRM Intern [Internship]"
-   ],
-   "unique_ids": 10
+   "at": "2026-12-14T16:27:38.445366+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
