@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 1,
+   "fails": 0,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797234922.294609,
-  "linkedin": 1797234421.5428421
+  "kalibrr": 1797235042.5017035,
+  "linkedin": 1797235042.5017035
  },
  "last_run": {
-  "at": "2026-12-14T07:55:22.294593+00:00",
+  "at": "2026-12-14T07:57:22.501686+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -94,7 +95,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-14T07:55:22.294593+00:00",
+   "at": "2026-12-14T07:57:22.501686+00:00",
    "error": "",
    "fetched": 281,
    "newest_posted": "2026-12-14T07:49:33.797312+00:00",
@@ -109,13 +110,19 @@
    "unique_ids": 278
   },
   "linkedin": {
-   "at": "2026-12-14T07:47:01.542822+00:00",
-   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "at": "2026-12-14T07:57:22.501686+00:00",
+   "error": "",
+   "fetched": 8,
+   "newest_posted": "2026-12-14",
+   "oldest_posted": "2026-12-14",
+   "sample_titles": [
+    "Data Entry IT (Junior)",
+    "Product Ops Intern (Bali Based)",
+    "Apprenticeship - HRIS",
+    "Apprenticeship - Customer Experience",
+    "Data Center NOC"
+   ],
+   "unique_ids": 8
   }
  }
 }
