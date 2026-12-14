@@ -15,12 +15,13 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797263138.900166,
-  "linkedin": 1797262658.2300546
+  "kalibrr": 1797263258.6851113,
+  "linkedin": 1797263258.6851113
  },
  "last_run": {
-  "at": "2026-12-14T15:45:38.900146+00:00",
+  "at": "2026-12-14T15:47:38.685090+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -100,7 +101,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-14T15:45:38.900146+00:00",
+   "at": "2026-12-14T15:47:38.685090+00:00",
    "error": "",
    "fetched": 281,
    "newest_posted": "2026-12-14T11:55:05.197648+00:00",
@@ -112,21 +113,22 @@
     "Accounting Intern",
     "Talent Acquisition Intern"
    ],
-   "unique_ids": 278
+   "unique_ids": 277
   },
   "linkedin": {
-   "at": "2026-12-14T15:37:38.230033+00:00",
+   "at": "2026-12-14T15:47:38.685090+00:00",
    "error": "",
-   "fetched": 4,
+   "fetched": 10,
    "newest_posted": "2026-12-14",
    "oldest_posted": "2026-12-14",
    "sample_titles": [
-    "Product Engineer Support Intern",
-    "IT Intern",
-    "Test & Validation Mechatronic Engineer Intern",
-    "Product Ops Intern (Bali Based)"
+    "Project Management Support Ethical Intern - KFA",
+    "Intern",
+    "Business & Clinical Support Intern",
+    "Intern - Finance",
+    "CRM Intern [Internship]"
    ],
-   "unique_ids": 4
+   "unique_ids": 10
   }
  }
 }
