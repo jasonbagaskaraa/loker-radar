@@ -15,12 +15,13 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797223501.3824763,
-  "linkedin": 1797223022.0586238
+  "kalibrr": 1797223621.4057524,
+  "linkedin": 1797223621.4057524
  },
  "last_run": {
-  "at": "2026-12-14T04:45:01.382458+00:00",
+  "at": "2026-12-14T04:47:01.405733+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -94,7 +95,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-14T04:45:01.382458+00:00",
+   "at": "2026-12-14T04:47:01.405733+00:00",
    "error": "",
    "fetched": 280,
    "newest_posted": "2026-12-14T04:32:43.405158+00:00",
@@ -109,16 +110,19 @@
    "unique_ids": 278
   },
   "linkedin": {
-   "at": "2026-12-14T04:37:02.058602+00:00",
+   "at": "2026-12-14T04:47:01.405733+00:00",
    "error": "",
-   "fetched": 2,
+   "fetched": 6,
    "newest_posted": "2026-12-14",
    "oldest_posted": "2026-12-13",
    "sample_titles": [
-    "Software Developer",
-    "Product Ops Intern (Bali Based)"
+    "Intern",
+    "Marketing Ops Intern",
+    "Finance Executive Intern",
+    "SR&T Intern, M&A Transaction Diligence, Execution & Rpt - ID",
+    "Payroll Intern"
    ],
-   "unique_ids": 2
+   "unique_ids": 6
   }
  }
 }
