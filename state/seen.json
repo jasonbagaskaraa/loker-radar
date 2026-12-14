@@ -15,12 +15,13 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797233101.5997906,
-  "linkedin": 1797232621.514079
+  "kalibrr": 1797233221.4132009,
+  "linkedin": 1797233221.4132009
  },
  "last_run": {
-  "at": "2026-12-14T07:25:01.599772+00:00",
+  "at": "2026-12-14T07:27:01.413180+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -94,7 +95,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-14T07:25:01.599772+00:00",
+   "at": "2026-12-14T07:27:01.413180+00:00",
    "error": "",
    "fetched": 281,
    "newest_posted": "2026-12-14T07:17:27.330859+00:00",
@@ -109,19 +110,19 @@
    "unique_ids": 278
   },
   "linkedin": {
-   "at": "2026-12-14T07:17:01.514057+00:00",
+   "at": "2026-12-14T07:27:01.413180+00:00",
    "error": "",
-   "fetched": 9,
+   "fetched": 7,
    "newest_posted": "2026-12-14",
-   "oldest_posted": "2026-12-13",
+   "oldest_posted": "2026-12-14",
    "sample_titles": [
-    "Intern",
-    "Business & Clinical Support Intern",
-    "Finance Executive Intern",
-    "SR&T Intern, M&A Transaction Diligence, Execution & Rpt - ID",
-    "Payroll Intern"
+    "Product Ops Intern (Bali Based)",
+    "Apprenticeship - HRIS",
+    "Apprenticeship - Customer Experience",
+    "Data Center NOC",
+    "Security Operations Center Analyst (Level 1)"
    ],
-   "unique_ids": 9
+   "unique_ids": 7
   }
  }
 }
