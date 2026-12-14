@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797234301.1795971,
-  "linkedin": 1797233822.0029376
+  "kalibrr": 1797234421.5428421,
+  "linkedin": 1797234421.5428421
  },
  "last_run": {
-  "at": "2026-12-14T07:45:01.179579+00:00",
+  "at": "2026-12-14T07:47:01.542822+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -94,7 +95,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-14T07:45:01.179579+00:00",
+   "at": "2026-12-14T07:47:01.542822+00:00",
    "error": "",
    "fetched": 281,
    "newest_posted": "2026-12-14T07:36:56.922526+00:00",
@@ -109,16 +110,13 @@
    "unique_ids": 278
   },
   "linkedin": {
-   "at": "2026-12-14T07:37:02.002908+00:00",
-   "error": "",
-   "fetched": 2,
-   "newest_posted": "2026-12-14",
-   "oldest_posted": "2026-12-13",
-   "sample_titles": [
-    "Software Developer",
-    "Product Ops Intern (Bali Based)"
-   ],
-   "unique_ids": 2
+   "at": "2026-12-14T07:47:01.542822+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
