@@ -9,22 +9,23 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 2,
+   "fails": 0,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797260139.0935185,
-  "linkedin": 1797259658.8267422
+  "kalibrr": 1797260258.2097945,
+  "linkedin": 1797260258.2097945
  },
  "last_run": {
-  "at": "2026-12-14T14:55:39.093496+00:00",
+  "at": "2026-12-14T14:57:38.209773+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 2,
+  "passed_filter": 3,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -100,7 +101,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-14T14:55:39.093496+00:00",
+   "at": "2026-12-14T14:57:38.209773+00:00",
    "error": "",
    "fetched": 281,
    "newest_posted": "2026-12-14T11:55:05.197648+00:00",
@@ -115,13 +116,19 @@
    "unique_ids": 279
   },
   "linkedin": {
-   "at": "2026-12-14T14:47:38.826721+00:00",
-   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "at": "2026-12-14T14:57:38.209773+00:00",
+   "error": "",
+   "fetched": 10,
+   "newest_posted": "2026-12-14",
+   "oldest_posted": "2026-12-14",
+   "sample_titles": [
+    "IT Intern",
+    "Product Engineer Support Intern",
+    "Data Entry IT (Junior)",
+    "Product Ops Intern (Bali Based)",
+    "Product Management Intern"
+   ],
+   "unique_ids": 10
   }
  }
 }
