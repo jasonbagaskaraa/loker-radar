@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797254723.337954,
-  "linkedin": 1797254243.1540773
+  "kalibrr": 1797254843.3150072,
+  "linkedin": 1797254843.3150072
  },
  "last_run": {
-  "at": "2026-12-14T13:25:23.337940+00:00",
+  "at": "2026-12-14T13:27:23.314988+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 2,
+  "passed_filter": 4,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -100,7 +101,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-14T13:25:23.337940+00:00",
+   "at": "2026-12-14T13:27:23.314988+00:00",
    "error": "",
    "fetched": 281,
    "newest_posted": "2026-12-14T11:55:05.197648+00:00",
@@ -112,20 +113,20 @@
     "Accounting Intern",
     "General Affairs Intern"
    ],
-   "unique_ids": 278
+   "unique_ids": 270
   },
   "linkedin": {
-   "at": "2026-12-14T13:17:23.154062+00:00",
+   "at": "2026-12-14T13:27:23.314988+00:00",
    "error": "",
    "fetched": 10,
    "newest_posted": "2026-12-14",
-   "oldest_posted": "2026-12-13",
+   "oldest_posted": "2026-12-14",
    "sample_titles": [
-    "Intern",
-    "Business & Clinical Support Intern",
-    "CRM Intern [Internship]",
-    "Apprenticeship - HRIS",
-    "Executive Data Analyst"
+    "IT Intern",
+    "IT Support Operational Intern",
+    "Product Engineer Support Intern",
+    "Data Entry IT (Junior)",
+    "Product Ops Intern (Bali Based)"
    ],
    "unique_ids": 10
   }
