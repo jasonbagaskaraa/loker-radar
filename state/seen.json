@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797260738.4063864,
-  "linkedin": 1797260258.2097945
+  "kalibrr": 1797260859.1131904,
+  "linkedin": 1797260859.1131904
  },
  "last_run": {
-  "at": "2026-12-14T15:05:38.406364+00:00",
+  "at": "2026-12-14T15:07:39.113168+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 2,
+  "passed_filter": 3,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -100,7 +101,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-14T15:05:38.406364+00:00",
+   "at": "2026-12-14T15:07:39.113168+00:00",
    "error": "",
    "fetched": 281,
    "newest_posted": "2026-12-14T11:55:05.197648+00:00",
@@ -112,22 +113,21 @@
     "Compliance Intern",
     "Talent Acquisition Intern"
    ],
-   "unique_ids": 278
+   "unique_ids": 279
   },
   "linkedin": {
-   "at": "2026-12-14T14:57:38.209773+00:00",
+   "at": "2026-12-14T15:07:39.113168+00:00",
    "error": "",
-   "fetched": 10,
+   "fetched": 4,
    "newest_posted": "2026-12-14",
    "oldest_posted": "2026-12-14",
    "sample_titles": [
-    "IT Intern",
     "Product Engineer Support Intern",
-    "Data Entry IT (Junior)",
-    "Product Ops Intern (Bali Based)",
-    "Product Management Intern"
+    "IT Intern",
+    "Test & Validation Mechatronic Engineer Intern",
+    "Product Ops Intern (Bali Based)"
    ],
-   "unique_ids": 10
+   "unique_ids": 4
   }
  }
 }
