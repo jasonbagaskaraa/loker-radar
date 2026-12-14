@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 3,
+   "fails": 0,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797225901.6977344,
-  "linkedin": 1797225421.784202
+  "kalibrr": 1797226022.0650332,
+  "linkedin": 1797226022.0650332
  },
  "last_run": {
-  "at": "2026-12-14T05:25:01.697715+00:00",
+  "at": "2026-12-14T05:27:02.065011+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -94,7 +95,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-14T05:25:01.697715+00:00",
+   "at": "2026-12-14T05:27:02.065011+00:00",
    "error": "",
    "fetched": 279,
    "newest_posted": "2026-12-14T04:59:22.880486+00:00",
@@ -106,16 +107,22 @@
     "Compliance Intern",
     "Talent Acquisition Intern"
    ],
-   "unique_ids": 277
+   "unique_ids": 276
   },
   "linkedin": {
-   "at": "2026-12-14T05:17:01.784180+00:00",
-   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "at": "2026-12-14T05:27:02.065011+00:00",
+   "error": "",
+   "fetched": 9,
+   "newest_posted": "2026-12-14",
+   "oldest_posted": "2026-12-14",
+   "sample_titles": [
+    "Product Ops Intern (Bali Based)",
+    "Apprenticeship - Customer Experience",
+    "System Engineer L1",
+    "Data Center NOC",
+    "(Insurance System) Application Support"
+   ],
+   "unique_ids": 9
   }
  }
 }
