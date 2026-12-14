@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 1,
+   "fails": 2,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797259538.2222793,
-  "linkedin": 1797259058.6080358
+  "kalibrr": 1797259658.8267422,
+  "linkedin": 1797259658.8267422
  },
  "last_run": {
-  "at": "2026-12-14T14:45:38.222258+00:00",
+  "at": "2026-12-14T14:47:38.826721+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -100,7 +101,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-14T14:45:38.222258+00:00",
+   "at": "2026-12-14T14:47:38.826721+00:00",
    "error": "",
    "fetched": 281,
    "newest_posted": "2026-12-14T11:55:05.197648+00:00",
@@ -112,10 +113,10 @@
     "Compliance Intern",
     "Talent Acquisition Intern"
    ],
-   "unique_ids": 278
+   "unique_ids": 279
   },
   "linkedin": {
-   "at": "2026-12-14T14:37:38.608015+00:00",
+   "at": "2026-12-14T14:47:38.826721+00:00",
    "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
    "fetched": 0,
    "newest_posted": "",
