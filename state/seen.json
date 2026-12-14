@@ -15,12 +15,13 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797222901.8116715,
-  "linkedin": 1797222421.3665686
+  "kalibrr": 1797223022.0586238,
+  "linkedin": 1797223022.0586238
  },
  "last_run": {
-  "at": "2026-12-14T04:35:01.811652+00:00",
+  "at": "2026-12-14T04:37:02.058602+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -94,7 +95,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-14T04:35:01.811652+00:00",
+   "at": "2026-12-14T04:37:02.058602+00:00",
    "error": "",
    "fetched": 280,
    "newest_posted": "2026-12-14T04:32:43.405158+00:00",
@@ -109,17 +110,16 @@
    "unique_ids": 278
   },
   "linkedin": {
-   "at": "2026-12-14T04:27:01.366550+00:00",
+   "at": "2026-12-14T04:37:02.058602+00:00",
    "error": "",
-   "fetched": 3,
+   "fetched": 2,
    "newest_posted": "2026-12-14",
-   "oldest_posted": "2026-12-14",
+   "oldest_posted": "2026-12-13",
    "sample_titles": [
-    "Marketing Ops Intern",
-    "(Insurance System) Application Support",
-    "Security Operations Center Analyst (Level 1)"
+    "Software Developer",
+    "Product Ops Intern (Bali Based)"
    ],
-   "unique_ids": 3
+   "unique_ids": 2
   }
  }
 }
