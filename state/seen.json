@@ -15,12 +15,13 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797242723.7287292,
-  "linkedin": 1797242244.0386295
+  "kalibrr": 1797242843.9786508,
+  "linkedin": 1797242843.9786508
  },
  "last_run": {
-  "at": "2026-12-14T10:05:23.728712+00:00",
+  "at": "2026-12-14T10:07:23.978629+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -94,7 +95,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-14T10:05:23.728712+00:00",
+   "at": "2026-12-14T10:07:23.978629+00:00",
    "error": "",
    "fetched": 279,
    "newest_posted": "2026-12-14T10:01:40.906478+00:00",
@@ -109,19 +110,17 @@
    "unique_ids": 277
   },
   "linkedin": {
-   "at": "2026-12-14T09:57:24.038614+00:00",
+   "at": "2026-12-14T10:07:23.978629+00:00",
    "error": "",
-   "fetched": 10,
+   "fetched": 3,
    "newest_posted": "2026-12-14",
-   "oldest_posted": "2026-12-14",
+   "oldest_posted": "2026-12-13",
    "sample_titles": [
     "Product Engineer Support Intern",
-    "Data Entry IT (Junior)",
-    "Product Ops Intern (Bali Based)",
-    "Intern PMO Associate",
-    "Apprenticeship - HRIS"
+    "Software Developer",
+    "Product Ops Intern (Bali Based)"
    ],
-   "unique_ids": 10
+   "unique_ids": 3
   }
  }
 }
