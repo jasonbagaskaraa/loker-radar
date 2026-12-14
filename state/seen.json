@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797267338.536674,
-  "linkedin": 1797266858.2181804
+  "kalibrr": 1797267458.9570477,
+  "linkedin": 1797267458.9570477
  },
  "last_run": {
-  "at": "2026-12-14T16:55:38.536652+00:00",
+  "at": "2026-12-14T16:57:38.957027+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 2,
+  "passed_filter": 3,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -100,7 +101,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-14T16:55:38.536652+00:00",
+   "at": "2026-12-14T16:57:38.957027+00:00",
    "error": "",
    "fetched": 281,
    "newest_posted": "2026-12-14T11:55:05.197648+00:00",
@@ -108,24 +109,24 @@
    "sample_titles": [
     "Finance Intern",
     "Recruitment Intern",
-    "Compliance Intern",
     "Accounting Intern",
+    "Compliance Intern",
     "Talent Acquisition Intern"
    ],
-   "unique_ids": 278
+   "unique_ids": 279
   },
   "linkedin": {
-   "at": "2026-12-14T16:47:38.218159+00:00",
+   "at": "2026-12-14T16:57:38.957027+00:00",
    "error": "",
    "fetched": 10,
    "newest_posted": "2026-12-14",
    "oldest_posted": "2026-12-14",
    "sample_titles": [
-    "Project Management Support Ethical Intern - KFA",
-    "Intern",
-    "Business & Clinical Support Intern",
-    "Intern - Finance",
-    "CRM Intern [Internship]"
+    "IT Intern",
+    "Product Engineer Support Intern",
+    "Data Entry IT (Junior)",
+    "Product Ops Intern (Bali Based)",
+    "Product Management Intern"
    ],
    "unique_ids": 10
   }
