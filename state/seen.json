@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 1,
+   "fails": 0,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797250523.4364283,
-  "linkedin": 1797250043.642014
+  "kalibrr": 1797250643.216588,
+  "linkedin": 1797250643.216588
  },
  "last_run": {
-  "at": "2026-12-14T12:15:23.436411+00:00",
+  "at": "2026-12-14T12:17:23.216558+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -100,7 +101,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-14T12:15:23.436411+00:00",
+   "at": "2026-12-14T12:17:23.216558+00:00",
    "error": "",
    "fetched": 281,
    "newest_posted": "2026-12-14T11:55:05.197648+00:00",
@@ -115,13 +116,19 @@
    "unique_ids": 279
   },
   "linkedin": {
-   "at": "2026-12-14T12:07:23.642000+00:00",
-   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "at": "2026-12-14T12:17:23.216558+00:00",
+   "error": "",
+   "fetched": 10,
+   "newest_posted": "2026-12-14",
+   "oldest_posted": "2026-12-13",
+   "sample_titles": [
+    "Intern",
+    "Business & Clinical Support Intern",
+    "CRM Intern [Internship]",
+    "Apprenticeship - HRIS",
+    "Executive Data Analyst"
+   ],
+   "unique_ids": 10
   }
  }
 }
