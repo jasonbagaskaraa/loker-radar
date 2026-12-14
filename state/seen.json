@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 1,
+   "fails": 0,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797240323.2398598,
-  "linkedin": 1797239842.7037175
+  "kalibrr": 1797240444.052171,
+  "linkedin": 1797240444.052171
  },
  "last_run": {
-  "at": "2026-12-14T09:25:23.239841+00:00",
+  "at": "2026-12-14T09:27:24.052156+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -94,7 +95,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-14T09:25:23.239841+00:00",
+   "at": "2026-12-14T09:27:24.052156+00:00",
    "error": "",
    "fetched": 280,
    "newest_posted": "2026-12-14T09:04:32.715027+00:00",
@@ -109,13 +110,19 @@
    "unique_ids": 277
   },
   "linkedin": {
-   "at": "2026-12-14T09:17:22.703701+00:00",
-   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "at": "2026-12-14T09:27:24.052156+00:00",
+   "error": "",
+   "fetched": 10,
+   "newest_posted": "2026-12-14",
+   "oldest_posted": "2026-12-14",
+   "sample_titles": [
+    "Data Entry IT (Junior)",
+    "Product Ops Intern (Bali Based)",
+    "Apprenticeship - HRIS",
+    "Apprenticeship - Customer Experience",
+    "CRM Intern [Internship]"
+   ],
+   "unique_ids": 10
   }
  }
 }
