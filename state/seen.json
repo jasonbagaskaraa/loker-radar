@@ -15,12 +15,13 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797219901.2996845,
-  "linkedin": 1797219422.10435
+  "kalibrr": 1797220022.0991268,
+  "linkedin": 1797220022.0991268
  },
  "last_run": {
-  "at": "2026-12-14T03:45:01.299665+00:00",
+  "at": "2026-12-14T03:47:02.099107+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -94,7 +95,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-14T03:45:01.299665+00:00",
+   "at": "2026-12-14T03:47:02.099107+00:00",
    "error": "",
    "fetched": 278,
    "newest_posted": "2026-12-14T02:10:17.535149+00:00",
@@ -106,18 +107,20 @@
     "Compliance Intern",
     "Talent Acquisition Intern"
    ],
-   "unique_ids": 275
+   "unique_ids": 276
   },
   "linkedin": {
-   "at": "2026-12-14T03:37:02.104332+00:00",
+   "at": "2026-12-14T03:47:02.099107+00:00",
    "error": "",
-   "fetched": 1,
-   "newest_posted": "2026-12-13",
+   "fetched": 3,
+   "newest_posted": "2026-12-14",
    "oldest_posted": "2026-12-13",
    "sample_titles": [
-    "Software Developer"
+    "Marketing Ops Intern",
+    "Finance Executive Intern",
+    "Payroll Intern"
    ],
-   "unique_ids": 1
+   "unique_ids": 3
   }
  }
 }
