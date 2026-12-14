@@ -15,12 +15,13 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797228301.284346,
-  "linkedin": 1797227821.990923
+  "kalibrr": 1797228421.4709527,
+  "linkedin": 1797228421.4709527
  },
  "last_run": {
-  "at": "2026-12-14T06:05:01.284329+00:00",
+  "at": "2026-12-14T06:07:01.470934+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -94,7 +95,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-14T06:05:01.284329+00:00",
+   "at": "2026-12-14T06:07:01.470934+00:00",
    "error": "",
    "fetched": 279,
    "newest_posted": "2026-12-14T04:59:22.880486+00:00",
@@ -109,19 +110,17 @@
    "unique_ids": 277
   },
   "linkedin": {
-   "at": "2026-12-14T05:57:01.990893+00:00",
+   "at": "2026-12-14T06:07:01.470934+00:00",
    "error": "",
-   "fetched": 9,
+   "fetched": 3,
    "newest_posted": "2026-12-14",
-   "oldest_posted": "2026-12-14",
+   "oldest_posted": "2026-12-13",
    "sample_titles": [
-    "Product Ops Intern (Bali Based)",
-    "Apprenticeship - Customer Experience",
-    "System Engineer L1",
-    "Data Center NOC",
-    "(Insurance System) Application Support"
+    "Software Developer",
+    "Junior Net Developer",
+    "Product Ops Intern (Bali Based)"
    ],
-   "unique_ids": 9
+   "unique_ids": 3
   }
  }
 }
