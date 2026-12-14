@@ -9,22 +9,23 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 1,
+   "fails": 0,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797256539.0891318,
-  "linkedin": 1797256058.493138
+  "kalibrr": 1797256659.083699,
+  "linkedin": 1797256659.083699
  },
  "last_run": {
-  "at": "2026-12-14T13:55:39.089110+00:00",
+  "at": "2026-12-14T13:57:39.083677+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 2,
+  "passed_filter": 4,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -100,7 +101,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-14T13:55:39.089110+00:00",
+   "at": "2026-12-14T13:57:39.083677+00:00",
    "error": "",
    "fetched": 281,
    "newest_posted": "2026-12-14T11:55:05.197648+00:00",
@@ -110,18 +111,24 @@
     "Recruitment Intern",
     "Accounting Intern",
     "Compliance Intern",
-    "Talent Acquisition Intern"
+    "General Affairs Intern"
    ],
-   "unique_ids": 278
+   "unique_ids": 279
   },
   "linkedin": {
-   "at": "2026-12-14T13:47:38.493117+00:00",
-   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "at": "2026-12-14T13:57:39.083677+00:00",
+   "error": "",
+   "fetched": 10,
+   "newest_posted": "2026-12-14",
+   "oldest_posted": "2026-12-14",
+   "sample_titles": [
+    "IT Intern",
+    "IT Support Operational Intern",
+    "Product Engineer Support Intern",
+    "Data Entry IT (Junior)",
+    "Product Ops Intern (Bali Based)"
+   ],
+   "unique_ids": 10
   }
  }
 }
