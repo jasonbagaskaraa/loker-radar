@@ -15,12 +15,13 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797246324.0206933,
-  "linkedin": 1797245844.101778
+  "kalibrr": 1797246443.9631624,
+  "linkedin": 1797246443.9631624
  },
  "last_run": {
-  "at": "2026-12-14T11:05:24.020677+00:00",
+  "at": "2026-12-14T11:07:23.963147+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -98,7 +99,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-14T11:05:24.020677+00:00",
+   "at": "2026-12-14T11:07:23.963147+00:00",
    "error": "",
    "fetched": 279,
    "newest_posted": "2026-12-14T10:01:40.906478+00:00",
@@ -106,26 +107,24 @@
    "sample_titles": [
     "Finance Intern",
     "Recruitment Intern",
-    "Accounting Intern",
     "Compliance Intern",
+    "Accounting Intern",
     "Talent Acquisition Intern"
    ],
    "unique_ids": 277
   },
   "linkedin": {
-   "at": "2026-12-14T10:57:24.101757+00:00",
+   "at": "2026-12-14T11:07:23.963147+00:00",
    "error": "",
-   "fetched": 10,
+   "fetched": 3,
    "newest_posted": "2026-12-14",
-   "oldest_posted": "2026-12-14",
+   "oldest_posted": "2026-12-13",
    "sample_titles": [
-    "IT Intern",
-    "IT Support Operational Intern",
     "Product Engineer Support Intern",
-    "Data Entry IT (Junior)",
+    "Software Developer",
     "Product Ops Intern (Bali Based)"
    ],
-   "unique_ids": 10
+   "unique_ids": 3
   }
  }
 }
