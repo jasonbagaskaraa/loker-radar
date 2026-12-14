@@ -15,12 +15,13 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797242123.4623604,
-  "linkedin": 1797241643.3671682
+  "kalibrr": 1797242244.0386295,
+  "linkedin": 1797242244.0386295
  },
  "last_run": {
-  "at": "2026-12-14T09:55:23.462344+00:00",
+  "at": "2026-12-14T09:57:24.038614+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -94,7 +95,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-14T09:55:23.462344+00:00",
+   "at": "2026-12-14T09:57:24.038614+00:00",
    "error": "",
    "fetched": 280,
    "newest_posted": "2026-12-14T09:04:32.715027+00:00",
@@ -102,24 +103,24 @@
    "sample_titles": [
     "Finance Intern",
     "Recruitment Intern",
-    "Compliance Intern",
     "Accounting Intern",
+    "Compliance Intern",
     "Talent Acquisition Intern"
    ],
    "unique_ids": 277
   },
   "linkedin": {
-   "at": "2026-12-14T09:47:23.367150+00:00",
+   "at": "2026-12-14T09:57:24.038614+00:00",
    "error": "",
    "fetched": 10,
    "newest_posted": "2026-12-14",
-   "oldest_posted": "2026-12-13",
+   "oldest_posted": "2026-12-14",
    "sample_titles": [
-    "Intern",
-    "Business & Clinical Support Intern",
-    "CRM Intern [Internship]",
-    "Apprenticeship - HRIS",
-    "Finance Executive Intern"
+    "Product Engineer Support Intern",
+    "Data Entry IT (Junior)",
+    "Product Ops Intern (Bali Based)",
+    "Intern PMO Associate",
+    "Apprenticeship - HRIS"
    ],
    "unique_ids": 10
   }
