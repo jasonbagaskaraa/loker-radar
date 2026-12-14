@@ -15,12 +15,13 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797237922.8487651,
-  "linkedin": 1797237442.492662
+  "kalibrr": 1797238042.508308,
+  "linkedin": 1797238042.508308
  },
  "last_run": {
-  "at": "2026-12-14T08:45:22.848748+00:00",
+  "at": "2026-12-14T08:47:22.508292+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -94,7 +95,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-14T08:45:22.848748+00:00",
+   "at": "2026-12-14T08:47:22.508292+00:00",
    "error": "",
    "fetched": 280,
    "newest_posted": "2026-12-14T07:49:33.797312+00:00",
@@ -106,19 +107,22 @@
     "Compliance Intern",
     "Talent Acquisition Intern"
    ],
-   "unique_ids": 277
+   "unique_ids": 276
   },
   "linkedin": {
-   "at": "2026-12-14T08:37:22.492644+00:00",
+   "at": "2026-12-14T08:47:22.508292+00:00",
    "error": "",
-   "fetched": 2,
+   "fetched": 10,
    "newest_posted": "2026-12-14",
    "oldest_posted": "2026-12-13",
    "sample_titles": [
-    "Software Developer",
-    "Product Ops Intern (Bali Based)"
+    "Intern",
+    "Business & Clinical Support Intern",
+    "Apprenticeship - HRIS",
+    "Finance Executive Intern",
+    "SR&T Intern, M&A Transaction Diligence, Execution & Rpt - ID"
    ],
-   "unique_ids": 2
+   "unique_ids": 10
   }
  }
 }
