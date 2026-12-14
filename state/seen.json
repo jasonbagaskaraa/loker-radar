@@ -15,12 +15,13 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797233701.5435486,
-  "linkedin": 1797233221.4132009
+  "kalibrr": 1797233822.0029376,
+  "linkedin": 1797233822.0029376
  },
  "last_run": {
-  "at": "2026-12-14T07:35:01.543528+00:00",
+  "at": "2026-12-14T07:37:02.002908+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -32,13 +33,13 @@
   "kalibrr:intern": {
    "count": 259,
    "n": 259,
-   "newest": "2026-12-14T07:17:27.330859+00:00",
+   "newest": "2026-12-14T07:36:56.922526+00:00",
    "pages": 6
   },
   "kalibrr:magang": {
    "count": 22,
    "n": 22,
-   "newest": "2026-12-14T07:17:27.330859+00:00",
+   "newest": "2026-12-14T07:36:56.922526+00:00",
    "pages": 1
   }
  },
@@ -94,10 +95,10 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-14T07:35:01.543528+00:00",
+   "at": "2026-12-14T07:37:02.002908+00:00",
    "error": "",
    "fetched": 281,
-   "newest_posted": "2026-12-14T07:17:27.330859+00:00",
+   "newest_posted": "2026-12-14T07:36:56.922526+00:00",
    "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
    "sample_titles": [
     "Finance Intern",
@@ -109,19 +110,16 @@
    "unique_ids": 278
   },
   "linkedin": {
-   "at": "2026-12-14T07:27:01.413180+00:00",
+   "at": "2026-12-14T07:37:02.002908+00:00",
    "error": "",
-   "fetched": 7,
+   "fetched": 2,
    "newest_posted": "2026-12-14",
-   "oldest_posted": "2026-12-14",
+   "oldest_posted": "2026-12-13",
    "sample_titles": [
-    "Product Ops Intern (Bali Based)",
-    "Apprenticeship - HRIS",
-    "Apprenticeship - Customer Experience",
-    "Data Center NOC",
-    "Security Operations Center Analyst (Level 1)"
+    "Software Developer",
+    "Product Ops Intern (Bali Based)"
    ],
-   "unique_ids": 7
+   "unique_ids": 2
   }
  }
 }
