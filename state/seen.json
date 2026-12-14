@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797235522.2926695,
-  "linkedin": 1797235042.5017035
+  "kalibrr": 1797235642.8869555,
+  "linkedin": 1797235642.8869555
  },
  "last_run": {
-  "at": "2026-12-14T08:05:22.292655+00:00",
+  "at": "2026-12-14T08:07:22.886940+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -94,7 +95,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-14T08:05:22.292655+00:00",
+   "at": "2026-12-14T08:07:22.886940+00:00",
    "error": "",
    "fetched": 281,
    "newest_posted": "2026-12-14T07:49:33.797312+00:00",
@@ -109,19 +110,13 @@
    "unique_ids": 278
   },
   "linkedin": {
-   "at": "2026-12-14T07:57:22.501686+00:00",
-   "error": "",
-   "fetched": 8,
-   "newest_posted": "2026-12-14",
-   "oldest_posted": "2026-12-14",
-   "sample_titles": [
-    "Data Entry IT (Junior)",
-    "Product Ops Intern (Bali Based)",
-    "Apprenticeship - HRIS",
-    "Apprenticeship - Customer Experience",
-    "Data Center NOC"
-   ],
-   "unique_ids": 8
+   "at": "2026-12-14T08:07:22.886940+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
