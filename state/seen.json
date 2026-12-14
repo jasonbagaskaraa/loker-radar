@@ -15,25 +15,24 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797246443.9631624,
+  "kalibrr": 1797246563.3604643,
   "linkedin": 1797246443.9631624
  },
  "last_run": {
-  "at": "2026-12-14T11:07:23.963147+00:00",
+  "at": "2026-12-14T11:09:23.360444+00:00",
   "checked": [
-   "linkedin",
    "kalibrr"
   ],
-  "matched_new": 0,
-  "passed_filter": 1,
+  "matched_new": 1,
+  "passed_filter": 2,
   "profile_loaded": true,
   "skipped_old": 0
  },
  "query_diag": {
   "kalibrr:intern": {
-   "count": 258,
-   "n": 258,
-   "newest": "2026-12-14T10:01:40.906478+00:00",
+   "count": 259,
+   "n": 259,
+   "newest": "2026-12-14T11:08:30.860006+00:00",
    "pages": 6
   },
   "kalibrr:magang": {
@@ -45,6 +44,7 @@
  },
  "seen": {
   "Kalibrr:273000": "2026-12-09T03:42:01.194319+00:00",
+  "Kalibrr:276882": "2026-12-14T11:09:23.360444+00:00",
   "LinkedIn:4479300586": "2026-12-08T14:31:32.928421+00:00",
   "LinkedIn:4496146344": "2026-12-05T16:28:49.377148+00:00",
   "LinkedIn:4496149223": "2026-12-05T16:28:49.377148+00:00",
@@ -88,6 +88,7 @@
   "x:it helpdesk intern a176753|ai rudder": "2026-12-07T05:50:08.462758+00:00",
   "x:it intern period january 2027|surya semesta internusa": "2026-12-09T12:02:15.179117+00:00",
   "x:it intern|app group": "2026-12-14T10:37:23.198842+00:00",
+  "x:it security intern|dans multi pro": "2026-12-14T11:09:23.360444+00:00",
   "x:it support operational intern|kpn corp": "2026-12-14T10:57:24.101757+00:00",
   "x:mobile programmer intern|smp technology": "2026-12-11T07:23:56.106488+00:00",
   "x:performance data management internship|bank digital bca bca digital": "2026-12-11T20:44:27.290410+00:00",
@@ -99,16 +100,16 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-14T11:07:23.963147+00:00",
+   "at": "2026-12-14T11:09:23.360444+00:00",
    "error": "",
-   "fetched": 279,
-   "newest_posted": "2026-12-14T10:01:40.906478+00:00",
+   "fetched": 280,
+   "newest_posted": "2026-12-14T11:08:30.860006+00:00",
    "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
    "sample_titles": [
     "Finance Intern",
     "Recruitment Intern",
-    "Compliance Intern",
     "Accounting Intern",
+    "Compliance Intern",
     "Talent Acquisition Intern"
    ],
    "unique_ids": 277
