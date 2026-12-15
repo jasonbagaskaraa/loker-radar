@@ -9,22 +9,23 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 3,
+   "fails": 0,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797339386.4024181,
-  "linkedin": 1797338906.597453
+  "kalibrr": 1797339507.0192182,
+  "linkedin": 1797339507.0192182
  },
  "last_run": {
-  "at": "2026-12-15T12:56:26.402396+00:00",
+  "at": "2026-12-15T12:58:27.019197+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
-  "matched_new": 0,
-  "passed_filter": 2,
+  "matched_new": 1,
+  "passed_filter": 5,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -69,6 +70,7 @@
   "LinkedIn:4500382874": "2026-12-15T08:08:13.164887+00:00",
   "LinkedIn:4500500619": "2026-12-11T20:44:27.290410+00:00",
   "LinkedIn:4500670200": "2026-12-10T07:13:02.282117+00:00",
+  "LinkedIn:4500719267": "2026-12-15T12:58:27.019197+00:00",
   "LinkedIn:4500967724": "2026-12-14T10:37:23.198842+00:00",
   "LinkedIn:4500976495": "2026-12-14T10:57:24.101757+00:00",
   "LinkedIn:4502633959": "2026-12-15T10:38:13.974724+00:00",
@@ -77,6 +79,7 @@
   "x:ai robotics engineering intern|oriv global group": "2026-12-09T10:02:13.988395+00:00",
   "x:center of excellence coe data migration intern|smart": "2026-12-07T20:10:57.349765+00:00",
   "x:cloud engineer intern|cloudmile": "2026-12-07T14:20:44.005720+00:00",
+  "x:data analyst intern group service|seven retail group": "2026-12-15T12:58:27.019197+00:00",
   "x:data analyst intern|polytama propindo": "2026-12-11T08:43:55.264567+00:00",
   "x:data intern|tada": "2026-12-09T03:22:02.067467+00:00",
   "x:devsecops intern next level internship|mekari": "2026-12-05T16:28:49.377148+00:00",
@@ -104,7 +107,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-15T12:56:26.402396+00:00",
+   "at": "2026-12-15T12:58:27.019197+00:00",
    "error": "",
    "fetched": 280,
    "newest_posted": "2026-12-15T10:05:07.899819+00:00",
@@ -116,16 +119,22 @@
     "Compliance Intern",
     "Talent Acquisition Intern"
    ],
-   "unique_ids": 278
+   "unique_ids": 277
   },
   "linkedin": {
-   "at": "2026-12-15T12:48:26.597433+00:00",
-   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "at": "2026-12-15T12:58:27.019197+00:00",
+   "error": "",
+   "fetched": 10,
+   "newest_posted": "2026-12-15",
+   "oldest_posted": "2026-12-15",
+   "sample_titles": [
+    "Laravel Programmer Intern Batch Januari 2027 (PAID)",
+    "Operations Intern - Virtual Training Data Preparation",
+    "Project Manager Intern Batch Januari 2027 (PAID)",
+    "Data Analyst Intern - Group Service",
+    "Information Technology Operations Engineer"
+   ],
+   "unique_ids": 10
   }
  }
 }
