@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797342986.2864518,
-  "linkedin": 1797342506.2836227
+  "kalibrr": 1797343107.0953717,
+  "linkedin": 1797343107.0953717
  },
  "last_run": {
-  "at": "2026-12-15T13:56:26.286433+00:00",
+  "at": "2026-12-15T13:58:27.095351+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 2,
+  "passed_filter": 5,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -108,7 +109,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-15T13:56:26.286433+00:00",
+   "at": "2026-12-15T13:58:27.095351+00:00",
    "error": "",
    "fetched": 280,
    "newest_posted": "2026-12-15T10:05:07.899819+00:00",
@@ -123,17 +124,17 @@
    "unique_ids": 278
   },
   "linkedin": {
-   "at": "2026-12-15T13:48:26.283602+00:00",
+   "at": "2026-12-15T13:58:27.095351+00:00",
    "error": "",
    "fetched": 10,
    "newest_posted": "2026-12-15",
-   "oldest_posted": "2026-12-14",
+   "oldest_posted": "2026-12-15",
    "sample_titles": [
-    "Data Analyst Intern - Group Service",
-    "Master Data Intern",
+    "Laravel Programmer Intern Batch Januari 2027 (PAID)",
     "Operations Intern - Virtual Training Data Preparation",
-    "Research Intern",
-    "Fleet Admin Intern"
+    "Project Manager Intern Batch Januari 2027 (PAID)",
+    "Data Analyst Intern - Group Service",
+    "Information Technology Operations Engineer"
    ],
    "unique_ids": 10
   }
