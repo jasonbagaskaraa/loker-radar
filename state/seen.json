@@ -15,12 +15,13 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797295551.7259445,
-  "linkedin": 1797295071.500268
+  "kalibrr": 1797295672.140096,
+  "linkedin": 1797295672.140096
  },
  "last_run": {
-  "at": "2026-12-15T00:45:51.725912+00:00",
+  "at": "2026-12-15T00:47:52.140062+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -100,7 +101,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-15T00:45:51.725912+00:00",
+   "at": "2026-12-15T00:47:52.140062+00:00",
    "error": "",
    "fetched": 280,
    "newest_posted": "2026-12-14T11:55:05.197648+00:00",
@@ -115,18 +116,19 @@
    "unique_ids": 278
   },
   "linkedin": {
-   "at": "2026-12-15T00:37:51.500237+00:00",
+   "at": "2026-12-15T00:47:52.140062+00:00",
    "error": "",
-   "fetched": 4,
+   "fetched": 10,
    "newest_posted": "2026-12-14",
    "oldest_posted": "2026-12-14",
    "sample_titles": [
-    "Product Engineer Support Intern",
-    "IT Intern",
-    "Test & Validation Mechatronic Engineer Intern",
-    "Product Ops Intern (Bali Based)"
+    "Project Management Support Ethical Intern - KFA",
+    "Intern",
+    "Business & Clinical Support Intern",
+    "Intern - Finance",
+    "CRM Intern [Internship]"
    ],
-   "unique_ids": 4
+   "unique_ids": 10
   }
  }
 }
