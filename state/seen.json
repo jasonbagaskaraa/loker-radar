@@ -15,12 +15,13 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797313561.6966887,
-  "linkedin": 1797313081.3966117
+  "kalibrr": 1797313681.1953833,
+  "linkedin": 1797313681.1953833
  },
  "last_run": {
-  "at": "2026-12-15T05:46:01.696676+00:00",
+  "at": "2026-12-15T05:48:01.195372+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -100,7 +101,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-15T05:46:01.696676+00:00",
+   "at": "2026-12-15T05:48:01.195372+00:00",
    "error": "",
    "fetched": 278,
    "newest_posted": "2026-12-15T04:43:50.611012+00:00",
@@ -115,18 +116,19 @@
    "unique_ids": 276
   },
   "linkedin": {
-   "at": "2026-12-15T05:38:01.396600+00:00",
+   "at": "2026-12-15T05:48:01.195372+00:00",
    "error": "",
-   "fetched": 4,
+   "fetched": 10,
    "newest_posted": "2026-12-15",
    "oldest_posted": "2026-12-14",
    "sample_titles": [
-    "Product Engineer Support Intern",
-    "IT Intern",
-    "Test & Validation Mechatronic Engineer Intern",
-    "Application Developer - Malang (.NET)"
+    "Project Management Support Ethical Intern - KFA",
+    "Apprenticeship - HRIS",
+    "Executive Data Analyst",
+    "Budgeting & Planning (B&P) - Health Planning (ShopeeFood)",
+    "Product Engineer Support Intern"
    ],
-   "unique_ids": 4
+   "unique_ids": 10
   }
  }
 }
