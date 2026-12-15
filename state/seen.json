@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797330973.9626827,
-  "linkedin": 1797330493.1381907
+  "kalibrr": 1797331093.974743,
+  "linkedin": 1797331093.974743
  },
  "last_run": {
-  "at": "2026-12-15T10:36:13.962668+00:00",
+  "at": "2026-12-15T10:38:13.974724+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
-  "matched_new": 0,
-  "passed_filter": 2,
+  "matched_new": 1,
+  "passed_filter": 4,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -71,6 +72,7 @@
   "LinkedIn:4500670200": "2026-12-10T07:13:02.282117+00:00",
   "LinkedIn:4500967724": "2026-12-14T10:37:23.198842+00:00",
   "LinkedIn:4500976495": "2026-12-14T10:57:24.101757+00:00",
+  "LinkedIn:4502633959": "2026-12-15T10:38:13.974724+00:00",
   "x:ai application engineering intern|cloudmile": "2026-12-10T07:13:02.282117+00:00",
   "x:ai content creator paid intern|asa indonesia": "2026-12-08T10:51:20.234040+00:00",
   "x:ai robotics engineering intern|oriv global group": "2026-12-09T10:02:13.988395+00:00",
@@ -93,6 +95,7 @@
   "x:it support operational intern|kpn corp": "2026-12-14T10:57:24.101757+00:00",
   "x:laravel programmer intern batch januari 2027 paid|rwe digital agency": "2026-12-15T08:08:13.164887+00:00",
   "x:mobile programmer intern|smp technology": "2026-12-11T07:23:56.106488+00:00",
+  "x:operations intern virtual training data preparation|hm sampoerna": "2026-12-15T10:38:13.974724+00:00",
   "x:performance data management internship|bank digital bca bca digital": "2026-12-11T20:44:27.290410+00:00",
   "x:product intern user research data|tuntun sekuritas indonesia": "2026-12-11T08:43:55.264567+00:00",
   "x:software engineer intern|astrnt": "2026-12-04T13:43:45.595516+00:00",
@@ -102,7 +105,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-15T10:36:13.962668+00:00",
+   "at": "2026-12-15T10:38:13.974724+00:00",
    "error": "",
    "fetched": 280,
    "newest_posted": "2026-12-15T10:05:07.899819+00:00",
@@ -114,22 +117,20 @@
     "Compliance Intern",
     "Talent Acquisition Intern"
    ],
-   "unique_ids": 278
+   "unique_ids": 277
   },
   "linkedin": {
-   "at": "2026-12-15T10:28:13.138179+00:00",
+   "at": "2026-12-15T10:38:13.974724+00:00",
    "error": "",
-   "fetched": 10,
+   "fetched": 3,
    "newest_posted": "2026-12-15",
-   "oldest_posted": "2026-12-14",
+   "oldest_posted": "2026-12-15",
    "sample_titles": [
-    "IT Intern",
     "Laravel Programmer Intern Batch Januari 2027 (PAID)",
-    "Project Manager Intern Batch Januari 2027 (PAID)",
-    "UI/UX Designer Intern.",
-    "Product Management Intern"
+    "Operations Intern - Virtual Training Data Preparation",
+    "Application Developer - Malang (.NET)"
    ],
-   "unique_ids": 10
+   "unique_ids": 3
   }
  }
 }
