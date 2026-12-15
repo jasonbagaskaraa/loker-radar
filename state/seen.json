@@ -9,22 +9,23 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 1,
+   "fails": 0,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797329173.5205963,
-  "linkedin": 1797328693.7506137
+  "kalibrr": 1797329293.9620326,
+  "linkedin": 1797329293.9620326
  },
  "last_run": {
-  "at": "2026-12-15T10:06:13.520577+00:00",
+  "at": "2026-12-15T10:08:13.962000+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 2,
+  "passed_filter": 4,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -102,7 +103,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-15T10:06:13.520577+00:00",
+   "at": "2026-12-15T10:08:13.962000+00:00",
    "error": "",
    "fetched": 280,
    "newest_posted": "2026-12-15T10:05:07.899819+00:00",
@@ -117,13 +118,18 @@
    "unique_ids": 278
   },
   "linkedin": {
-   "at": "2026-12-15T09:58:13.750597+00:00",
-   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "at": "2026-12-15T10:08:13.962000+00:00",
+   "error": "",
+   "fetched": 4,
+   "newest_posted": "2026-12-15",
+   "oldest_posted": "2026-12-14",
+   "sample_titles": [
+    "Laravel Programmer Intern Batch Januari 2027 (PAID)",
+    "IT Intern",
+    "Test & Validation Mechatronic Engineer Intern",
+    "Application Developer - Malang (.NET)"
+   ],
+   "unique_ids": 4
   }
  }
 }
