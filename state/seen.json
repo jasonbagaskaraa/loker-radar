@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797332773.3532767,
-  "linkedin": 1797332293.2100086
+  "kalibrr": 1797332893.330867,
+  "linkedin": 1797332893.330867
  },
  "last_run": {
-  "at": "2026-12-15T11:06:13.353263+00:00",
+  "at": "2026-12-15T11:08:13.330847+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 2,
+  "passed_filter": 4,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -104,7 +105,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-15T11:06:13.353263+00:00",
+   "at": "2026-12-15T11:08:13.330847+00:00",
    "error": "",
    "fetched": 280,
    "newest_posted": "2026-12-15T10:05:07.899819+00:00",
@@ -119,19 +120,17 @@
    "unique_ids": 278
   },
   "linkedin": {
-   "at": "2026-12-15T10:58:13.209993+00:00",
+   "at": "2026-12-15T11:08:13.330847+00:00",
    "error": "",
-   "fetched": 10,
+   "fetched": 3,
    "newest_posted": "2026-12-15",
-   "oldest_posted": "2026-12-14",
+   "oldest_posted": "2026-12-15",
    "sample_titles": [
     "Laravel Programmer Intern Batch Januari 2027 (PAID)",
     "Operations Intern - Virtual Training Data Preparation",
-    "Project Manager Intern Batch Januari 2027 (PAID)",
-    "UI/UX Designer Intern.",
-    "Product Management Intern"
+    "Application Developer - Malang (.NET)"
    ],
-   "unique_ids": 10
+   "unique_ids": 3
   }
  }
 }
