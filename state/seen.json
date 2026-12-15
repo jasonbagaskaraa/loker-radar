@@ -15,17 +15,16 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797323293.2244751,
+  "kalibrr": 1797323413.3207088,
   "linkedin": 1797323293.2244751
  },
  "last_run": {
-  "at": "2026-12-15T08:28:13.224455+00:00",
+  "at": "2026-12-15T08:30:13.320690+00:00",
   "checked": [
-   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 3,
+  "passed_filter": 2,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -103,7 +102,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-15T08:28:13.224455+00:00",
+   "at": "2026-12-15T08:30:13.320690+00:00",
    "error": "",
    "fetched": 278,
    "newest_posted": "2026-12-15T06:18:29.338056+00:00",
@@ -115,7 +114,7 @@
     "Compliance Intern",
     "Talent Acquisition Intern"
    ],
-   "unique_ids": 276
+   "unique_ids": 275
   },
   "linkedin": {
    "at": "2026-12-15T08:28:13.224455+00:00",
