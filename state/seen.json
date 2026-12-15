@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797327373.5707743,
-  "linkedin": 1797326894.0211596
+  "kalibrr": 1797327493.377729,
+  "linkedin": 1797327493.377729
  },
  "last_run": {
-  "at": "2026-12-15T09:36:13.570753+00:00",
+  "at": "2026-12-15T09:38:13.377715+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 2,
+  "passed_filter": 4,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -102,7 +103,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-15T09:36:13.570753+00:00",
+   "at": "2026-12-15T09:38:13.377715+00:00",
    "error": "",
    "fetched": 279,
    "newest_posted": "2026-12-15T09:21:22.504755+00:00",
@@ -117,19 +118,18 @@
    "unique_ids": 277
   },
   "linkedin": {
-   "at": "2026-12-15T09:28:14.021140+00:00",
+   "at": "2026-12-15T09:38:13.377715+00:00",
    "error": "",
-   "fetched": 10,
+   "fetched": 4,
    "newest_posted": "2026-12-15",
    "oldest_posted": "2026-12-14",
    "sample_titles": [
-    "IT Intern",
     "Laravel Programmer Intern Batch Januari 2027 (PAID)",
-    "Project Manager Intern Batch Januari 2027 (PAID)",
-    "UI/UX Designer Intern.",
-    "Product Management Intern"
+    "IT Intern",
+    "Test & Validation Mechatronic Engineer Intern",
+    "Application Developer - Malang (.NET)"
    ],
-   "unique_ids": 10
+   "unique_ids": 4
   }
  }
 }
