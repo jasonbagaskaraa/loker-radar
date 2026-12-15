@@ -9,22 +9,23 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 2,
+   "fails": 0,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797356786.4940503,
-  "linkedin": 1797356306.736201
+  "kalibrr": 1797356907.029261,
+  "linkedin": 1797356907.029261
  },
  "last_run": {
-  "at": "2026-12-15T17:46:26.494028+00:00",
+  "at": "2026-12-15T17:48:27.029239+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 2,
+  "passed_filter": 5,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -108,7 +109,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-15T17:46:26.494028+00:00",
+   "at": "2026-12-15T17:48:27.029239+00:00",
    "error": "",
    "fetched": 279,
    "newest_posted": "2026-12-15T10:05:07.899819+00:00",
@@ -120,16 +121,22 @@
     "Compliance Intern",
     "Talent Acquisition Intern"
    ],
-   "unique_ids": 275
+   "unique_ids": 274
   },
   "linkedin": {
-   "at": "2026-12-15T17:38:26.736181+00:00",
-   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "at": "2026-12-15T17:48:27.029239+00:00",
+   "error": "",
+   "fetched": 10,
+   "newest_posted": "2026-12-15",
+   "oldest_posted": "2026-12-15",
+   "sample_titles": [
+    "Data Analyst Intern - Group Service",
+    "Master Data Intern",
+    "Operations Intern - Virtual Training Data Preparation",
+    "Intern - Professional",
+    "Research Intern"
+   ],
+   "unique_ids": 10
   }
  }
 }
