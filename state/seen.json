@@ -5,7 +5,7 @@
    "warned": false
   },
   "kalibrr": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   },
   "linkedin": {
@@ -15,16 +15,16 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797298441.2172718,
+  "kalibrr": 1797298561.3538578,
   "linkedin": 1797298081.2166088
  },
  "last_run": {
-  "at": "2026-12-15T01:34:01.217252+00:00",
+  "at": "2026-12-15T01:36:01.353840+00:00",
   "checked": [
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 2,
+  "passed_filter": 0,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -100,19 +100,13 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-15T01:34:01.217252+00:00",
-   "error": "",
-   "fetched": 280,
-   "newest_posted": "2026-12-14T11:55:05.197648+00:00",
-   "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
-   "sample_titles": [
-    "Finance Intern",
-    "Recruitment Intern",
-    "Accounting Intern",
-    "Compliance Intern",
-    "Talent Acquisition Intern"
-   ],
-   "unique_ids": 278
+   "at": "2026-12-15T01:36:01.353840+00:00",
+   "error": "request gagal: HTTPSConnectionPool(host='www.kalibrr.com', port=443): Read timed out. (read timeout=20)",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   },
   "linkedin": {
    "at": "2026-12-15T01:28:01.216593+00:00",
