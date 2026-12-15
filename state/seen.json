@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797330373.3277435,
-  "linkedin": 1797329894.0968416
+  "kalibrr": 1797330493.1381907,
+  "linkedin": 1797330493.1381907
  },
  "last_run": {
-  "at": "2026-12-15T10:26:13.327731+00:00",
+  "at": "2026-12-15T10:28:13.138179+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 2,
+  "passed_filter": 4,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -102,7 +103,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-15T10:26:13.327731+00:00",
+   "at": "2026-12-15T10:28:13.138179+00:00",
    "error": "",
    "fetched": 280,
    "newest_posted": "2026-12-15T10:05:07.899819+00:00",
@@ -117,17 +118,17 @@
    "unique_ids": 277
   },
   "linkedin": {
-   "at": "2026-12-15T10:18:14.096829+00:00",
+   "at": "2026-12-15T10:28:13.138179+00:00",
    "error": "",
    "fetched": 10,
    "newest_posted": "2026-12-15",
    "oldest_posted": "2026-12-14",
    "sample_titles": [
-    "Project Management Support Ethical Intern - KFA",
-    "Research Intern",
-    "Strategy & Growth Intern",
-    "Executive Data Analyst",
-    "Budgeting & Planning (B&P) - Health Planning (ShopeeFood)"
+    "IT Intern",
+    "Laravel Programmer Intern Batch Januari 2027 (PAID)",
+    "Project Manager Intern Batch Januari 2027 (PAID)",
+    "UI/UX Designer Intern.",
+    "Product Management Intern"
    ],
    "unique_ids": 10
   }
