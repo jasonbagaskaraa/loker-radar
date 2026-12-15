@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797314761.7732658,
-  "linkedin": 1797314281.1893737
+  "kalibrr": 1797314881.6894782,
+  "linkedin": 1797314881.6894782
  },
  "last_run": {
-  "at": "2026-12-15T06:06:01.773252+00:00",
+  "at": "2026-12-15T06:08:01.689465+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -100,7 +101,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-15T06:06:01.773252+00:00",
+   "at": "2026-12-15T06:08:01.689465+00:00",
    "error": "",
    "fetched": 278,
    "newest_posted": "2026-12-15T04:43:50.611012+00:00",
@@ -115,19 +116,13 @@
    "unique_ids": 276
   },
   "linkedin": {
-   "at": "2026-12-15T05:58:01.189355+00:00",
-   "error": "",
-   "fetched": 10,
-   "newest_posted": "2026-12-15",
-   "oldest_posted": "2026-12-14",
-   "sample_titles": [
-    "IT Intern",
-    "Product Engineer Support Intern",
-    "Information Technology Technical Support",
-    "UI/UX Designer Intern",
-    "Product Management Intern"
-   ],
-   "unique_ids": 10
+   "at": "2026-12-15T06:08:01.689465+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
