@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797353187.0694118,
-  "linkedin": 1797352706.4763386
+  "kalibrr": 1797353306.8700945,
+  "linkedin": 1797353306.8700945
  },
  "last_run": {
-  "at": "2026-12-15T16:46:27.069390+00:00",
+  "at": "2026-12-15T16:48:26.870070+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -108,7 +109,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-15T16:46:27.069390+00:00",
+   "at": "2026-12-15T16:48:26.870070+00:00",
    "error": "",
    "fetched": 280,
    "newest_posted": "2026-12-15T10:05:07.899819+00:00",
@@ -120,22 +121,16 @@
     "Compliance Intern",
     "Talent Acquisition Intern"
    ],
-   "unique_ids": 278
+   "unique_ids": 277
   },
   "linkedin": {
-   "at": "2026-12-15T16:38:26.476318+00:00",
-   "error": "",
-   "fetched": 6,
-   "newest_posted": "2026-12-15",
-   "oldest_posted": "2026-12-15",
-   "sample_titles": [
-    "Laravel Programmer Intern Batch Januari 2027 (PAID)",
-    "Operations Intern - Virtual Training Data Preparation",
-    "SOC Analyst L1 Intern",
-    "Intern - Professional",
-    "Application Developer - Malang (.NET)"
-   ],
-   "unique_ids": 6
+   "at": "2026-12-15T16:48:26.870070+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
