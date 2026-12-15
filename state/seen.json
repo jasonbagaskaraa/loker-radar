@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797342386.89408,
-  "linkedin": 1797341906.3280892
+  "kalibrr": 1797342506.2836227,
+  "linkedin": 1797342506.2836227
  },
  "last_run": {
-  "at": "2026-12-15T13:46:26.894063+00:00",
+  "at": "2026-12-15T13:48:26.283602+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 2,
+  "passed_filter": 5,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -108,7 +109,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-15T13:46:26.894063+00:00",
+   "at": "2026-12-15T13:48:26.283602+00:00",
    "error": "",
    "fetched": 280,
    "newest_posted": "2026-12-15T10:05:07.899819+00:00",
@@ -123,18 +124,19 @@
    "unique_ids": 278
   },
   "linkedin": {
-   "at": "2026-12-15T13:38:26.328067+00:00",
+   "at": "2026-12-15T13:48:26.283602+00:00",
    "error": "",
-   "fetched": 4,
+   "fetched": 10,
    "newest_posted": "2026-12-15",
-   "oldest_posted": "2026-12-15",
+   "oldest_posted": "2026-12-14",
    "sample_titles": [
-    "Laravel Programmer Intern Batch Januari 2027 (PAID)",
+    "Data Analyst Intern - Group Service",
+    "Master Data Intern",
     "Operations Intern - Virtual Training Data Preparation",
-    "Application Developer - Malang (.NET)",
-    "Master Data Intern"
+    "Research Intern",
+    "Fleet Admin Intern"
    ],
-   "unique_ids": 4
+   "unique_ids": 10
   }
  }
 }
