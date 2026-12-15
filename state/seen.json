@@ -15,17 +15,16 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797370719.4785008,
+  "kalibrr": 1797370840.1460042,
   "linkedin": 1797370719.4785008
  },
  "last_run": {
-  "at": "2026-12-15T21:38:39.478484+00:00",
+  "at": "2026-12-15T21:40:40.145987+00:00",
   "checked": [
-   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 5,
+  "passed_filter": 2,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -109,7 +108,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-15T21:38:39.478484+00:00",
+   "at": "2026-12-15T21:40:40.145987+00:00",
    "error": "",
    "fetched": 279,
    "newest_posted": "2026-12-15T10:05:07.899819+00:00",
