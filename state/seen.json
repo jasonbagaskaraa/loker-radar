@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 1,
+   "fails": 0,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797315361.169324,
-  "linkedin": 1797314881.6894782
+  "kalibrr": 1797315481.3128104,
+  "linkedin": 1797315481.3128104
  },
  "last_run": {
-  "at": "2026-12-15T06:16:01.169310+00:00",
+  "at": "2026-12-15T06:18:01.312797+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -30,8 +31,8 @@
  },
  "query_diag": {
   "kalibrr:intern": {
-   "count": 257,
-   "n": 257,
+   "count": 256,
+   "n": 256,
    "newest": "2026-12-15T04:43:50.611012+00:00",
    "pages": 6
   },
@@ -100,28 +101,34 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-15T06:16:01.169310+00:00",
+   "at": "2026-12-15T06:18:01.312797+00:00",
    "error": "",
-   "fetched": 278,
+   "fetched": 277,
    "newest_posted": "2026-12-15T04:43:50.611012+00:00",
    "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
    "sample_titles": [
     "Finance Intern",
     "Recruitment Intern",
-    "Accounting Intern",
     "Compliance Intern",
-    "Talent Acquisition Intern"
+    "Accounting Intern",
+    "General Affairs Intern"
    ],
    "unique_ids": 274
   },
   "linkedin": {
-   "at": "2026-12-15T06:08:01.689465+00:00",
-   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "at": "2026-12-15T06:18:01.312797+00:00",
+   "error": "",
+   "fetched": 10,
+   "newest_posted": "2026-12-15",
+   "oldest_posted": "2026-12-14",
+   "sample_titles": [
+    "Project Management Support Ethical Intern - KFA",
+    "Apprenticeship - HRIS",
+    "Executive Data Analyst",
+    "Budgeting & Planning (B&P) - Health Planning (ShopeeFood)",
+    "Product Engineer Support Intern"
+   ],
+   "unique_ids": 10
   }
  }
 }
