@@ -9,22 +9,23 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 3,
+   "fails": 0,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797312961.1390865,
-  "linkedin": 1797312481.9198399
+  "kalibrr": 1797313081.3966117,
+  "linkedin": 1797313081.3966117
  },
  "last_run": {
-  "at": "2026-12-15T05:36:01.139068+00:00",
+  "at": "2026-12-15T05:38:01.396600+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 2,
+  "passed_filter": 3,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -100,7 +101,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-15T05:36:01.139068+00:00",
+   "at": "2026-12-15T05:38:01.396600+00:00",
    "error": "",
    "fetched": 278,
    "newest_posted": "2026-12-15T04:43:50.611012+00:00",
@@ -108,20 +109,25 @@
    "sample_titles": [
     "Finance Intern",
     "Recruitment Intern",
-    "Compliance Intern",
     "Accounting Intern",
-    "General Affairs Intern"
+    "Compliance Intern",
+    "Talent Acquisition Intern"
    ],
    "unique_ids": 276
   },
   "linkedin": {
-   "at": "2026-12-15T05:28:01.919825+00:00",
-   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "at": "2026-12-15T05:38:01.396600+00:00",
+   "error": "",
+   "fetched": 4,
+   "newest_posted": "2026-12-15",
+   "oldest_posted": "2026-12-14",
+   "sample_titles": [
+    "Product Engineer Support Intern",
+    "IT Intern",
+    "Test & Validation Mechatronic Engineer Intern",
+    "Application Developer - Malang (.NET)"
+   ],
+   "unique_ids": 4
   }
  }
 }
