@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797317761.8517787,
-  "linkedin": 1797317282.0183737
+  "kalibrr": 1797317893.7616546,
+  "linkedin": 1797317893.7616546
  },
  "last_run": {
-  "at": "2026-12-15T06:56:01.851765+00:00",
+  "at": "2026-12-15T06:58:13.761642+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -100,7 +101,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-15T06:56:01.851765+00:00",
+   "at": "2026-12-15T06:58:13.761642+00:00",
    "error": "",
    "fetched": 278,
    "newest_posted": "2026-12-15T06:18:29.338056+00:00",
@@ -108,26 +109,20 @@
    "sample_titles": [
     "Finance Intern",
     "Recruitment Intern",
-    "Accounting Intern",
     "Compliance Intern",
+    "Accounting Intern",
     "General Affairs Intern"
    ],
-   "unique_ids": 276
+   "unique_ids": 275
   },
   "linkedin": {
-   "at": "2026-12-15T06:48:02.018356+00:00",
-   "error": "",
-   "fetched": 10,
-   "newest_posted": "2026-12-15",
-   "oldest_posted": "2026-12-14",
-   "sample_titles": [
-    "Project Management Support Ethical Intern - KFA",
-    "Apprenticeship - HRIS",
-    "Executive Data Analyst",
-    "Budgeting & Planning (B&P) - Health Planning (ShopeeFood)",
-    "Product Engineer Support Intern"
-   ],
-   "unique_ids": 10
+   "at": "2026-12-15T06:58:13.761642+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
