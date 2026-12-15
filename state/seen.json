@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797310561.6208117,
-  "linkedin": 1797310081.4437737
+  "kalibrr": 1797310681.2480466,
+  "linkedin": 1797310681.2480466
  },
  "last_run": {
-  "at": "2026-12-15T04:56:01.620799+00:00",
+  "at": "2026-12-15T04:58:01.248027+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 2,
+  "passed_filter": 3,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -100,7 +101,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-15T04:56:01.620799+00:00",
+   "at": "2026-12-15T04:58:01.248027+00:00",
    "error": "",
    "fetched": 278,
    "newest_posted": "2026-12-15T04:43:50.611012+00:00",
@@ -115,17 +116,17 @@
    "unique_ids": 276
   },
   "linkedin": {
-   "at": "2026-12-15T04:48:01.443753+00:00",
+   "at": "2026-12-15T04:58:01.248027+00:00",
    "error": "",
    "fetched": 10,
    "newest_posted": "2026-12-15",
    "oldest_posted": "2026-12-14",
    "sample_titles": [
-    "Project Management Support Ethical Intern - KFA",
-    "Intern",
-    "Business & Clinical Support Intern",
-    "Apprenticeship - HRIS",
-    "Executive Data Analyst"
+    "IT Intern",
+    "Product Engineer Support Intern",
+    "Information Technology Technical Support",
+    "UI/UX Designer Intern",
+    "Product Management Intern"
    ],
    "unique_ids": 10
   }
