@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797371799.3081868,
-  "linkedin": 1797371319.519715
+  "kalibrr": 1797371919.3639214,
+  "linkedin": 1797371919.3639214
  },
  "last_run": {
-  "at": "2026-12-15T21:56:39.308170+00:00",
+  "at": "2026-12-15T21:58:39.363904+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 2,
+  "passed_filter": 6,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -108,7 +109,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-15T21:56:39.308170+00:00",
+   "at": "2026-12-15T21:58:39.363904+00:00",
    "error": "",
    "fetched": 279,
    "newest_posted": "2026-12-15T10:05:07.899819+00:00",
@@ -120,20 +121,20 @@
     "Compliance Intern",
     "Talent Acquisition Intern"
    ],
-   "unique_ids": 276
+   "unique_ids": 275
   },
   "linkedin": {
-   "at": "2026-12-15T21:48:39.519698+00:00",
+   "at": "2026-12-15T21:58:39.363904+00:00",
    "error": "",
    "fetched": 10,
    "newest_posted": "2026-12-15",
    "oldest_posted": "2026-12-15",
    "sample_titles": [
-    "Data Analyst Intern - Group Service",
-    "Master Data Intern",
+    "Laravel Programmer Intern Batch Januari 2027 (PAID)",
+    "SOC Analyst L1 Intern",
     "Operations Intern - Virtual Training Data Preparation",
-    "Intern - Professional",
-    "Research Intern"
+    "Master Data Intern",
+    "Project Manager Intern Batch Januari 2027 (PAID)"
    ],
    "unique_ids": 10
   }
