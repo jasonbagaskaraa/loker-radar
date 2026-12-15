@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797374200.5748813,
-  "linkedin": 1797373720.5377946
+  "kalibrr": 1797374320.8834877,
+  "linkedin": 1797374320.8834877
  },
  "last_run": {
-  "at": "2026-12-15T22:36:40.574861+00:00",
+  "at": "2026-12-15T22:38:40.883469+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -108,7 +109,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-15T22:36:40.574861+00:00",
+   "at": "2026-12-15T22:38:40.883469+00:00",
    "error": "",
    "fetched": 279,
    "newest_posted": "2026-12-15T10:05:07.899819+00:00",
@@ -123,19 +124,13 @@
    "unique_ids": 277
   },
   "linkedin": {
-   "at": "2026-12-15T22:28:40.537776+00:00",
-   "error": "",
-   "fetched": 10,
-   "newest_posted": "2026-12-15",
-   "oldest_posted": "2026-12-15",
-   "sample_titles": [
-    "Laravel Programmer Intern Batch Januari 2027 (PAID)",
-    "SOC Analyst L1 Intern",
-    "Operations Intern - Virtual Training Data Preparation",
-    "Master Data Intern",
-    "Project Manager Intern Batch Januari 2027 (PAID)"
-   ],
-   "unique_ids": 10
+   "at": "2026-12-15T22:38:40.883469+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
