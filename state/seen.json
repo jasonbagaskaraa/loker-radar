@@ -9,22 +9,23 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 1,
+   "fails": 0,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797340586.4042897,
-  "linkedin": 1797340106.4460685
+  "kalibrr": 1797340707.0490766,
+  "linkedin": 1797340707.0490766
  },
  "last_run": {
-  "at": "2026-12-15T13:16:26.404272+00:00",
+  "at": "2026-12-15T13:18:27.049057+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
-  "matched_new": 0,
-  "passed_filter": 2,
+  "matched_new": 1,
+  "passed_filter": 5,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -72,6 +73,7 @@
   "LinkedIn:4500719267": "2026-12-15T12:58:27.019197+00:00",
   "LinkedIn:4500967724": "2026-12-14T10:37:23.198842+00:00",
   "LinkedIn:4500976495": "2026-12-14T10:57:24.101757+00:00",
+  "LinkedIn:4501488166": "2026-12-15T13:18:27.049057+00:00",
   "LinkedIn:4502633959": "2026-12-15T10:38:13.974724+00:00",
   "x:ai application engineering intern|cloudmile": "2026-12-10T07:13:02.282117+00:00",
   "x:ai content creator paid intern|asa indonesia": "2026-12-08T10:51:20.234040+00:00",
@@ -95,6 +97,7 @@
   "x:it security intern|dans multi pro": "2026-12-14T11:09:23.360444+00:00",
   "x:it support operational intern|kpn corp": "2026-12-14T10:57:24.101757+00:00",
   "x:laravel programmer intern batch januari 2027 paid|rwe digital agency": "2026-12-15T08:08:13.164887+00:00",
+  "x:master data intern|kraft heinz": "2026-12-15T13:18:27.049057+00:00",
   "x:mobile programmer intern|smp technology": "2026-12-11T07:23:56.106488+00:00",
   "x:operations intern virtual training data preparation|hm sampoerna": "2026-12-15T10:38:13.974724+00:00",
   "x:performance data management internship|bank digital bca bca digital": "2026-12-11T20:44:27.290410+00:00",
@@ -106,7 +109,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-15T13:16:26.404272+00:00",
+   "at": "2026-12-15T13:18:27.049057+00:00",
    "error": "",
    "fetched": 280,
    "newest_posted": "2026-12-15T10:05:07.899819+00:00",
@@ -121,13 +124,19 @@
    "unique_ids": 278
   },
   "linkedin": {
-   "at": "2026-12-15T13:08:26.446048+00:00",
-   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "at": "2026-12-15T13:18:27.049057+00:00",
+   "error": "",
+   "fetched": 10,
+   "newest_posted": "2026-12-15",
+   "oldest_posted": "2026-12-14",
+   "sample_titles": [
+    "Data Analyst Intern - Group Service",
+    "Master Data Intern",
+    "Operations Intern - Virtual Training Data Preparation",
+    "Research Intern",
+    "Fleet Admin Intern"
+   ],
+   "unique_ids": 10
   }
  }
 }
