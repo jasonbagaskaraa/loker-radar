@@ -9,22 +9,23 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 1,
+   "fails": 0,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797321973.4380007,
-  "linkedin": 1797321493.6346388
+  "kalibrr": 1797322093.164899,
+  "linkedin": 1797322093.164899
  },
  "last_run": {
-  "at": "2026-12-15T08:06:13.437988+00:00",
+  "at": "2026-12-15T08:08:13.164887+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
-  "matched_new": 0,
-  "passed_filter": 2,
+  "matched_new": 1,
+  "passed_filter": 4,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -66,6 +67,7 @@
   "LinkedIn:4499799860": "2026-12-11T08:43:55.264567+00:00",
   "LinkedIn:4500107843": "2026-12-11T08:43:55.264567+00:00",
   "LinkedIn:4500121056": "2026-12-11T07:23:56.106488+00:00",
+  "LinkedIn:4500382874": "2026-12-15T08:08:13.164887+00:00",
   "LinkedIn:4500500619": "2026-12-11T20:44:27.290410+00:00",
   "LinkedIn:4500670200": "2026-12-10T07:13:02.282117+00:00",
   "LinkedIn:4500967724": "2026-12-14T10:37:23.198842+00:00",
@@ -90,6 +92,7 @@
   "x:it intern|app group": "2026-12-14T10:37:23.198842+00:00",
   "x:it security intern|dans multi pro": "2026-12-14T11:09:23.360444+00:00",
   "x:it support operational intern|kpn corp": "2026-12-14T10:57:24.101757+00:00",
+  "x:laravel programmer intern batch januari 2027 paid|rwe digital agency": "2026-12-15T08:08:13.164887+00:00",
   "x:mobile programmer intern|smp technology": "2026-12-11T07:23:56.106488+00:00",
   "x:performance data management internship|bank digital bca bca digital": "2026-12-11T20:44:27.290410+00:00",
   "x:product intern user research data|tuntun sekuritas indonesia": "2026-12-11T08:43:55.264567+00:00",
@@ -100,7 +103,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-15T08:06:13.437988+00:00",
+   "at": "2026-12-15T08:08:13.164887+00:00",
    "error": "",
    "fetched": 278,
    "newest_posted": "2026-12-15T06:18:29.338056+00:00",
@@ -115,13 +118,19 @@
    "unique_ids": 276
   },
   "linkedin": {
-   "at": "2026-12-15T07:58:13.634621+00:00",
-   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "at": "2026-12-15T08:08:13.164887+00:00",
+   "error": "",
+   "fetched": 5,
+   "newest_posted": "2026-12-15",
+   "oldest_posted": "2026-12-14",
+   "sample_titles": [
+    "Laravel Programmer Intern Batch Januari 2027 (PAID)",
+    "Product Engineer Support Intern",
+    "IT Intern",
+    "Test & Validation Mechatronic Engineer Intern",
+    "Application Developer - Malang (.NET)"
+   ],
+   "unique_ids": 5
   }
  }
 }
