@@ -9,22 +9,23 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 1,
+   "fails": 0,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797323173.6373436,
-  "linkedin": 1797322693.5044992
+  "kalibrr": 1797323293.2244751,
+  "linkedin": 1797323293.2244751
  },
  "last_run": {
-  "at": "2026-12-15T08:26:13.637329+00:00",
+  "at": "2026-12-15T08:28:13.224455+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 2,
+  "passed_filter": 3,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -102,7 +103,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-15T08:26:13.637329+00:00",
+   "at": "2026-12-15T08:28:13.224455+00:00",
    "error": "",
    "fetched": 278,
    "newest_posted": "2026-12-15T06:18:29.338056+00:00",
@@ -117,13 +118,19 @@
    "unique_ids": 276
   },
   "linkedin": {
-   "at": "2026-12-15T08:18:13.504485+00:00",
-   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "at": "2026-12-15T08:28:13.224455+00:00",
+   "error": "",
+   "fetched": 10,
+   "newest_posted": "2026-12-15",
+   "oldest_posted": "2026-12-14",
+   "sample_titles": [
+    "IT Intern",
+    "Product Engineer Support Intern",
+    "UI/UX Designer Intern",
+    "Product Management Intern",
+    "Security Managed Services Engineer (L1)"
+   ],
+   "unique_ids": 10
   }
  }
 }
