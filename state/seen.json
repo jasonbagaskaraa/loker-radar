@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797333973.94646,
-  "linkedin": 1797333493.516805
+  "kalibrr": 1797334093.4482887,
+  "linkedin": 1797334093.4482887
  },
  "last_run": {
-  "at": "2026-12-15T11:26:13.946442+00:00",
+  "at": "2026-12-15T11:28:13.448273+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 2,
+  "passed_filter": 4,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -104,7 +105,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-15T11:26:13.946442+00:00",
+   "at": "2026-12-15T11:28:13.448273+00:00",
    "error": "",
    "fetched": 280,
    "newest_posted": "2026-12-15T10:05:07.899819+00:00",
@@ -119,17 +120,17 @@
    "unique_ids": 278
   },
   "linkedin": {
-   "at": "2026-12-15T11:18:13.516785+00:00",
+   "at": "2026-12-15T11:28:13.448273+00:00",
    "error": "",
    "fetched": 10,
    "newest_posted": "2026-12-15",
    "oldest_posted": "2026-12-14",
    "sample_titles": [
+    "Laravel Programmer Intern Batch Januari 2027 (PAID)",
     "Operations Intern - Virtual Training Data Preparation",
-    "Project Management Support Ethical Intern - KFA",
-    "Research Intern",
-    "Strategy & Growth Intern",
-    "EIC Intern - Strategic Consulting, Jakarta, Indonesia"
+    "Project Manager Intern Batch Januari 2027 (PAID)",
+    "UI/UX Designer Intern.",
+    "Product Management Intern"
    ],
    "unique_ids": 10
   }
