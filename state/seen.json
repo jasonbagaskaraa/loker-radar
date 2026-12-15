@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797320173.6873548,
-  "linkedin": 1797319693.3797355
+  "kalibrr": 1797320293.4199567,
+  "linkedin": 1797320293.4199567
  },
  "last_run": {
-  "at": "2026-12-15T07:36:13.687343+00:00",
+  "at": "2026-12-15T07:38:13.419935+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -100,7 +101,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-15T07:36:13.687343+00:00",
+   "at": "2026-12-15T07:38:13.419935+00:00",
    "error": "",
    "fetched": 278,
    "newest_posted": "2026-12-15T06:18:29.338056+00:00",
@@ -115,19 +116,13 @@
    "unique_ids": 276
   },
   "linkedin": {
-   "at": "2026-12-15T07:28:13.379723+00:00",
-   "error": "",
-   "fetched": 10,
-   "newest_posted": "2026-12-15",
-   "oldest_posted": "2026-12-14",
-   "sample_titles": [
-    "IT Intern",
-    "Product Engineer Support Intern",
-    "UI/UX Designer Intern",
-    "Product Management Intern",
-    "Security Managed Services Engineer (L1)"
-   ],
-   "unique_ids": 10
+   "at": "2026-12-15T07:38:13.419935+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
