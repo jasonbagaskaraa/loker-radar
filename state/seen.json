@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797297961.19308,
-  "linkedin": 1797297481.4119651
+  "kalibrr": 1797298081.2166088,
+  "linkedin": 1797298081.2166088
  },
  "last_run": {
-  "at": "2026-12-15T01:26:01.193061+00:00",
+  "at": "2026-12-15T01:28:01.216593+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 2,
+  "passed_filter": 4,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -100,7 +101,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-15T01:26:01.193061+00:00",
+   "at": "2026-12-15T01:28:01.216593+00:00",
    "error": "",
    "fetched": 280,
    "newest_posted": "2026-12-14T11:55:05.197648+00:00",
@@ -115,17 +116,17 @@
    "unique_ids": 278
   },
   "linkedin": {
-   "at": "2026-12-15T01:18:01.411952+00:00",
+   "at": "2026-12-15T01:28:01.216593+00:00",
    "error": "",
    "fetched": 10,
-   "newest_posted": "2026-12-14",
+   "newest_posted": "2026-12-15",
    "oldest_posted": "2026-12-14",
    "sample_titles": [
-    "Project Management Support Ethical Intern - KFA",
-    "Intern",
-    "Business & Clinical Support Intern",
-    "Intern - Finance",
-    "Apprenticeship - HRIS"
+    "IT Support Operational  Intern",
+    "IT Intern",
+    "Product Engineer Support Intern",
+    "Product Ops Intern (Bali Based)",
+    "Product Management Intern"
    ],
    "unique_ids": 10
   }
