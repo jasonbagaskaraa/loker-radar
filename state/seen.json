@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797299161.6133153,
-  "linkedin": 1797298681.2540333
+  "kalibrr": 1797299281.933005,
+  "linkedin": 1797299281.933005
  },
  "last_run": {
-  "at": "2026-12-15T01:46:01.613294+00:00",
+  "at": "2026-12-15T01:48:01.932984+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -100,7 +101,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-15T01:46:01.613294+00:00",
+   "at": "2026-12-15T01:48:01.932984+00:00",
    "error": "",
    "fetched": 280,
    "newest_posted": "2026-12-14T11:55:05.197648+00:00",
@@ -115,18 +116,13 @@
    "unique_ids": 278
   },
   "linkedin": {
-   "at": "2026-12-15T01:38:01.254013+00:00",
-   "error": "",
-   "fetched": 4,
-   "newest_posted": "2026-12-14",
-   "oldest_posted": "2026-12-14",
-   "sample_titles": [
-    "Product Engineer Support Intern",
-    "IT Intern",
-    "Test & Validation Mechatronic Engineer Intern",
-    "Product Ops Intern (Bali Based)"
-   ],
-   "unique_ids": 4
+   "at": "2026-12-15T01:48:01.932984+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
