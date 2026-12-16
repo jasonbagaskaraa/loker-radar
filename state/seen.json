@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 5,
+   "fails": 0,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797446269.726266,
-  "linkedin": 1797445789.828735
+  "kalibrr": 1797446390.0702631,
+  "linkedin": 1797446390.0702631
  },
  "last_run": {
-  "at": "2026-12-16T18:37:49.726253+00:00",
+  "at": "2026-12-16T18:39:50.070250+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -114,7 +115,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-16T18:37:49.726253+00:00",
+   "at": "2026-12-16T18:39:50.070250+00:00",
    "error": "",
    "fetched": 287,
    "newest_posted": "2026-12-16T10:01:44.100996+00:00",
@@ -129,13 +130,16 @@
    "unique_ids": 284
   },
   "linkedin": {
-   "at": "2026-12-16T18:29:49.828723+00:00",
-   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "at": "2026-12-16T18:39:50.070250+00:00",
+   "error": "",
+   "fetched": 2,
+   "newest_posted": "2026-12-16",
+   "oldest_posted": "2026-12-16",
+   "sample_titles": [
+    "Intern - Development Control Officer",
+    "Internship Program - Infineon Technologies Batam"
+   ],
+   "unique_ids": 2
   }
  }
 }
