@@ -9,22 +9,23 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 3,
+   "fails": 0,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797415644.0057962,
-  "linkedin": 1797415163.6919014
+  "kalibrr": 1797415763.2551892,
+  "linkedin": 1797415763.2551892
  },
  "last_run": {
-  "at": "2026-12-16T10:07:24.005774+00:00",
+  "at": "2026-12-16T10:09:23.255167+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 3,
+  "passed_filter": 5,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -114,7 +115,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-16T10:07:24.005774+00:00",
+   "at": "2026-12-16T10:09:23.255167+00:00",
    "error": "",
    "fetched": 288,
    "newest_posted": "2026-12-16T10:01:44.100996+00:00",
@@ -129,13 +130,19 @@
    "unique_ids": 285
   },
   "linkedin": {
-   "at": "2026-12-16T09:59:23.691879+00:00",
-   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "at": "2026-12-16T10:09:23.255167+00:00",
+   "error": "",
+   "fetched": 5,
+   "newest_posted": "2026-12-16",
+   "oldest_posted": "2026-12-15",
+   "sample_titles": [
+    "Intern - Development Control Officer",
+    "Operations Intern - Virtual Training Data Preparation",
+    "SOC Analyst L1 Intern",
+    "Intern - Professional",
+    "Master Data Intern"
+   ],
+   "unique_ids": 5
   }
  }
 }
