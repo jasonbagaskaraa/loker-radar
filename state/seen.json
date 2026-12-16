@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797410843.3012075,
-  "linkedin": 1797410363.2681587
+  "kalibrr": 1797410964.0370357,
+  "linkedin": 1797410964.0370357
  },
  "last_run": {
-  "at": "2026-12-16T08:47:23.301185+00:00",
+  "at": "2026-12-16T08:49:24.037013+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 1,
+  "passed_filter": 4,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -112,7 +113,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-16T08:47:23.301185+00:00",
+   "at": "2026-12-16T08:49:24.037013+00:00",
    "error": "",
    "fetched": 283,
    "newest_posted": "2026-12-16T07:25:07.161911+00:00",
@@ -127,19 +128,19 @@
    "unique_ids": 280
   },
   "linkedin": {
-   "at": "2026-12-16T08:39:23.268137+00:00",
+   "at": "2026-12-16T08:49:24.037013+00:00",
    "error": "",
-   "fetched": 5,
+   "fetched": 10,
    "newest_posted": "2026-12-16",
    "oldest_posted": "2026-12-15",
    "sample_titles": [
-    "Intern - Development Control Officer",
+    "Data Analyst Intern - Group Service",
+    "Master Data Intern",
     "Operations Intern - Virtual Training Data Preparation",
-    "SOC Analyst L1 Intern",
     "Intern - Professional",
-    "Master Data Intern"
+    "Strategy & Growth Intern"
    ],
-   "unique_ids": 5
+   "unique_ids": 10
   }
  }
 }
