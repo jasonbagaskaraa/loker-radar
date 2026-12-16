@@ -15,34 +15,35 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797413484.10773,
+  "kalibrr": 1797413603.9456728,
   "linkedin": 1797413363.442009
  },
  "last_run": {
-  "at": "2026-12-16T09:31:24.107707+00:00",
+  "at": "2026-12-16T09:33:23.945650+00:00",
   "checked": [
    "kalibrr"
   ],
-  "matched_new": 0,
-  "passed_filter": 1,
+  "matched_new": 1,
+  "passed_filter": 3,
   "profile_loaded": true,
   "skipped_old": 0
  },
  "query_diag": {
   "kalibrr:intern": {
-   "count": 264,
-   "n": 264,
-   "newest": "2026-12-16T09:20:27.377159+00:00",
+   "count": 265,
+   "n": 265,
+   "newest": "2026-12-16T09:32:17.768690+00:00",
    "pages": 6
   },
   "kalibrr:magang": {
-   "count": 22,
-   "n": 22,
-   "newest": "2026-12-16T03:00:34.495972+00:00",
+   "count": 23,
+   "n": 23,
+   "newest": "2026-12-16T09:32:17.768690+00:00",
    "pages": 1
   }
  },
  "seen": {
+  "Kalibrr:262857": "2026-12-16T09:33:23.945650+00:00",
   "Kalibrr:273000": "2026-12-09T03:42:01.194319+00:00",
   "Kalibrr:276882": "2026-12-14T11:09:23.360444+00:00",
   "LinkedIn:4479300586": "2026-12-08T14:31:32.928421+00:00",
@@ -86,6 +87,7 @@
   "x:data analyst intern|polytama propindo": "2026-12-11T08:43:55.264567+00:00",
   "x:data intern|tada": "2026-12-09T03:22:02.067467+00:00",
   "x:devsecops intern next level internship|mekari": "2026-12-05T16:28:49.377148+00:00",
+  "x:digital partnership intern tribun network|kompas gramedia": "2026-12-16T09:33:23.945650+00:00",
   "x:full stack engineer intern|wolftagon": "2026-12-08T14:31:32.928421+00:00",
   "x:goto financial data scientist intern kyc|goto group": "2026-12-04T13:43:45.595516+00:00",
   "x:information technology intern|anugrah neo energy materials": "2026-12-16T06:29:23.311439+00:00",
@@ -112,19 +114,19 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-16T09:31:24.107707+00:00",
+   "at": "2026-12-16T09:33:23.945650+00:00",
    "error": "",
-   "fetched": 286,
-   "newest_posted": "2026-12-16T09:20:27.377159+00:00",
+   "fetched": 288,
+   "newest_posted": "2026-12-16T09:32:17.768690+00:00",
    "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
    "sample_titles": [
     "Finance Intern",
     "Recruitment Intern",
-    "Compliance Intern",
     "Accounting Intern",
+    "Compliance Intern",
     "Demand Planning Intern"
    ],
-   "unique_ids": 280
+   "unique_ids": 285
   },
   "linkedin": {
    "at": "2026-12-16T09:29:23.441988+00:00",
