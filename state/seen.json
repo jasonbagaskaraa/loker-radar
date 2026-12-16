@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797413243.250092,
-  "linkedin": 1797412763.4608092
+  "kalibrr": 1797413363.442009,
+  "linkedin": 1797413363.442009
  },
  "last_run": {
-  "at": "2026-12-16T09:27:23.250069+00:00",
+  "at": "2026-12-16T09:29:23.441988+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 1,
+  "passed_filter": 5,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -112,7 +113,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-16T09:27:23.250069+00:00",
+   "at": "2026-12-16T09:29:23.441988+00:00",
    "error": "",
    "fetched": 286,
    "newest_posted": "2026-12-16T09:20:27.377159+00:00",
@@ -124,20 +125,20 @@
     "Compliance Intern",
     "Demand Planning Intern"
    ],
-   "unique_ids": 284
+   "unique_ids": 282
   },
   "linkedin": {
-   "at": "2026-12-16T09:19:23.460787+00:00",
+   "at": "2026-12-16T09:29:23.441988+00:00",
    "error": "",
    "fetched": 10,
    "newest_posted": "2026-12-16",
    "oldest_posted": "2026-12-15",
    "sample_titles": [
-    "Data Analyst Intern - Group Service",
-    "Master Data Intern",
+    "SOC Analyst L1 Intern",
     "Operations Intern - Virtual Training Data Preparation",
-    "Intern - Professional",
-    "EIC Intern - Strategic Consulting, Jakarta, Indonesia"
+    "Intern - Development Control Officer",
+    "Master Data Intern",
+    "Intern - Professional"
    ],
    "unique_ids": 10
   }
