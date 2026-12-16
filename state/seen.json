@@ -15,30 +15,30 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797415283.7995787,
+  "kalibrr": 1797415403.342706,
   "linkedin": 1797415163.6919014
  },
  "last_run": {
-  "at": "2026-12-16T10:01:23.799547+00:00",
+  "at": "2026-12-16T10:03:23.342684+00:00",
   "checked": [
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 1,
+  "passed_filter": 3,
   "profile_loaded": true,
   "skipped_old": 0
  },
  "query_diag": {
   "kalibrr:intern": {
-   "count": 264,
-   "n": 264,
-   "newest": "2026-12-16T09:20:27.377159+00:00",
+   "count": 265,
+   "n": 265,
+   "newest": "2026-12-16T10:01:44.100996+00:00",
    "pages": 6
   },
   "kalibrr:magang": {
-   "count": 22,
-   "n": 22,
-   "newest": "2026-12-16T03:00:34.495972+00:00",
+   "count": 23,
+   "n": 23,
+   "newest": "2026-12-16T10:01:44.100996+00:00",
    "pages": 1
   }
  },
@@ -114,10 +114,10 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-16T10:01:23.799547+00:00",
+   "at": "2026-12-16T10:03:23.342684+00:00",
    "error": "",
-   "fetched": 286,
-   "newest_posted": "2026-12-16T09:20:27.377159+00:00",
+   "fetched": 288,
+   "newest_posted": "2026-12-16T10:01:44.100996+00:00",
    "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
    "sample_titles": [
     "Finance Intern",
@@ -126,7 +126,7 @@
     "Compliance Intern",
     "Demand Planning Intern"
    ],
-   "unique_ids": 284
+   "unique_ids": 285
   },
   "linkedin": {
    "at": "2026-12-16T09:59:23.691879+00:00",
