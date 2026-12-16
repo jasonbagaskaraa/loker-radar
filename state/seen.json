@@ -9,22 +9,23 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 4,
+   "fails": 0,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797401843.57403,
-  "linkedin": 1797401363.832383
+  "kalibrr": 1797401963.37694,
+  "linkedin": 1797401963.37694
  },
  "last_run": {
-  "at": "2026-12-16T06:17:23.574007+00:00",
+  "at": "2026-12-16T06:19:23.376917+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 1,
+  "passed_filter": 4,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -108,7 +109,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-16T06:17:23.574007+00:00",
+   "at": "2026-12-16T06:19:23.376917+00:00",
    "error": "",
    "fetched": 281,
    "newest_posted": "2026-12-16T03:57:50.695319+00:00",
@@ -123,13 +124,19 @@
    "unique_ids": 279
   },
   "linkedin": {
-   "at": "2026-12-16T06:09:23.832361+00:00",
-   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "at": "2026-12-16T06:19:23.376917+00:00",
+   "error": "",
+   "fetched": 10,
+   "newest_posted": "2026-12-16",
+   "oldest_posted": "2026-12-15",
+   "sample_titles": [
+    "Data Analyst Intern - Group Service",
+    "Master Data Intern",
+    "Operations Intern - Virtual Training Data Preparation",
+    "Intern - Professional",
+    "Research Intern"
+   ],
+   "unique_ids": 10
   }
  }
 }
