@@ -15,12 +15,13 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797431257.3670816,
-  "linkedin": 1797430777.3435187
+  "kalibrr": 1797431378.1496522,
+  "linkedin": 1797431378.1496522
  },
  "last_run": {
-  "at": "2026-12-16T14:27:37.367060+00:00",
+  "at": "2026-12-16T14:29:38.149631+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -114,7 +115,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-16T14:27:37.367060+00:00",
+   "at": "2026-12-16T14:29:38.149631+00:00",
    "error": "",
    "fetched": 288,
    "newest_posted": "2026-12-16T10:01:44.100996+00:00",
@@ -129,17 +130,17 @@
    "unique_ids": 285
   },
   "linkedin": {
-   "at": "2026-12-16T14:19:37.343487+00:00",
+   "at": "2026-12-16T14:29:38.149631+00:00",
    "error": "",
    "fetched": 10,
    "newest_posted": "2026-12-16",
    "oldest_posted": "2026-12-15",
    "sample_titles": [
+    "SOC Analyst L1 Intern",
+    "Intern - Development Control Officer",
     "Intern - Professional",
-    "Business Operations Project Intern (TikTok Shop by Tokopedia) - 2026 Start",
     "Operations Support (JD YOUNG Internship Program)",
-    "CRM Internship",
-    "Internship Program - Infineon Technologies Batam"
+    "CRM Internship"
    ],
    "unique_ids": 10
   }
