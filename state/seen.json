@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797419844.7348063,
-  "linkedin": 1797419365.0688832
+  "kalibrr": 1797419964.4824631,
+  "linkedin": 1797419964.4824631
  },
  "last_run": {
-  "at": "2026-12-16T11:17:24.734783+00:00",
+  "at": "2026-12-16T11:19:24.482442+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 3,
+  "passed_filter": 5,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -114,7 +115,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-16T11:17:24.734783+00:00",
+   "at": "2026-12-16T11:19:24.482442+00:00",
    "error": "",
    "fetched": 288,
    "newest_posted": "2026-12-16T10:01:44.100996+00:00",
@@ -126,21 +127,22 @@
     "Compliance Intern",
     "Demand Planning Intern"
    ],
-   "unique_ids": 285
+   "unique_ids": 284
   },
   "linkedin": {
-   "at": "2026-12-16T11:09:25.068861+00:00",
+   "at": "2026-12-16T11:19:24.482442+00:00",
    "error": "",
-   "fetched": 4,
+   "fetched": 10,
    "newest_posted": "2026-12-16",
    "oldest_posted": "2026-12-15",
    "sample_titles": [
-    "Intern - Development Control Officer",
-    "SOC Analyst L1 Intern",
+    "Data Analyst Intern - Group Service",
+    "Master Data Intern",
     "Intern - Professional",
-    "Master Data Intern"
+    "Business Operations Project Intern (TikTok Shop by Tokopedia) - 2026 Start",
+    "Operations Support (JD YOUNG Internship Program)"
    ],
-   "unique_ids": 4
+   "unique_ids": 10
   }
  }
 }
