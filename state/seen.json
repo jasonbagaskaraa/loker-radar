@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797409643.6499577,
-  "linkedin": 1797409163.9990385
+  "kalibrr": 1797409763.6444244,
+  "linkedin": 1797409763.6444244
  },
  "last_run": {
-  "at": "2026-12-16T08:27:23.649934+00:00",
+  "at": "2026-12-16T08:29:23.644402+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -112,7 +113,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-16T08:27:23.649934+00:00",
+   "at": "2026-12-16T08:29:23.644402+00:00",
    "error": "",
    "fetched": 283,
    "newest_posted": "2026-12-16T07:25:07.161911+00:00",
@@ -127,19 +128,13 @@
    "unique_ids": 280
   },
   "linkedin": {
-   "at": "2026-12-16T08:19:23.999016+00:00",
-   "error": "",
-   "fetched": 10,
-   "newest_posted": "2026-12-16",
-   "oldest_posted": "2026-12-15",
-   "sample_titles": [
-    "Data Analyst Intern - Group Service",
-    "Master Data Intern",
-    "Operations Intern - Virtual Training Data Preparation",
-    "Intern - Professional",
-    "Strategy & Growth Intern"
-   ],
-   "unique_ids": 10
+   "at": "2026-12-16T08:29:23.644402+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
