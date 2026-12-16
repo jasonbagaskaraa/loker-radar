@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797417444.3169863,
-  "linkedin": 1797416964.2759643
+  "kalibrr": 1797417564.9581006,
+  "linkedin": 1797417564.9581006
  },
  "last_run": {
-  "at": "2026-12-16T10:37:24.316965+00:00",
+  "at": "2026-12-16T10:39:24.958077+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -114,7 +115,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-16T10:37:24.316965+00:00",
+   "at": "2026-12-16T10:39:24.958077+00:00",
    "error": "",
    "fetched": 288,
    "newest_posted": "2026-12-16T10:01:44.100996+00:00",
@@ -129,19 +130,13 @@
    "unique_ids": 285
   },
   "linkedin": {
-   "at": "2026-12-16T10:29:24.275943+00:00",
-   "error": "",
-   "fetched": 10,
-   "newest_posted": "2026-12-16",
-   "oldest_posted": "2026-12-15",
-   "sample_titles": [
-    "SOC Analyst L1 Intern",
-    "Operations Intern - Virtual Training Data Preparation",
-    "Intern - Development Control Officer",
-    "Master Data Intern",
-    "Intern - Professional"
-   ],
-   "unique_ids": 10
+   "at": "2026-12-16T10:39:24.958077+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
