@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 2,
+   "fails": 0,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797437857.409077,
-  "linkedin": 1797437377.4751225
+  "kalibrr": 1797437977.3948908,
+  "linkedin": 1797437977.3948908
  },
  "last_run": {
-  "at": "2026-12-16T16:17:37.409054+00:00",
+  "at": "2026-12-16T16:19:37.394871+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -114,7 +115,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-16T16:17:37.409054+00:00",
+   "at": "2026-12-16T16:19:37.394871+00:00",
    "error": "",
    "fetched": 288,
    "newest_posted": "2026-12-16T10:01:44.100996+00:00",
@@ -129,13 +130,19 @@
    "unique_ids": 285
   },
   "linkedin": {
-   "at": "2026-12-16T16:09:37.475099+00:00",
-   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "at": "2026-12-16T16:19:37.394871+00:00",
+   "error": "",
+   "fetched": 10,
+   "newest_posted": "2026-12-16",
+   "oldest_posted": "2026-12-15",
+   "sample_titles": [
+    "Intern - Professional",
+    "Business Operations Project Intern (TikTok Shop by Tokopedia) - 2026 Start",
+    "Operations Support (JD YOUNG Internship Program)",
+    "CRM Internship",
+    "Internship Program - Infineon Technologies Batam"
+   ],
+   "unique_ids": 10
   }
  }
 }
