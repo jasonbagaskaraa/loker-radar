@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797383227.1576483,
-  "linkedin": 1797382747.5520499
+  "kalibrr": 1797383348.0999985,
+  "linkedin": 1797383348.0999985
  },
  "last_run": {
-  "at": "2026-12-16T01:07:07.157629+00:00",
+  "at": "2026-12-16T01:09:08.099975+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 2,
+  "passed_filter": 5,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -108,7 +109,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-16T01:07:07.157629+00:00",
+   "at": "2026-12-16T01:09:08.099975+00:00",
    "error": "",
    "fetched": 279,
    "newest_posted": "2026-12-15T10:05:07.899819+00:00",
@@ -123,19 +124,19 @@
    "unique_ids": 276
   },
   "linkedin": {
-   "at": "2026-12-16T00:59:07.552031+00:00",
+   "at": "2026-12-16T01:09:08.099975+00:00",
    "error": "",
-   "fetched": 10,
+   "fetched": 6,
    "newest_posted": "2026-12-15",
    "oldest_posted": "2026-12-15",
    "sample_titles": [
     "Laravel Programmer Intern Batch Januari 2027 (PAID)",
-    "SOC Analyst L1 Intern",
     "Operations Intern - Virtual Training Data Preparation",
-    "Master Data Intern",
-    "Project Manager Intern Batch Januari 2027 (PAID)"
+    "SOC Analyst L1 Intern",
+    "Intern - Professional",
+    "Application Developer - Malang (.NET)"
    ],
-   "unique_ids": 10
+   "unique_ids": 6
   }
  }
 }
