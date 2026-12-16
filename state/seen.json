@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797402443.6519527,
-  "linkedin": 1797401963.37694
+  "kalibrr": 1797402563.3114605,
+  "linkedin": 1797402563.3114605
  },
  "last_run": {
-  "at": "2026-12-16T06:27:23.651930+00:00",
+  "at": "2026-12-16T06:29:23.311439+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
-  "matched_new": 0,
-  "passed_filter": 1,
+  "matched_new": 1,
+  "passed_filter": 6,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -73,6 +74,7 @@
   "LinkedIn:4500967724": "2026-12-14T10:37:23.198842+00:00",
   "LinkedIn:4500976495": "2026-12-14T10:57:24.101757+00:00",
   "LinkedIn:4501488166": "2026-12-15T13:18:27.049057+00:00",
+  "LinkedIn:4501891432": "2026-12-16T06:29:23.311439+00:00",
   "LinkedIn:4502633959": "2026-12-15T10:38:13.974724+00:00",
   "x:ai application engineering intern|cloudmile": "2026-12-10T07:13:02.282117+00:00",
   "x:ai content creator paid intern|asa indonesia": "2026-12-08T10:51:20.234040+00:00",
@@ -85,6 +87,7 @@
   "x:devsecops intern next level internship|mekari": "2026-12-05T16:28:49.377148+00:00",
   "x:full stack engineer intern|wolftagon": "2026-12-08T14:31:32.928421+00:00",
   "x:goto financial data scientist intern kyc|goto group": "2026-12-04T13:43:45.595516+00:00",
+  "x:information technology intern|anugrah neo energy materials": "2026-12-16T06:29:23.311439+00:00",
   "x:information technology intern|kyoraku blowmolding indonesia": "2026-12-05T03:05:23.832167+00:00",
   "x:internship post sales master data penjamin kfd|kimia farma": "2026-12-07T06:10:08.233171+00:00",
   "x:it business analyst intern period january 2027|surya semesta internusa": "2026-12-10T12:03:16.150501+00:00",
@@ -108,7 +111,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-16T06:27:23.651930+00:00",
+   "at": "2026-12-16T06:29:23.311439+00:00",
    "error": "",
    "fetched": 281,
    "newest_posted": "2026-12-16T03:57:50.695319+00:00",
@@ -116,24 +119,24 @@
    "sample_titles": [
     "Finance Intern",
     "Recruitment Intern",
-    "Accounting Intern",
     "Compliance Intern",
+    "Accounting Intern",
     "Talent Acquisition Intern"
    ],
    "unique_ids": 279
   },
   "linkedin": {
-   "at": "2026-12-16T06:19:23.376917+00:00",
+   "at": "2026-12-16T06:29:23.311439+00:00",
    "error": "",
    "fetched": 10,
    "newest_posted": "2026-12-16",
    "oldest_posted": "2026-12-15",
    "sample_titles": [
-    "Data Analyst Intern - Group Service",
-    "Master Data Intern",
+    "Information Technology Intern",
+    "Laravel Programmer Intern Batch Januari 2027 (PAID)",
+    "SOC Analyst L1 Intern",
     "Operations Intern - Virtual Training Data Preparation",
-    "Intern - Professional",
-    "Research Intern"
+    "Master Data Intern"
    ],
    "unique_ids": 10
   }
