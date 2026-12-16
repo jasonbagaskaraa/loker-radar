@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 1,
+   "fails": 0,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797464282.9701664,
-  "linkedin": 1797463802.6578088
+  "kalibrr": 1797464402.2609463,
+  "linkedin": 1797464402.2609463
  },
  "last_run": {
-  "at": "2026-12-16T23:38:02.970149+00:00",
+  "at": "2026-12-16T23:40:02.260927+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -114,7 +115,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-16T23:38:02.970149+00:00",
+   "at": "2026-12-16T23:40:02.260927+00:00",
    "error": "",
    "fetched": 287,
    "newest_posted": "2026-12-16T10:01:44.100996+00:00",
@@ -129,13 +130,19 @@
    "unique_ids": 284
   },
   "linkedin": {
-   "at": "2026-12-16T23:30:02.657791+00:00",
-   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "at": "2026-12-16T23:40:02.260927+00:00",
+   "error": "",
+   "fetched": 10,
+   "newest_posted": "2026-12-16",
+   "oldest_posted": "2026-12-16",
+   "sample_titles": [
+    "Engineering Intern - Life Cycle Management (LCM)",
+    "Business Operations Project Intern (TikTok Shop by Tokopedia) - 2026 Start",
+    "Intern - Central Processing Unit",
+    "Apprenticeship - Customer Management",
+    "Operations Support (JD YOUNG Internship Program)"
+   ],
+   "unique_ids": 10
   }
  }
 }
