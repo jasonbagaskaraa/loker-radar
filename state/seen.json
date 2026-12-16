@@ -5,26 +5,27 @@
    "warned": false
   },
   "kalibrr": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797454070.5336852,
-  "linkedin": 1797453590.9963825
+  "kalibrr": 1797454190.5563924,
+  "linkedin": 1797454190.5563924
  },
  "last_run": {
-  "at": "2026-12-16T20:47:50.533673+00:00",
+  "at": "2026-12-16T20:49:50.556380+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 3,
+  "passed_filter": 0,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -114,32 +115,22 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-16T20:47:50.533673+00:00",
-   "error": "",
-   "fetched": 287,
-   "newest_posted": "2026-12-16T10:01:44.100996+00:00",
-   "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
-   "sample_titles": [
-    "Finance Intern",
-    "Recruitment Intern",
-    "Accounting Intern",
-    "Compliance Intern",
-    "Demand Planning Intern"
-   ],
-   "unique_ids": 284
+   "at": "2026-12-16T20:49:50.556380+00:00",
+   "error": "HTTP 521 dari https://www.kalibrr.com/kjs/job_board/search?limit=50&offset=0&text=intern&count",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   },
   "linkedin": {
-   "at": "2026-12-16T20:39:50.996370+00:00",
-   "error": "",
-   "fetched": 3,
-   "newest_posted": "2026-12-16",
-   "oldest_posted": "2026-12-16",
-   "sample_titles": [
-    "Intern - Development Control Officer",
-    "Digital Operations Engineer",
-    "Internship Program - Infineon Technologies Batam"
-   ],
-   "unique_ids": 3
+   "at": "2026-12-16T20:49:50.556380+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
