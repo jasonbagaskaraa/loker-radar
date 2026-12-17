@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797465483.0886717,
-  "linkedin": 1797465003.0874999
+  "kalibrr": 1797465602.6643538,
+  "linkedin": 1797465602.6643538
  },
  "last_run": {
-  "at": "2026-12-16T23:58:03.088654+00:00",
+  "at": "2026-12-17T00:00:02.664334+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -114,7 +115,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-16T23:58:03.088654+00:00",
+   "at": "2026-12-17T00:00:02.664334+00:00",
    "error": "",
    "fetched": 287,
    "newest_posted": "2026-12-16T10:01:44.100996+00:00",
@@ -129,19 +130,13 @@
    "unique_ids": 284
   },
   "linkedin": {
-   "at": "2026-12-16T23:50:03.087481+00:00",
-   "error": "",
-   "fetched": 10,
-   "newest_posted": "2026-12-16",
-   "oldest_posted": "2026-12-16",
-   "sample_titles": [
-    "Intern - Development Control Officer",
-    "5. Support Teknisi",
-    "Apprenticeship - PRUBuilder Operations Support",
-    "Apprenticeship - Customer Management",
-    "Operations Support (JD YOUNG Internship Program)"
-   ],
-   "unique_ids": 10
+   "at": "2026-12-17T00:00:02.664334+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
