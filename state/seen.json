@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797544122.6176965,
-  "linkedin": 1797543642.2376769
+  "kalibrr": 1797544243.0128076,
+  "linkedin": 1797544243.0128076
  },
  "last_run": {
-  "at": "2026-12-17T21:48:42.617680+00:00",
+  "at": "2026-12-17T21:50:43.012790+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 3,
+  "passed_filter": 6,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -122,7 +123,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-17T21:48:42.617680+00:00",
+   "at": "2026-12-17T21:50:43.012790+00:00",
    "error": "",
    "fetched": 288,
    "newest_posted": "2026-12-17T18:36:31.745679+00:00",
@@ -134,20 +135,20 @@
     "Compliance Intern",
     "Demand Planning Intern"
    ],
-   "unique_ids": 285
+   "unique_ids": 284
   },
   "linkedin": {
-   "at": "2026-12-17T21:40:42.237655+00:00",
+   "at": "2026-12-17T21:50:43.012790+00:00",
    "error": "",
    "fetched": 10,
    "newest_posted": "2026-12-17",
-   "oldest_posted": "2026-12-16",
+   "oldest_posted": "2026-12-17",
    "sample_titles": [
-    "Engineering Intern - Life Cycle Management (LCM)",
-    "Business Development Intern",
-    "Brand Specialist Intern (Urban View)",
-    "Finance - L’Oréal Internship 2027",
-    "Impact Internship - Operations (IWS) January Intake 2027"
+    "IT Intern",
+    "IT Infrastructure Intern",
+    "Impact Internship - Operations (IWS) January Intake 2027",
+    "Development Control Officer Intern",
+    "Mobile Application Developer"
    ],
    "unique_ids": 10
   }
