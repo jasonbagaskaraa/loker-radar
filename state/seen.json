@@ -15,12 +15,13 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797485899.1876414,
-  "linkedin": 1797485418.4727237
+  "kalibrr": 1797486018.4290843,
+  "linkedin": 1797486018.4290843
  },
  "last_run": {
-  "at": "2026-12-17T05:38:19.187624+00:00",
+  "at": "2026-12-17T05:40:18.429066+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -116,7 +117,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-17T05:38:19.187624+00:00",
+   "at": "2026-12-17T05:40:18.429066+00:00",
    "error": "",
    "fetched": 287,
    "newest_posted": "2026-12-17T04:08:02.017007+00:00",
@@ -128,20 +129,22 @@
     "Compliance Intern",
     "Demand Planning Intern"
    ],
-   "unique_ids": 281
+   "unique_ids": 284
   },
   "linkedin": {
-   "at": "2026-12-17T05:30:18.472707+00:00",
+   "at": "2026-12-17T05:40:18.429066+00:00",
    "error": "",
-   "fetched": 3,
+   "fetched": 10,
    "newest_posted": "2026-12-17",
    "oldest_posted": "2026-12-16",
    "sample_titles": [
-    "IoT Engineer Intern",
-    "Quality Assurance Internship",
-    "Internship Program - Infineon Technologies Batam"
+    "Engineering Intern - Life Cycle Management (LCM)",
+    "Brand Specialist Intern (Urban View)",
+    "Finance - L’Oréal Internship 2027",
+    "Intern - Central Processing Unit",
+    "Apprenticeship - Customer Management"
    ],
-   "unique_ids": 3
+   "unique_ids": 10
   }
  }
 }
