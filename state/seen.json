@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797481082.2620687,
-  "linkedin": 1797480602.9479592
+  "kalibrr": 1797481202.4763856,
+  "linkedin": 1797481202.4763856
  },
  "last_run": {
-  "at": "2026-12-17T04:18:02.262049+00:00",
+  "at": "2026-12-17T04:20:02.476368+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
-  "matched_new": 0,
-  "passed_filter": 3,
+  "matched_new": 1,
+  "passed_filter": 4,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -46,6 +47,7 @@
   "Kalibrr:262857": "2026-12-16T09:33:23.945650+00:00",
   "Kalibrr:273000": "2026-12-09T03:42:01.194319+00:00",
   "Kalibrr:276882": "2026-12-14T11:09:23.360444+00:00",
+  "LinkedIn:4328960607": "2026-12-17T04:20:02.476368+00:00",
   "LinkedIn:4479300586": "2026-12-08T14:31:32.928421+00:00",
   "LinkedIn:4496146344": "2026-12-05T16:28:49.377148+00:00",
   "LinkedIn:4496149223": "2026-12-05T16:28:49.377148+00:00",
@@ -107,6 +109,7 @@
   "x:operations intern virtual training data preparation|hm sampoerna": "2026-12-15T10:38:13.974724+00:00",
   "x:performance data management internship|bank digital bca bca digital": "2026-12-11T20:44:27.290410+00:00",
   "x:product intern user research data|tuntun sekuritas indonesia": "2026-12-11T08:43:55.264567+00:00",
+  "x:quality assurance internship|wahana meditek indonesia": "2026-12-17T04:20:02.476368+00:00",
   "x:software engineer intern|astrnt": "2026-12-04T13:43:45.595516+00:00",
   "x:software engineer intern|dexa group": "2026-12-10T20:23:29.992022+00:00",
   "x:tencent cloud ai native solution architecture intern 6 months indonesia|tencent": "2026-12-04T13:43:45.595516+00:00",
@@ -114,7 +117,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-17T04:18:02.262049+00:00",
+   "at": "2026-12-17T04:20:02.476368+00:00",
    "error": "",
    "fetched": 287,
    "newest_posted": "2026-12-17T04:08:02.017007+00:00",
@@ -126,20 +129,20 @@
     "Compliance Intern",
     "Demand Planning Intern"
    ],
-   "unique_ids": 284
+   "unique_ids": 283
   },
   "linkedin": {
-   "at": "2026-12-17T04:10:02.947941+00:00",
+   "at": "2026-12-17T04:20:02.476368+00:00",
    "error": "",
    "fetched": 10,
    "newest_posted": "2026-12-17",
    "oldest_posted": "2026-12-16",
    "sample_titles": [
-    "Engineering Intern - Life Cycle Management (LCM)",
-    "Intern - Central Processing Unit",
-    "Apprenticeship - Customer Management",
-    "Operations Support (JD YOUNG Internship Program)",
-    "Internship Program - Infineon Technologies Batam"
+    "Intern - Development Control Officer",
+    "5. Support Teknisi",
+    "Quality Assurance Internship",
+    "IoT Engineer Intern",
+    "UI/UX Designer Intern (2month)"
    ],
    "unique_ids": 10
   }
