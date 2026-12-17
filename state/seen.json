@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797508110.1443558,
-  "linkedin": 1797507630.0655684
+  "kalibrr": 1797508230.0311263,
+  "linkedin": 1797508230.0311263
  },
  "last_run": {
-  "at": "2026-12-17T11:48:30.144336+00:00",
+  "at": "2026-12-17T11:50:30.031106+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
-  "matched_new": 0,
-  "passed_filter": 3,
+  "matched_new": 1,
+  "passed_filter": 6,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -48,6 +49,7 @@
   "Kalibrr:276882": "2026-12-14T11:09:23.360444+00:00",
   "LinkedIn:4328960607": "2026-12-17T04:20:02.476368+00:00",
   "LinkedIn:4479300586": "2026-12-08T14:31:32.928421+00:00",
+  "LinkedIn:4484666860": "2026-12-17T11:50:30.031106+00:00",
   "LinkedIn:4496146344": "2026-12-05T16:28:49.377148+00:00",
   "LinkedIn:4496149223": "2026-12-05T16:28:49.377148+00:00",
   "LinkedIn:4497373701": "2026-12-04T13:43:45.595516+00:00",
@@ -99,6 +101,7 @@
   "x:it engineer intern|kpn corp": "2026-12-10T04:22:51.940072+00:00",
   "x:it governance strategy intern|kawasan industri indonesia": "2026-12-09T03:42:01.194319+00:00",
   "x:it helpdesk intern a176753|ai rudder": "2026-12-07T05:50:08.462758+00:00",
+  "x:it infrastructure intern|ntt data": "2026-12-17T11:50:30.031106+00:00",
   "x:it intern period january 2027|surya semesta internusa": "2026-12-09T12:02:15.179117+00:00",
   "x:it intern|app group": "2026-12-14T10:37:23.198842+00:00",
   "x:it security intern|dans multi pro": "2026-12-14T11:09:23.360444+00:00",
@@ -118,7 +121,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-17T11:48:30.144336+00:00",
+   "at": "2026-12-17T11:50:30.031106+00:00",
    "error": "",
    "fetched": 289,
    "newest_posted": "2026-12-17T08:57:49.641958+00:00",
@@ -130,20 +133,20 @@
     "Compliance Intern",
     "Demand Planning Intern"
    ],
-   "unique_ids": 286
+   "unique_ids": 285
   },
   "linkedin": {
-   "at": "2026-12-17T11:40:30.065550+00:00",
+   "at": "2026-12-17T11:50:30.031106+00:00",
    "error": "",
    "fetched": 10,
    "newest_posted": "2026-12-17",
    "oldest_posted": "2026-12-16",
    "sample_titles": [
-    "Engineering Intern - Life Cycle Management (LCM)",
-    "Brand Specialist Intern (Urban View)",
-    "Finance - L’Oréal Internship 2027",
-    "Sales Support (JD YOUNG Internship Program) (Open)",
-    "Intern - Central Processing Unit"
+    "IT Support Intern",
+    "IT Infrastructure Intern",
+    "Development Control Officer Intern",
+    "5. Support Teknisi",
+    "Mobile Application Developer"
    ],
    "unique_ids": 10
   }
