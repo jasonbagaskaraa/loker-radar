@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 1,
+   "fails": 0,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797538122.4829888,
-  "linkedin": 1797537642.5256264
+  "kalibrr": 1797538242.9510982,
+  "linkedin": 1797538242.9510982
  },
  "last_run": {
-  "at": "2026-12-17T20:08:42.482971+00:00",
+  "at": "2026-12-17T20:10:42.951081+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -122,7 +123,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-17T20:08:42.482971+00:00",
+   "at": "2026-12-17T20:10:42.951081+00:00",
    "error": "",
    "fetched": 288,
    "newest_posted": "2026-12-17T18:36:31.745679+00:00",
@@ -134,16 +135,22 @@
     "Compliance Intern",
     "Demand Planning Intern"
    ],
-   "unique_ids": 270
+   "unique_ids": 244
   },
   "linkedin": {
-   "at": "2026-12-17T20:00:42.525607+00:00",
-   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "at": "2026-12-17T20:10:42.951081+00:00",
+   "error": "",
+   "fetched": 10,
+   "newest_posted": "2026-12-17",
+   "oldest_posted": "2026-12-16",
+   "sample_titles": [
+    "Engineering Intern - Life Cycle Management (LCM)",
+    "Business Development Intern",
+    "Brand Specialist Intern (Urban View)",
+    "Finance - L’Oréal Internship 2027",
+    "Impact Internship - Operations (IWS) January Intake 2027"
+   ],
+   "unique_ids": 10
   }
  }
 }
