@@ -9,22 +9,23 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 5,
+   "fails": 0,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797495498.2096574,
-  "linkedin": 1797495018.6733556
+  "kalibrr": 1797495618.2148788,
+  "linkedin": 1797495618.2148788
  },
  "last_run": {
-  "at": "2026-12-17T08:18:18.209641+00:00",
+  "at": "2026-12-17T08:20:18.214861+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 3,
+  "passed_filter": 4,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -116,7 +117,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-17T08:18:18.209641+00:00",
+   "at": "2026-12-17T08:20:18.214861+00:00",
    "error": "",
    "fetched": 288,
    "newest_posted": "2026-12-17T07:35:46.554103+00:00",
@@ -128,16 +129,22 @@
     "Compliance Intern",
     "Demand Planning Intern"
    ],
-   "unique_ids": 285
+   "unique_ids": 283
   },
   "linkedin": {
-   "at": "2026-12-17T08:10:18.673339+00:00",
-   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "at": "2026-12-17T08:20:18.214861+00:00",
+   "error": "",
+   "fetched": 10,
+   "newest_posted": "2026-12-17",
+   "oldest_posted": "2026-12-16",
+   "sample_titles": [
+    "5. Support Teknisi",
+    "Quality Assurance Internship",
+    "IoT Engineer Intern",
+    "UI/UX Designer Intern (2month).",
+    "Apprenticeship - PRUBuilder Operations Support"
+   ],
+   "unique_ids": 10
   }
  }
 }
