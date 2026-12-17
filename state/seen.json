@@ -9,22 +9,23 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 2,
+   "fails": 0,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797497298.586493,
-  "linkedin": 1797496818.7010608
+  "kalibrr": 1797497419.2055318,
+  "linkedin": 1797497419.2055318
  },
  "last_run": {
-  "at": "2026-12-17T08:48:18.586478+00:00",
+  "at": "2026-12-17T08:50:19.205516+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 3,
+  "passed_filter": 4,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -116,7 +117,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-17T08:48:18.586478+00:00",
+   "at": "2026-12-17T08:50:19.205516+00:00",
    "error": "",
    "fetched": 289,
    "newest_posted": "2026-12-17T08:25:14.855931+00:00",
@@ -128,16 +129,22 @@
     "Compliance Intern",
     "Demand Planning Intern"
    ],
-   "unique_ids": 286
+   "unique_ids": 285
   },
   "linkedin": {
-   "at": "2026-12-17T08:40:18.701042+00:00",
-   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "at": "2026-12-17T08:50:19.205516+00:00",
+   "error": "",
+   "fetched": 10,
+   "newest_posted": "2026-12-17",
+   "oldest_posted": "2026-12-16",
+   "sample_titles": [
+    "Development Control Officer Intern",
+    "5. Support Teknisi",
+    "Quality Assurance Internship",
+    "IoT Engineer Intern",
+    "UI/UX Designer Intern (2month)."
+   ],
+   "unique_ids": 10
   }
  }
 }
