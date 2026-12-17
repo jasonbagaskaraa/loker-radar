@@ -9,22 +9,23 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 1,
+   "fails": 0,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797485298.9927738,
-  "linkedin": 1797484818.749124
+  "kalibrr": 1797485418.4727237,
+  "linkedin": 1797485418.4727237
  },
  "last_run": {
-  "at": "2026-12-17T05:28:18.992756+00:00",
+  "at": "2026-12-17T05:30:18.472707+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 3,
+  "passed_filter": 4,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -32,7 +33,7 @@
   "kalibrr:intern": {
    "count": 264,
    "n": 264,
-   "newest": "2026-12-17T04:08:02.017007+00:00",
+   "newest": "2026-12-17T02:09:19.554281+00:00",
    "pages": 6
   },
   "kalibrr:magang": {
@@ -116,10 +117,10 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-17T05:28:18.992756+00:00",
+   "at": "2026-12-17T05:30:18.472707+00:00",
    "error": "",
    "fetched": 287,
-   "newest_posted": "2026-12-17T04:08:02.017007+00:00",
+   "newest_posted": "2026-12-17T02:09:19.554281+00:00",
    "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
    "sample_titles": [
     "Finance Intern",
@@ -128,16 +129,20 @@
     "Compliance Intern",
     "Demand Planning Intern"
    ],
-   "unique_ids": 284
+   "unique_ids": 281
   },
   "linkedin": {
-   "at": "2026-12-17T05:20:18.749106+00:00",
-   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "at": "2026-12-17T05:30:18.472707+00:00",
+   "error": "",
+   "fetched": 3,
+   "newest_posted": "2026-12-17",
+   "oldest_posted": "2026-12-16",
+   "sample_titles": [
+    "IoT Engineer Intern",
+    "Quality Assurance Internship",
+    "Internship Program - Infineon Technologies Batam"
+   ],
+   "unique_ids": 3
   }
  }
 }
