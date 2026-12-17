@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797518311.2159042,
-  "linkedin": 1797517832.0582674
+  "kalibrr": 1797518431.866714,
+  "linkedin": 1797518431.866714
  },
  "last_run": {
-  "at": "2026-12-17T14:38:31.215886+00:00",
+  "at": "2026-12-17T14:40:31.866694+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -122,7 +123,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-17T14:38:31.215886+00:00",
+   "at": "2026-12-17T14:40:31.866694+00:00",
    "error": "",
    "fetched": 289,
    "newest_posted": "2026-12-17T08:57:49.641958+00:00",
@@ -134,21 +135,16 @@
     "Compliance Intern",
     "Demand Planning Intern"
    ],
-   "unique_ids": 238
+   "unique_ids": 285
   },
   "linkedin": {
-   "at": "2026-12-17T14:30:32.058249+00:00",
-   "error": "",
-   "fetched": 4,
-   "newest_posted": "2026-12-17",
-   "oldest_posted": "2026-12-17",
-   "sample_titles": [
-    "Mobile Application Developer",
-    "Development Control Officer Intern",
-    "Quality Assurance Internship",
-    "IT Intern"
-   ],
-   "unique_ids": 4
+   "at": "2026-12-17T14:40:31.866694+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
