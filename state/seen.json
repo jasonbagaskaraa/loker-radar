@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 2,
+   "fails": 0,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797466682.3416274,
-  "linkedin": 1797466202.7093043
+  "kalibrr": 1797466802.3004446,
+  "linkedin": 1797466802.3004446
  },
  "last_run": {
-  "at": "2026-12-17T00:18:02.341609+00:00",
+  "at": "2026-12-17T00:20:02.300426+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -114,7 +115,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-17T00:18:02.341609+00:00",
+   "at": "2026-12-17T00:20:02.300426+00:00",
    "error": "",
    "fetched": 287,
    "newest_posted": "2026-12-16T10:01:44.100996+00:00",
@@ -129,13 +130,19 @@
    "unique_ids": 284
   },
   "linkedin": {
-   "at": "2026-12-17T00:10:02.709284+00:00",
-   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "at": "2026-12-17T00:20:02.300426+00:00",
+   "error": "",
+   "fetched": 10,
+   "newest_posted": "2026-12-16",
+   "oldest_posted": "2026-12-16",
+   "sample_titles": [
+    "Intern - Development Control Officer",
+    "5. Support Teknisi",
+    "Apprenticeship - PRUBuilder Operations Support",
+    "Apprenticeship - Customer Management",
+    "Operations Support (JD YOUNG Internship Program)"
+   ],
+   "unique_ids": 10
   }
  }
 }
