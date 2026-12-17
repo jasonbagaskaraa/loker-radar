@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797525511.3485699,
-  "linkedin": 1797525031.803767
+  "kalibrr": 1797525642.7910078,
+  "linkedin": 1797525642.7910078
  },
  "last_run": {
-  "at": "2026-12-17T16:38:31.348549+00:00",
+  "at": "2026-12-17T16:40:42.790987+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -122,7 +123,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-17T16:38:31.348549+00:00",
+   "at": "2026-12-17T16:40:42.790987+00:00",
    "error": "",
    "fetched": 289,
    "newest_posted": "2026-12-17T08:57:49.641958+00:00",
@@ -137,19 +138,13 @@
    "unique_ids": 286
   },
   "linkedin": {
-   "at": "2026-12-17T16:30:31.803749+00:00",
-   "error": "",
-   "fetched": 5,
-   "newest_posted": "2026-12-17",
-   "oldest_posted": "2026-12-17",
-   "sample_titles": [
-    "Mobile Application Developer",
-    "Development Control Officer Intern",
-    "Impact Internship - Operations (IWS) January Intake 2027",
-    "Quality Assurance Internship",
-    "IT Intern"
-   ],
-   "unique_ids": 5
+   "at": "2026-12-17T16:40:42.790987+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
