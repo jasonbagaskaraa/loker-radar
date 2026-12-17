@@ -15,12 +15,13 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797478083.0354724,
-  "linkedin": 1797477602.9324076
+  "kalibrr": 1797478203.1144867,
+  "linkedin": 1797478203.1144867
  },
  "last_run": {
-  "at": "2026-12-17T03:28:03.035454+00:00",
+  "at": "2026-12-17T03:30:03.114468+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -114,7 +115,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-17T03:28:03.035454+00:00",
+   "at": "2026-12-17T03:30:03.114468+00:00",
    "error": "",
    "fetched": 286,
    "newest_posted": "2026-12-17T02:09:19.554281+00:00",
@@ -129,19 +130,17 @@
    "unique_ids": 283
   },
   "linkedin": {
-   "at": "2026-12-17T03:20:02.932388+00:00",
+   "at": "2026-12-17T03:30:03.114468+00:00",
    "error": "",
-   "fetched": 10,
+   "fetched": 3,
    "newest_posted": "2026-12-17",
    "oldest_posted": "2026-12-16",
    "sample_titles": [
-    "Intern - Development Control Officer",
-    "5. Support Teknisi",
     "IoT Engineer Intern",
-    "UI/UX Designer Intern (2month)",
-    "Apprenticeship - PRUBuilder Operations Support"
+    "Intern - Development Control Officer",
+    "Internship Program - Infineon Technologies Batam"
    ],
-   "unique_ids": 10
+   "unique_ids": 3
   }
  }
 }
