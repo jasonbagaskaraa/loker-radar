@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 1,
+   "fails": 2,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797534522.937799,
-  "linkedin": 1797534042.8545492
+  "kalibrr": 1797534642.8887799,
+  "linkedin": 1797534642.8887799
  },
  "last_run": {
-  "at": "2026-12-17T19:08:42.937779+00:00",
+  "at": "2026-12-17T19:10:42.888762+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -32,7 +33,7 @@
   "kalibrr:intern": {
    "count": 265,
    "n": 265,
-   "newest": "2026-12-17T08:57:49.641958+00:00",
+   "newest": "2026-12-17T18:36:31.745679+00:00",
    "pages": 6
   },
   "kalibrr:magang": {
@@ -122,10 +123,10 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-17T19:08:42.937779+00:00",
+   "at": "2026-12-17T19:10:42.888762+00:00",
    "error": "",
    "fetched": 288,
-   "newest_posted": "2026-12-17T08:57:49.641958+00:00",
+   "newest_posted": "2026-12-17T18:36:31.745679+00:00",
    "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
    "sample_titles": [
     "Finance Intern",
@@ -134,10 +135,10 @@
     "Compliance Intern",
     "Demand Planning Intern"
    ],
-   "unique_ids": 243
+   "unique_ids": 283
   },
   "linkedin": {
-   "at": "2026-12-17T19:00:42.854531+00:00",
+   "at": "2026-12-17T19:10:42.888762+00:00",
    "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
    "fetched": 0,
    "newest_posted": "",
