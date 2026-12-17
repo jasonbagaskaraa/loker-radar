@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797497898.3683527,
-  "linkedin": 1797497419.2055318
+  "kalibrr": 1797498019.0507267,
+  "linkedin": 1797498019.0507267
  },
  "last_run": {
-  "at": "2026-12-17T08:58:18.368337+00:00",
+  "at": "2026-12-17T09:00:19.050711+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 3,
+  "passed_filter": 4,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -116,7 +117,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-17T08:58:18.368337+00:00",
+   "at": "2026-12-17T09:00:19.050711+00:00",
    "error": "",
    "fetched": 290,
    "newest_posted": "2026-12-17T08:57:49.641958+00:00",
@@ -131,19 +132,18 @@
    "unique_ids": 287
   },
   "linkedin": {
-   "at": "2026-12-17T08:50:19.205516+00:00",
+   "at": "2026-12-17T09:00:19.050711+00:00",
    "error": "",
-   "fetched": 10,
+   "fetched": 4,
    "newest_posted": "2026-12-17",
    "oldest_posted": "2026-12-16",
    "sample_titles": [
-    "Development Control Officer Intern",
-    "5. Support Teknisi",
-    "Quality Assurance Internship",
     "IoT Engineer Intern",
-    "UI/UX Designer Intern (2month)."
+    "Development Control Officer Intern",
+    "Quality Assurance Internship",
+    "Internship Program - Infineon Technologies Batam"
    ],
-   "unique_ids": 10
+   "unique_ids": 4
   }
  }
 }
