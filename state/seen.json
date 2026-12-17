@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797486498.9052405,
-  "linkedin": 1797486018.4290843
+  "kalibrr": 1797486618.9969628,
+  "linkedin": 1797486618.9969628
  },
  "last_run": {
-  "at": "2026-12-17T05:48:18.905225+00:00",
+  "at": "2026-12-17T05:50:18.996947+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 3,
+  "passed_filter": 4,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -116,7 +117,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-17T05:48:18.905225+00:00",
+   "at": "2026-12-17T05:50:18.996947+00:00",
    "error": "",
    "fetched": 287,
    "newest_posted": "2026-12-17T04:08:02.017007+00:00",
@@ -131,16 +132,16 @@
    "unique_ids": 284
   },
   "linkedin": {
-   "at": "2026-12-17T05:40:18.429066+00:00",
+   "at": "2026-12-17T05:50:18.996947+00:00",
    "error": "",
    "fetched": 10,
    "newest_posted": "2026-12-17",
    "oldest_posted": "2026-12-16",
    "sample_titles": [
-    "Engineering Intern - Life Cycle Management (LCM)",
-    "Brand Specialist Intern (Urban View)",
-    "Finance - L’Oréal Internship 2027",
-    "Intern - Central Processing Unit",
+    "5. Support Teknisi",
+    "Quality Assurance Internship",
+    "IoT Engineer Intern",
+    "Apprenticeship - PRUBuilder Operations Support",
     "Apprenticeship - Customer Management"
    ],
    "unique_ids": 10
