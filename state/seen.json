@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 1,
+   "fails": 0,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797509309.5045903,
-  "linkedin": 1797508829.8969834
+  "kalibrr": 1797509429.3616498,
+  "linkedin": 1797509429.3616498
  },
  "last_run": {
-  "at": "2026-12-17T12:08:29.504572+00:00",
+  "at": "2026-12-17T12:10:29.361627+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -120,7 +121,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-17T12:08:29.504572+00:00",
+   "at": "2026-12-17T12:10:29.361627+00:00",
    "error": "",
    "fetched": 289,
    "newest_posted": "2026-12-17T08:57:49.641958+00:00",
@@ -135,13 +136,19 @@
    "unique_ids": 286
   },
   "linkedin": {
-   "at": "2026-12-17T12:00:29.896963+00:00",
-   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "at": "2026-12-17T12:10:29.361627+00:00",
+   "error": "",
+   "fetched": 10,
+   "newest_posted": "2026-12-17",
+   "oldest_posted": "2026-12-16",
+   "sample_titles": [
+    "Engineering Intern - Life Cycle Management (LCM)",
+    "Brand Specialist Intern (Urban View)",
+    "Finance - L’Oréal Internship 2027",
+    "Sales Support (JD YOUNG Internship Program) (Open)",
+    "Intern - Central Processing Unit"
+   ],
+   "unique_ids": 10
   }
  }
 }
