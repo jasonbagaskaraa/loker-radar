@@ -15,11 +15,11 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797534402.312933,
+  "kalibrr": 1797534522.937799,
   "linkedin": 1797534042.8545492
  },
  "last_run": {
-  "at": "2026-12-17T19:06:42.312913+00:00",
+  "at": "2026-12-17T19:08:42.937779+00:00",
   "checked": [
    "kalibrr"
   ],
@@ -32,7 +32,7 @@
   "kalibrr:intern": {
    "count": 265,
    "n": 265,
-   "newest": "2026-12-17T18:36:31.745679+00:00",
+   "newest": "2026-12-17T08:57:49.641958+00:00",
    "pages": 6
   },
   "kalibrr:magang": {
@@ -122,10 +122,10 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-17T19:06:42.312913+00:00",
+   "at": "2026-12-17T19:08:42.937779+00:00",
    "error": "",
    "fetched": 288,
-   "newest_posted": "2026-12-17T18:36:31.745679+00:00",
+   "newest_posted": "2026-12-17T08:57:49.641958+00:00",
    "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
    "sample_titles": [
     "Finance Intern",
@@ -134,7 +134,7 @@
     "Compliance Intern",
     "Demand Planning Intern"
    ],
-   "unique_ids": 269
+   "unique_ids": 243
   },
   "linkedin": {
    "at": "2026-12-17T19:00:42.854531+00:00",
