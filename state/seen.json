@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797484698.7460513,
-  "linkedin": 1797484219.054537
+  "kalibrr": 1797484818.749124,
+  "linkedin": 1797484818.749124
  },
  "last_run": {
-  "at": "2026-12-17T05:18:18.746035+00:00",
+  "at": "2026-12-17T05:20:18.749106+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -32,7 +33,7 @@
   "kalibrr:intern": {
    "count": 264,
    "n": 264,
-   "newest": "2026-12-17T02:09:19.554281+00:00",
+   "newest": "2026-12-17T04:08:02.017007+00:00",
    "pages": 6
   },
   "kalibrr:magang": {
@@ -116,10 +117,10 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-17T05:18:18.746035+00:00",
+   "at": "2026-12-17T05:20:18.749106+00:00",
    "error": "",
    "fetched": 287,
-   "newest_posted": "2026-12-17T02:09:19.554281+00:00",
+   "newest_posted": "2026-12-17T04:08:02.017007+00:00",
    "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
    "sample_titles": [
     "Finance Intern",
@@ -128,22 +129,16 @@
     "Compliance Intern",
     "Demand Planning Intern"
    ],
-   "unique_ids": 282
+   "unique_ids": 284
   },
   "linkedin": {
-   "at": "2026-12-17T05:10:19.054519+00:00",
-   "error": "",
-   "fetched": 10,
-   "newest_posted": "2026-12-17",
-   "oldest_posted": "2026-12-16",
-   "sample_titles": [
-    "Engineering Intern - Life Cycle Management (LCM)",
-    "Intern - Central Processing Unit",
-    "Apprenticeship - Customer Management",
-    "Operations Support (JD YOUNG Internship Program)",
-    "Internship Program - Infineon Technologies Batam"
-   ],
-   "unique_ids": 10
+   "at": "2026-12-17T05:20:18.749106+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
