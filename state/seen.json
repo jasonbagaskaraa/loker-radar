@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797492498.476512,
-  "linkedin": 1797492018.7357142
+  "kalibrr": 1797492618.6832678,
+  "linkedin": 1797492618.6832678
  },
  "last_run": {
-  "at": "2026-12-17T07:28:18.476496+00:00",
+  "at": "2026-12-17T07:30:18.683251+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -116,7 +117,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-17T07:28:18.476496+00:00",
+   "at": "2026-12-17T07:30:18.683251+00:00",
    "error": "",
    "fetched": 287,
    "newest_posted": "2026-12-17T04:08:02.017007+00:00",
@@ -131,19 +132,13 @@
    "unique_ids": 284
   },
   "linkedin": {
-   "at": "2026-12-17T07:20:18.735699+00:00",
-   "error": "",
-   "fetched": 10,
-   "newest_posted": "2026-12-17",
-   "oldest_posted": "2026-12-16",
-   "sample_titles": [
-    "5. Support Teknisi",
-    "Quality Assurance Internship",
-    "IoT Engineer Intern",
-    "UI/UX Designer Intern (2month).",
-    "Apprenticeship - PRUBuilder Operations Support"
-   ],
-   "unique_ids": 10
+   "at": "2026-12-17T07:30:18.683251+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
