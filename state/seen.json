@@ -15,12 +15,13 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797520111.7902179,
-  "linkedin": 1797519632.1289284
+  "kalibrr": 1797520232.1777892,
+  "linkedin": 1797520232.1777892
  },
  "last_run": {
-  "at": "2026-12-17T15:08:31.790195+00:00",
+  "at": "2026-12-17T15:10:32.177766+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -122,7 +123,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-17T15:08:31.790195+00:00",
+   "at": "2026-12-17T15:10:32.177766+00:00",
    "error": "",
    "fetched": 289,
    "newest_posted": "2026-12-17T08:57:49.641958+00:00",
@@ -134,21 +135,22 @@
     "Compliance Intern",
     "Demand Planning Intern"
    ],
-   "unique_ids": 285
+   "unique_ids": 245
   },
   "linkedin": {
-   "at": "2026-12-17T15:00:32.128908+00:00",
+   "at": "2026-12-17T15:10:32.177766+00:00",
    "error": "",
-   "fetched": 4,
+   "fetched": 10,
    "newest_posted": "2026-12-17",
-   "oldest_posted": "2026-12-17",
+   "oldest_posted": "2026-12-16",
    "sample_titles": [
-    "Mobile Application Developer",
-    "Development Control Officer Intern",
-    "Quality Assurance Internship",
-    "IT Intern"
+    "Engineering Intern - Life Cycle Management (LCM)",
+    "Business Development Intern",
+    "Brand Specialist Intern (Urban View)",
+    "Finance - L’Oréal Internship 2027",
+    "Sales Support (JD YOUNG Internship Program) (Open)"
    ],
-   "unique_ids": 4
+   "unique_ids": 10
   }
  }
 }
