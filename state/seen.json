@@ -15,12 +15,13 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797472082.7918813,
-  "linkedin": 1797471602.3796363
+  "kalibrr": 1797472202.3002088,
+  "linkedin": 1797472202.3002088
  },
  "last_run": {
-  "at": "2026-12-17T01:48:02.791863+00:00",
+  "at": "2026-12-17T01:50:02.300190+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -114,7 +115,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-17T01:48:02.791863+00:00",
+   "at": "2026-12-17T01:50:02.300190+00:00",
    "error": "",
    "fetched": 287,
    "newest_posted": "2026-12-17T01:12:46.244081+00:00",
@@ -129,17 +130,17 @@
    "unique_ids": 284
   },
   "linkedin": {
-   "at": "2026-12-17T01:40:02.379619+00:00",
+   "at": "2026-12-17T01:50:02.300190+00:00",
    "error": "",
    "fetched": 10,
-   "newest_posted": "2026-12-16",
+   "newest_posted": "2026-12-17",
    "oldest_posted": "2026-12-16",
    "sample_titles": [
-    "Engineering Intern - Life Cycle Management (LCM)",
-    "Business Operations Project Intern (TikTok Shop by Tokopedia) - 2026 Start",
-    "Intern - Central Processing Unit",
-    "Apprenticeship - Customer Management",
-    "Operations Support (JD YOUNG Internship Program)"
+    "Intern - Development Control Officer",
+    "5. Support Teknisi",
+    "IoT Engineer Intern",
+    "UI/UX Designer Intern (2month)",
+    "Apprenticeship - PRUBuilder Operations Support"
    ],
    "unique_ids": 10
   }
