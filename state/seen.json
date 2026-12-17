@@ -15,13 +15,12 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797500419.0130556,
+  "kalibrr": 1797500538.8856192,
   "linkedin": 1797500419.0130556
  },
  "last_run": {
-  "at": "2026-12-17T09:40:19.013040+00:00",
+  "at": "2026-12-17T09:42:18.885603+00:00",
   "checked": [
-   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -117,7 +116,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-17T09:40:19.013040+00:00",
+   "at": "2026-12-17T09:42:18.885603+00:00",
    "error": "",
    "fetched": 290,
    "newest_posted": "2026-12-17T08:57:49.641958+00:00",
@@ -129,7 +128,7 @@
     "Compliance Intern",
     "Demand Planning Intern"
    ],
-   "unique_ids": 286
+   "unique_ids": 285
   },
   "linkedin": {
    "at": "2026-12-17T09:40:19.013040+00:00",
