@@ -15,12 +15,13 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797548934.5691278,
-  "linkedin": 1797548454.3073618
+  "kalibrr": 1797549054.2729104,
+  "linkedin": 1797549054.2729104
  },
  "last_run": {
-  "at": "2026-12-17T23:08:54.569109+00:00",
+  "at": "2026-12-17T23:10:54.272894+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -122,7 +123,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-17T23:08:54.569109+00:00",
+   "at": "2026-12-17T23:10:54.272894+00:00",
    "error": "",
    "fetched": 288,
    "newest_posted": "2026-12-17T18:36:31.745679+00:00",
@@ -137,19 +138,19 @@
    "unique_ids": 284
   },
   "linkedin": {
-   "at": "2026-12-17T23:00:54.307343+00:00",
+   "at": "2026-12-17T23:10:54.272894+00:00",
    "error": "",
-   "fetched": 7,
+   "fetched": 10,
    "newest_posted": "2026-12-17",
    "oldest_posted": "2026-12-17",
    "sample_titles": [
-    "Mobile Application Developer",
-    "Development Control Officer Intern",
+    "Business Development Intern",
+    "Brand Specialist Intern (Urban View)",
+    "Finance - L’Oréal Internship 2027",
     "Impact Internship - Operations (IWS) January Intake 2027",
-    "Quality Assurance Internship",
-    "AI Engineer"
+    "Sales Support (JD YOUNG Internship Program) (Open)"
    ],
-   "unique_ids": 7
+   "unique_ids": 10
   }
  }
 }
