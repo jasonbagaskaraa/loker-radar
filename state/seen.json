@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797499098.350567,
-  "linkedin": 1797498619.0895276
+  "kalibrr": 1797499218.2899494,
+  "linkedin": 1797499218.2899494
  },
  "last_run": {
-  "at": "2026-12-17T09:18:18.350550+00:00",
+  "at": "2026-12-17T09:20:18.289933+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 3,
+  "passed_filter": 4,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -116,7 +117,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-17T09:18:18.350550+00:00",
+   "at": "2026-12-17T09:20:18.289933+00:00",
    "error": "",
    "fetched": 290,
    "newest_posted": "2026-12-17T08:57:49.641958+00:00",
@@ -131,17 +132,17 @@
    "unique_ids": 286
   },
   "linkedin": {
-   "at": "2026-12-17T09:10:19.089511+00:00",
+   "at": "2026-12-17T09:20:18.289933+00:00",
    "error": "",
    "fetched": 10,
    "newest_posted": "2026-12-17",
    "oldest_posted": "2026-12-16",
    "sample_titles": [
-    "Engineering Intern - Life Cycle Management (LCM)",
-    "Brand Specialist Intern (Urban View)",
-    "Finance - L’Oréal Internship 2027",
-    "Intern - Central Processing Unit",
-    "Apprenticeship - Customer Management"
+    "Development Control Officer Intern",
+    "5. Support Teknisi",
+    "Quality Assurance Internship",
+    "IoT Engineer Intern",
+    "UI/UX Designer Intern (2month)."
    ],
    "unique_ids": 10
   }
