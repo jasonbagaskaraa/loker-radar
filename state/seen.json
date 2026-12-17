@@ -9,22 +9,23 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 1,
+   "fails": 0,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797488299.201771,
-  "linkedin": 1797487818.621186
+  "kalibrr": 1797488418.3451753,
+  "linkedin": 1797488418.3451753
  },
  "last_run": {
-  "at": "2026-12-17T06:18:19.201755+00:00",
+  "at": "2026-12-17T06:20:18.345159+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 3,
+  "passed_filter": 4,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -116,7 +117,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-17T06:18:19.201755+00:00",
+   "at": "2026-12-17T06:20:18.345159+00:00",
    "error": "",
    "fetched": 287,
    "newest_posted": "2026-12-17T04:08:02.017007+00:00",
@@ -131,13 +132,19 @@
    "unique_ids": 270
   },
   "linkedin": {
-   "at": "2026-12-17T06:10:18.621169+00:00",
-   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "at": "2026-12-17T06:20:18.345159+00:00",
+   "error": "",
+   "fetched": 10,
+   "newest_posted": "2026-12-17",
+   "oldest_posted": "2026-12-16",
+   "sample_titles": [
+    "5. Support Teknisi",
+    "Quality Assurance Internship",
+    "IoT Engineer Intern",
+    "Apprenticeship - PRUBuilder Operations Support",
+    "Apprenticeship - Customer Management"
+   ],
+   "unique_ids": 10
   }
  }
 }
