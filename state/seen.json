@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 1,
+   "fails": 2,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797526122.2861948,
-  "linkedin": 1797525642.7910078
+  "kalibrr": 1797526242.8260696,
+  "linkedin": 1797526242.8260696
  },
  "last_run": {
-  "at": "2026-12-17T16:48:42.286178+00:00",
+  "at": "2026-12-17T16:50:42.826053+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -122,7 +123,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-17T16:48:42.286178+00:00",
+   "at": "2026-12-17T16:50:42.826053+00:00",
    "error": "",
    "fetched": 289,
    "newest_posted": "2026-12-17T08:57:49.641958+00:00",
@@ -134,10 +135,10 @@
     "Compliance Intern",
     "Demand Planning Intern"
    ],
-   "unique_ids": 285
+   "unique_ids": 286
   },
   "linkedin": {
-   "at": "2026-12-17T16:40:42.790987+00:00",
+   "at": "2026-12-17T16:50:42.826053+00:00",
    "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
    "fetched": 0,
    "newest_posted": "",
