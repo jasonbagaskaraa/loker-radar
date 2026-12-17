@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797508709.8965154,
-  "linkedin": 1797508230.0311263
+  "kalibrr": 1797508829.8969834,
+  "linkedin": 1797508829.8969834
  },
  "last_run": {
-  "at": "2026-12-17T11:58:29.896492+00:00",
+  "at": "2026-12-17T12:00:29.896963+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -120,7 +121,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-17T11:58:29.896492+00:00",
+   "at": "2026-12-17T12:00:29.896963+00:00",
    "error": "",
    "fetched": 289,
    "newest_posted": "2026-12-17T08:57:49.641958+00:00",
@@ -135,19 +136,13 @@
    "unique_ids": 285
   },
   "linkedin": {
-   "at": "2026-12-17T11:50:30.031106+00:00",
-   "error": "",
-   "fetched": 10,
-   "newest_posted": "2026-12-17",
-   "oldest_posted": "2026-12-16",
-   "sample_titles": [
-    "IT Support Intern",
-    "IT Infrastructure Intern",
-    "Development Control Officer Intern",
-    "5. Support Teknisi",
-    "Mobile Application Developer"
-   ],
-   "unique_ids": 10
+   "at": "2026-12-17T12:00:29.896963+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
