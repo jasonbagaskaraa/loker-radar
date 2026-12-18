@@ -9,22 +9,23 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 1,
+   "fails": 0,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797596391.7708411,
-  "linkedin": 1797595910.6823905
+  "kalibrr": 1797596511.391104,
+  "linkedin": 1797596511.391104
  },
  "last_run": {
-  "at": "2026-12-18T12:19:51.770823+00:00",
+  "at": "2026-12-18T12:21:51.391089+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 5,
+  "passed_filter": 7,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -126,7 +127,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-18T12:19:51.770823+00:00",
+   "at": "2026-12-18T12:21:51.391089+00:00",
    "error": "",
    "fetched": 292,
    "newest_posted": "2026-12-18T11:36:49.776551+00:00",
@@ -138,16 +139,22 @@
     "Compliance Intern",
     "Demand Planning Intern"
    ],
-   "unique_ids": 288
+   "unique_ids": 287
   },
   "linkedin": {
-   "at": "2026-12-18T12:11:50.682360+00:00",
-   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "at": "2026-12-18T12:21:51.391089+00:00",
+   "error": "",
+   "fetched": 10,
+   "newest_posted": "2026-12-18",
+   "oldest_posted": "2026-12-17",
+   "sample_titles": [
+    "IT Intern",
+    "IT Infrastructure Intern",
+    "Impact Internship - Operations (IWS) January Intake 2027",
+    "T&T - Amplify Program April 2027 Technology & Transformation - Indonesia 1",
+    "Intern"
+   ],
+   "unique_ids": 10
   }
  }
 }
