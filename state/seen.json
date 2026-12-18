@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797564534.2323728,
-  "linkedin": 1797564054.2084625
+  "kalibrr": 1797564655.0408254,
+  "linkedin": 1797564655.0408254
  },
  "last_run": {
-  "at": "2026-12-18T03:28:54.232356+00:00",
+  "at": "2026-12-18T03:30:55.040808+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 3,
+  "passed_filter": 5,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -122,7 +123,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-18T03:28:54.232356+00:00",
+   "at": "2026-12-18T03:30:55.040808+00:00",
    "error": "",
    "fetched": 289,
    "newest_posted": "2026-12-18T02:57:33.709790+00:00",
@@ -134,22 +135,22 @@
     "Compliance Intern",
     "Demand Planning Intern"
    ],
-   "unique_ids": 282
+   "unique_ids": 286
   },
   "linkedin": {
-   "at": "2026-12-18T03:20:54.208445+00:00",
+   "at": "2026-12-18T03:30:55.040808+00:00",
    "error": "",
-   "fetched": 10,
+   "fetched": 7,
    "newest_posted": "2026-12-18",
    "oldest_posted": "2026-12-17",
    "sample_titles": [
-    "IT Intern",
-    "IT Infrastructure Intern",
-    "Impact Internship - Operations (IWS) January Intake 2027",
+    "Mobile Application Developer",
     "Development Control Officer Intern",
-    "Mobile Application Developer"
+    "Impact Internship - Operations (IWS) January Intake 2027",
+    "Quality Assurance Internship",
+    "AI Engineer"
    ],
-   "unique_ids": 10
+   "unique_ids": 7
   }
  }
 }
