@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797567552.2082818,
-  "linkedin": 1797567054.9764192
+  "kalibrr": 1797567672.1123457,
+  "linkedin": 1797567672.1123457
  },
  "last_run": {
-  "at": "2026-12-18T04:19:12.208265+00:00",
+  "at": "2026-12-18T04:21:12.112325+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
-  "matched_new": 0,
-  "passed_filter": 3,
+  "matched_new": 1,
+  "passed_filter": 6,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -78,6 +79,7 @@
   "LinkedIn:4500976495": "2026-12-14T10:57:24.101757+00:00",
   "LinkedIn:4501488166": "2026-12-15T13:18:27.049057+00:00",
   "LinkedIn:4501891432": "2026-12-16T06:29:23.311439+00:00",
+  "LinkedIn:4502053696": "2026-12-18T04:21:12.112325+00:00",
   "LinkedIn:4502102099": "2026-12-16T07:59:23.220535+00:00",
   "LinkedIn:4502359361": "2026-12-17T10:50:19.083530+00:00",
   "LinkedIn:4502633959": "2026-12-15T10:38:13.974724+00:00",
@@ -115,6 +117,7 @@
   "x:performance data management internship|bank digital bca bca digital": "2026-12-11T20:44:27.290410+00:00",
   "x:product intern user research data|tuntun sekuritas indonesia": "2026-12-11T08:43:55.264567+00:00",
   "x:quality assurance internship|wahana meditek indonesia": "2026-12-17T04:20:02.476368+00:00",
+  "x:software engineer intern 6 months paid internship|hithink technology indonesia": "2026-12-18T04:21:12.112325+00:00",
   "x:software engineer intern|astrnt": "2026-12-04T13:43:45.595516+00:00",
   "x:software engineer intern|dexa group": "2026-12-10T20:23:29.992022+00:00",
   "x:tencent cloud ai native solution architecture intern 6 months indonesia|tencent": "2026-12-04T13:43:45.595516+00:00",
@@ -122,7 +125,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-18T04:19:12.208265+00:00",
+   "at": "2026-12-18T04:21:12.112325+00:00",
    "error": "",
    "fetched": 290,
    "newest_posted": "2026-12-18T03:53:13.542074+00:00",
@@ -134,20 +137,20 @@
     "Compliance Intern",
     "Demand Planning Intern"
    ],
-   "unique_ids": 285
+   "unique_ids": 286
   },
   "linkedin": {
-   "at": "2026-12-18T04:10:54.976402+00:00",
+   "at": "2026-12-18T04:21:12.112325+00:00",
    "error": "",
    "fetched": 10,
-   "newest_posted": "2026-12-17",
+   "newest_posted": "2026-12-18",
    "oldest_posted": "2026-12-17",
    "sample_titles": [
-    "Business Development Intern",
-    "Brand Specialist Intern (Urban View)",
-    "Finance - L’Oréal Internship 2027",
+    "IT Intern",
+    "IT Infrastructure Intern",
+    "Software Engineer Intern (6 months Paid Internship)",
     "Impact Internship - Operations (IWS) January Intake 2027",
-    "Sales Support (JD YOUNG Internship Program) (Open)"
+    "Development Control Officer Intern"
    ],
    "unique_ids": 10
   }
