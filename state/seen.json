@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 2,
+   "fails": 0,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797630027.668536,
-  "linkedin": 1797629547.9042194
+  "kalibrr": 1797630147.2233043,
+  "linkedin": 1797630147.2233043
  },
  "last_run": {
-  "at": "2026-12-18T21:40:27.668519+00:00",
+  "at": "2026-12-18T21:42:27.223288+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -126,7 +127,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-18T21:40:27.668519+00:00",
+   "at": "2026-12-18T21:42:27.223288+00:00",
    "error": "",
    "fetched": 292,
    "newest_posted": "2026-12-18T11:36:49.776551+00:00",
@@ -141,13 +142,19 @@
    "unique_ids": 284
   },
   "linkedin": {
-   "at": "2026-12-18T21:32:27.904203+00:00",
-   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "at": "2026-12-18T21:42:27.223288+00:00",
+   "error": "",
+   "fetched": 10,
+   "newest_posted": "2026-12-18",
+   "oldest_posted": "2026-12-18",
+   "sample_titles": [
+    "T&T - Amplify Program April 2027 Technology & Transformation - Indonesia 1",
+    "Internal Compliance",
+    "Intern",
+    "Apprenticeship - Financial Reporting",
+    "Customer Relationship Management Internship"
+   ],
+   "unique_ids": 10
   }
  }
 }
