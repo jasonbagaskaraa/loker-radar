@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797593990.9813125,
-  "linkedin": 1797593511.0978248
+  "kalibrr": 1797594110.1438105,
+  "linkedin": 1797594110.1438105
  },
  "last_run": {
-  "at": "2026-12-18T11:39:50.981299+00:00",
+  "at": "2026-12-18T11:41:50.143798+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 5,
+  "passed_filter": 6,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -126,7 +127,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-18T11:39:50.981299+00:00",
+   "at": "2026-12-18T11:41:50.143798+00:00",
    "error": "",
    "fetched": 292,
    "newest_posted": "2026-12-18T11:36:49.776551+00:00",
@@ -138,22 +139,22 @@
     "Compliance Intern",
     "Demand Planning Intern"
    ],
-   "unique_ids": 287
+   "unique_ids": 233
   },
   "linkedin": {
-   "at": "2026-12-18T11:31:51.097811+00:00",
+   "at": "2026-12-18T11:41:50.143798+00:00",
    "error": "",
-   "fetched": 6,
+   "fetched": 10,
    "newest_posted": "2026-12-18",
    "oldest_posted": "2026-12-17",
    "sample_titles": [
+    "Business Development Intern",
     "T&T - Amplify Program April 2027 Technology & Transformation - Indonesia 1",
     "Impact Internship - Operations (IWS) January Intake 2027",
-    "Junior Software Engineer",
-    "AI Engineer",
-    "IT Intern"
+    "Internal Compliance",
+    "Intern"
    ],
-   "unique_ids": 6
+   "unique_ids": 10
   }
  }
 }
