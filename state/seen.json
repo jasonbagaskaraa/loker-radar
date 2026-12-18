@@ -9,30 +9,31 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797592190.9356112,
-  "linkedin": 1797591710.564998
+  "kalibrr": 1797592310.8070664,
+  "linkedin": 1797592310.8070664
  },
  "last_run": {
-  "at": "2026-12-18T11:09:50.935597+00:00",
+  "at": "2026-12-18T11:11:50.807053+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
-  "matched_new": 0,
-  "passed_filter": 3,
+  "matched_new": 1,
+  "passed_filter": 4,
   "profile_loaded": true,
   "skipped_old": 0
  },
  "query_diag": {
   "kalibrr:intern": {
-   "count": 267,
-   "n": 267,
-   "newest": "2026-12-18T06:51:59.810201+00:00",
+   "count": 268,
+   "n": 268,
+   "newest": "2026-12-18T11:10:04.593802+00:00",
    "pages": 6
   },
   "kalibrr:magang": {
@@ -46,6 +47,7 @@
   "Kalibrr:262857": "2026-12-16T09:33:23.945650+00:00",
   "Kalibrr:273000": "2026-12-09T03:42:01.194319+00:00",
   "Kalibrr:276882": "2026-12-14T11:09:23.360444+00:00",
+  "Kalibrr:277068": "2026-12-18T11:11:50.807053+00:00",
   "LinkedIn:4328960607": "2026-12-17T04:20:02.476368+00:00",
   "LinkedIn:4479300586": "2026-12-08T14:31:32.928421+00:00",
   "LinkedIn:4484666860": "2026-12-17T11:50:30.031106+00:00",
@@ -94,6 +96,7 @@
   "x:devsecops intern next level internship|mekari": "2026-12-05T16:28:49.377148+00:00",
   "x:digital partnership intern tribun network|kompas gramedia": "2026-12-16T09:33:23.945650+00:00",
   "x:full stack engineer intern|wolftagon": "2026-12-08T14:31:32.928421+00:00",
+  "x:ga it admin intern|dekoruma": "2026-12-18T11:11:50.807053+00:00",
   "x:goto financial data scientist intern kyc|goto group": "2026-12-04T13:43:45.595516+00:00",
   "x:information technology intern|anugrah neo energy materials": "2026-12-16T06:29:23.311439+00:00",
   "x:information technology intern|kyoraku blowmolding indonesia": "2026-12-05T03:05:23.832167+00:00",
@@ -124,10 +127,10 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-18T11:09:50.935597+00:00",
+   "at": "2026-12-18T11:11:50.807053+00:00",
    "error": "",
-   "fetched": 290,
-   "newest_posted": "2026-12-18T06:51:59.810201+00:00",
+   "fetched": 291,
+   "newest_posted": "2026-12-18T11:10:04.593802+00:00",
    "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
    "sample_titles": [
     "Finance Intern",
@@ -136,22 +139,16 @@
     "Compliance Intern",
     "Demand Planning Intern"
    ],
-   "unique_ids": 284
+   "unique_ids": 282
   },
   "linkedin": {
-   "at": "2026-12-18T11:01:50.564983+00:00",
-   "error": "",
-   "fetched": 6,
-   "newest_posted": "2026-12-18",
-   "oldest_posted": "2026-12-17",
-   "sample_titles": [
-    "T&T - Amplify Program April 2027 Technology & Transformation - Indonesia 1",
-    "Impact Internship - Operations (IWS) January Intake 2027",
-    "Junior Software Engineer",
-    "AI Engineer",
-    "IT Intern"
-   ],
-   "unique_ids": 6
+   "at": "2026-12-18T11:11:50.807053+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
