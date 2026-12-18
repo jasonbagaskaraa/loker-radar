@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797575953.0561976,
-  "linkedin": 1797575472.22448
+  "kalibrr": 1797576073.1337633,
+  "linkedin": 1797576073.1337633
  },
  "last_run": {
-  "at": "2026-12-18T06:39:13.056182+00:00",
+  "at": "2026-12-18T06:41:13.133745+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 3,
+  "passed_filter": 4,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -124,7 +125,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-18T06:39:13.056182+00:00",
+   "at": "2026-12-18T06:41:13.133745+00:00",
    "error": "",
    "fetched": 289,
    "newest_posted": "2026-12-18T03:53:13.542074+00:00",
@@ -139,19 +140,19 @@
    "unique_ids": 285
   },
   "linkedin": {
-   "at": "2026-12-18T06:31:12.224456+00:00",
+   "at": "2026-12-18T06:41:13.133745+00:00",
    "error": "",
-   "fetched": 6,
+   "fetched": 10,
    "newest_posted": "2026-12-18",
    "oldest_posted": "2026-12-17",
    "sample_titles": [
-    "Software Engineer Intern (6 months Paid Internship)",
-    "Mobile Application Developer",
-    "Development Control Officer Intern",
+    "Business Development Intern",
     "Impact Internship - Operations (IWS) January Intake 2027",
-    "AI Engineer"
+    "Sales Support (JD YOUNG Internship Program) (Open)",
+    "Local Business Empowerment Category Project Intern (TikTok Shop by Tokopedia) - 2026 Start",
+    "Business Intern"
    ],
-   "unique_ids": 6
+   "unique_ids": 10
   }
  }
 }
