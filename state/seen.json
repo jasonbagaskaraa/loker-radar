@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797586752.8534694,
-  "linkedin": 1797586273.1255796
+  "kalibrr": 1797586873.1524506,
+  "linkedin": 1797586873.1524506
  },
  "last_run": {
-  "at": "2026-12-18T09:39:12.853453+00:00",
+  "at": "2026-12-18T09:41:13.152432+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 3,
+  "passed_filter": 4,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -124,7 +125,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-18T09:39:12.853453+00:00",
+   "at": "2026-12-18T09:41:13.152432+00:00",
    "error": "",
    "fetched": 291,
    "newest_posted": "2026-12-18T06:51:59.810201+00:00",
@@ -136,21 +137,22 @@
     "Compliance Intern",
     "Demand Planning Intern"
    ],
-   "unique_ids": 288
+   "unique_ids": 286
   },
   "linkedin": {
-   "at": "2026-12-18T09:31:13.125562+00:00",
+   "at": "2026-12-18T09:41:13.152432+00:00",
    "error": "",
-   "fetched": 4,
-   "newest_posted": "2026-12-17",
+   "fetched": 10,
+   "newest_posted": "2026-12-18",
    "oldest_posted": "2026-12-17",
    "sample_titles": [
-    "Mobile Application Developer",
+    "Business Development Intern",
     "Impact Internship - Operations (IWS) January Intake 2027",
-    "AI Engineer",
-    "IT Intern"
+    "Internal Compliance",
+    "Sales Support (JD YOUNG Internship Program) (Open)",
+    "Local Business Empowerment Category Project Intern (TikTok Shop by Tokopedia) - 2026 Start"
    ],
-   "unique_ids": 4
+   "unique_ids": 10
   }
  }
 }
