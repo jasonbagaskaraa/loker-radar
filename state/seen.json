@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797591590.8734589,
-  "linkedin": 1797591110.3671646
+  "kalibrr": 1797591710.564998,
+  "linkedin": 1797591710.564998
  },
  "last_run": {
-  "at": "2026-12-18T10:59:50.873445+00:00",
+  "at": "2026-12-18T11:01:50.564983+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 3,
+  "passed_filter": 4,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -124,7 +125,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-18T10:59:50.873445+00:00",
+   "at": "2026-12-18T11:01:50.564983+00:00",
    "error": "",
    "fetched": 291,
    "newest_posted": "2026-12-18T06:51:59.810201+00:00",
@@ -139,19 +140,19 @@
    "unique_ids": 288
   },
   "linkedin": {
-   "at": "2026-12-18T10:51:50.367152+00:00",
+   "at": "2026-12-18T11:01:50.564983+00:00",
    "error": "",
-   "fetched": 10,
+   "fetched": 6,
    "newest_posted": "2026-12-18",
    "oldest_posted": "2026-12-17",
    "sample_titles": [
-    "IT Intern",
-    "IT Infrastructure Intern",
-    "Impact Internship - Operations (IWS) January Intake 2027",
     "T&T - Amplify Program April 2027 Technology & Transformation - Indonesia 1",
-    "Intern"
+    "Impact Internship - Operations (IWS) January Intake 2027",
+    "Junior Software Engineer",
+    "AI Engineer",
+    "IT Intern"
    ],
-   "unique_ids": 10
+   "unique_ids": 6
   }
  }
 }
