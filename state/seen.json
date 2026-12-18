@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797555534.4740355,
-  "linkedin": 1797555054.3761702
+  "kalibrr": 1797555654.7914565,
+  "linkedin": 1797555654.7914565
  },
  "last_run": {
-  "at": "2026-12-18T00:58:54.474015+00:00",
+  "at": "2026-12-18T01:00:54.791434+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -122,7 +123,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-18T00:58:54.474015+00:00",
+   "at": "2026-12-18T01:00:54.791434+00:00",
    "error": "",
    "fetched": 288,
    "newest_posted": "2026-12-17T18:36:31.745679+00:00",
@@ -137,19 +138,13 @@
    "unique_ids": 285
   },
   "linkedin": {
-   "at": "2026-12-18T00:50:54.376153+00:00",
-   "error": "",
-   "fetched": 10,
-   "newest_posted": "2026-12-17",
-   "oldest_posted": "2026-12-17",
-   "sample_titles": [
-    "IT Intern",
-    "IT Infrastructure Intern",
-    "Impact Internship - Operations (IWS) January Intake 2027",
-    "Development Control Officer Intern",
-    "Mobile Application Developer"
-   ],
-   "unique_ids": 10
+   "at": "2026-12-18T01:00:54.791434+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
