@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797594590.5916233,
-  "linkedin": 1797594110.1438105
+  "kalibrr": 1797594710.4601996,
+  "linkedin": 1797594710.4601996
  },
  "last_run": {
-  "at": "2026-12-18T11:49:50.591610+00:00",
+  "at": "2026-12-18T11:51:50.460187+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 5,
+  "passed_filter": 7,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -126,7 +127,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-18T11:49:50.591610+00:00",
+   "at": "2026-12-18T11:51:50.460187+00:00",
    "error": "",
    "fetched": 292,
    "newest_posted": "2026-12-18T11:36:49.776551+00:00",
@@ -138,19 +139,19 @@
     "Compliance Intern",
     "Demand Planning Intern"
    ],
-   "unique_ids": 289
+   "unique_ids": 250
   },
   "linkedin": {
-   "at": "2026-12-18T11:41:50.143798+00:00",
+   "at": "2026-12-18T11:51:50.460187+00:00",
    "error": "",
    "fetched": 10,
    "newest_posted": "2026-12-18",
    "oldest_posted": "2026-12-17",
    "sample_titles": [
-    "Business Development Intern",
-    "T&T - Amplify Program April 2027 Technology & Transformation - Indonesia 1",
+    "IT Intern",
+    "IT Infrastructure Intern",
     "Impact Internship - Operations (IWS) January Intake 2027",
-    "Internal Compliance",
+    "T&T - Amplify Program April 2027 Technology & Transformation - Indonesia 1",
     "Intern"
    ],
    "unique_ids": 10
