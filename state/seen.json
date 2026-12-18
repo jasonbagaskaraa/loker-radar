@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797609008.7336428,
-  "linkedin": 1797608512.4284308
+  "kalibrr": 1797609128.6331854,
+  "linkedin": 1797609128.6331854
  },
  "last_run": {
-  "at": "2026-12-18T15:50:08.733623+00:00",
+  "at": "2026-12-18T15:52:08.633167+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -126,7 +127,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-18T15:50:08.733623+00:00",
+   "at": "2026-12-18T15:52:08.633167+00:00",
    "error": "",
    "fetched": 292,
    "newest_posted": "2026-12-18T11:36:49.776551+00:00",
@@ -141,19 +142,13 @@
    "unique_ids": 289
   },
   "linkedin": {
-   "at": "2026-12-18T15:41:52.428414+00:00",
-   "error": "",
-   "fetched": 10,
-   "newest_posted": "2026-12-18",
-   "oldest_posted": "2026-12-17",
-   "sample_titles": [
-    "T&T - Amplify Program April 2027 Technology & Transformation - Indonesia 1",
-    "Impact Internship - Operations (IWS) January Intake 2027",
-    "Internal Compliance",
-    "Intern",
-    "Apprenticeship - Financial Reporting"
-   ],
-   "unique_ids": 10
+   "at": "2026-12-18T15:52:08.633167+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
