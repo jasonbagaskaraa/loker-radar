@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 1,
+   "fails": 0,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797561534.3291953,
-  "linkedin": 1797561054.8125908
+  "kalibrr": 1797561655.1256292,
+  "linkedin": 1797561655.1256292
  },
  "last_run": {
-  "at": "2026-12-18T02:38:54.329179+00:00",
+  "at": "2026-12-18T02:40:55.125613+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -122,7 +123,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-18T02:38:54.329179+00:00",
+   "at": "2026-12-18T02:40:55.125613+00:00",
    "error": "",
    "fetched": 288,
    "newest_posted": "2026-12-17T18:36:31.745679+00:00",
@@ -137,13 +138,19 @@
    "unique_ids": 284
   },
   "linkedin": {
-   "at": "2026-12-18T02:30:54.812572+00:00",
-   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "at": "2026-12-18T02:40:55.125613+00:00",
+   "error": "",
+   "fetched": 10,
+   "newest_posted": "2026-12-18",
+   "oldest_posted": "2026-12-17",
+   "sample_titles": [
+    "Business Development Intern",
+    "Brand Specialist Intern (Urban View)",
+    "Finance - L’Oréal Internship 2027",
+    "Impact Internship - Operations (IWS) January Intake 2027",
+    "Intern"
+   ],
+   "unique_ids": 10
   }
  }
 }
