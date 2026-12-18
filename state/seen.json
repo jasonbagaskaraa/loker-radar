@@ -15,12 +15,13 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797601191.4039094,
-  "linkedin": 1797600711.4973412
+  "kalibrr": 1797601311.5856264,
+  "linkedin": 1797601311.5856264
  },
  "last_run": {
-  "at": "2026-12-18T13:39:51.403896+00:00",
+  "at": "2026-12-18T13:41:51.585613+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -126,7 +127,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-18T13:39:51.403896+00:00",
+   "at": "2026-12-18T13:41:51.585613+00:00",
    "error": "",
    "fetched": 292,
    "newest_posted": "2026-12-18T11:36:49.776551+00:00",
@@ -138,22 +139,22 @@
     "Compliance Intern",
     "Demand Planning Intern"
    ],
-   "unique_ids": 237
+   "unique_ids": 270
   },
   "linkedin": {
-   "at": "2026-12-18T13:31:51.497327+00:00",
+   "at": "2026-12-18T13:41:51.585613+00:00",
    "error": "",
-   "fetched": 7,
+   "fetched": 10,
    "newest_posted": "2026-12-18",
    "oldest_posted": "2026-12-17",
    "sample_titles": [
     "T&T - Amplify Program April 2027 Technology & Transformation - Indonesia 1",
     "Impact Internship - Operations (IWS) January Intake 2027",
-    "Junior Software Engineer",
-    "AI Engineer",
-    "Product Management Intern, Non-Flight Transportation"
+    "Internal Compliance",
+    "Intern",
+    "Apprenticeship - Financial Reporting"
    ],
-   "unique_ids": 7
+   "unique_ids": 10
   }
  }
 }
