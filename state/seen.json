@@ -15,24 +15,25 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797576552.377213,
-  "linkedin": 1797576073.1337633
+  "kalibrr": 1797576673.1856737,
+  "linkedin": 1797576673.1856737
  },
  "last_run": {
-  "at": "2026-12-18T06:49:12.377193+00:00",
+  "at": "2026-12-18T06:51:13.185656+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 3,
+  "passed_filter": 6,
   "profile_loaded": true,
   "skipped_old": 0
  },
  "query_diag": {
   "kalibrr:intern": {
-   "count": 266,
-   "n": 266,
-   "newest": "2026-12-18T06:45:02.332258+00:00",
+   "count": 268,
+   "n": 268,
+   "newest": "2026-12-18T06:50:08.655239+00:00",
    "pages": 6
   },
   "kalibrr:magang": {
@@ -124,10 +125,10 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-18T06:49:12.377193+00:00",
+   "at": "2026-12-18T06:51:13.185656+00:00",
    "error": "",
-   "fetched": 289,
-   "newest_posted": "2026-12-18T06:45:02.332258+00:00",
+   "fetched": 291,
+   "newest_posted": "2026-12-18T06:50:08.655239+00:00",
    "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
    "sample_titles": [
     "Finance Intern",
@@ -136,20 +137,20 @@
     "Compliance Intern",
     "Demand Planning Intern"
    ],
-   "unique_ids": 286
+   "unique_ids": 287
   },
   "linkedin": {
-   "at": "2026-12-18T06:41:13.133745+00:00",
+   "at": "2026-12-18T06:51:13.185656+00:00",
    "error": "",
    "fetched": 10,
    "newest_posted": "2026-12-18",
    "oldest_posted": "2026-12-17",
    "sample_titles": [
-    "Business Development Intern",
+    "IT Intern",
+    "IT Infrastructure Intern",
+    "Software Engineer Intern (6 months Paid Internship)",
     "Impact Internship - Operations (IWS) January Intake 2027",
-    "Sales Support (JD YOUNG Internship Program) (Open)",
-    "Local Business Empowerment Category Project Intern (TikTok Shop by Tokopedia) - 2026 Start",
-    "Business Intern"
+    "Development Control Officer Intern"
    ],
    "unique_ids": 10
   }
