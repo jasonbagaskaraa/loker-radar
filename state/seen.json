@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797585552.3971927,
-  "linkedin": 1797585072.963478
+  "kalibrr": 1797585672.2307978,
+  "linkedin": 1797585672.2307978
  },
  "last_run": {
-  "at": "2026-12-18T09:19:12.397176+00:00",
+  "at": "2026-12-18T09:21:12.230778+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 3,
+  "passed_filter": 5,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -124,7 +125,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-18T09:19:12.397176+00:00",
+   "at": "2026-12-18T09:21:12.230778+00:00",
    "error": "",
    "fetched": 291,
    "newest_posted": "2026-12-18T06:51:59.810201+00:00",
@@ -139,17 +140,17 @@
    "unique_ids": 288
   },
   "linkedin": {
-   "at": "2026-12-18T09:11:12.963460+00:00",
+   "at": "2026-12-18T09:21:12.230778+00:00",
    "error": "",
    "fetched": 10,
    "newest_posted": "2026-12-18",
    "oldest_posted": "2026-12-17",
    "sample_titles": [
-    "Business Development Intern",
+    "IT Intern",
+    "IT Infrastructure Intern",
     "Impact Internship - Operations (IWS) January Intake 2027",
-    "Internal Compliance",
-    "Sales Support (JD YOUNG Internship Program) (Open)",
-    "Local Business Empowerment Category Project Intern (TikTok Shop by Tokopedia) - 2026 Start"
+    "Mobile Application Developer",
+    "Website Admin (Intern)"
    ],
    "unique_ids": 10
   }
