@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797618609.6539226,
-  "linkedin": 1797618129.3522696
+  "kalibrr": 1797618729.6074924,
+  "linkedin": 1797618729.6074924
  },
  "last_run": {
-  "at": "2026-12-18T18:30:09.653906+00:00",
+  "at": "2026-12-18T18:32:09.607474+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -126,7 +127,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-18T18:30:09.653906+00:00",
+   "at": "2026-12-18T18:32:09.607474+00:00",
    "error": "",
    "fetched": 292,
    "newest_posted": "2026-12-18T11:36:49.776551+00:00",
@@ -141,19 +142,13 @@
    "unique_ids": 289
   },
   "linkedin": {
-   "at": "2026-12-18T18:22:09.352253+00:00",
-   "error": "",
-   "fetched": 9,
-   "newest_posted": "2026-12-18",
-   "oldest_posted": "2026-12-18",
-   "sample_titles": [
-    "T&T - Amplify Program April 2027 Technology & Transformation - Indonesia 1",
-    "Intern",
-    "Product Management Intern, Non-Flight Transportation",
-    "Teknikal Support",
-    "Data Center Technician I"
-   ],
-   "unique_ids": 9
+   "at": "2026-12-18T18:32:09.607474+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
