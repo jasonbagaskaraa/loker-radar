@@ -15,12 +15,13 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797636027.806003,
-  "linkedin": 1797635548.1423116
+  "kalibrr": 1797636147.528792,
+  "linkedin": 1797636147.528792
  },
  "last_run": {
-  "at": "2026-12-18T23:20:27.805985+00:00",
+  "at": "2026-12-18T23:22:27.528775+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -126,7 +127,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-18T23:20:27.805985+00:00",
+   "at": "2026-12-18T23:22:27.528775+00:00",
    "error": "",
    "fetched": 292,
    "newest_posted": "2026-12-18T11:36:49.776551+00:00",
@@ -138,20 +139,20 @@
     "Compliance Intern",
     "Demand Planning Intern"
    ],
-   "unique_ids": 288
+   "unique_ids": 287
   },
   "linkedin": {
-   "at": "2026-12-18T23:12:28.142294+00:00",
+   "at": "2026-12-18T23:22:27.528775+00:00",
    "error": "",
    "fetched": 10,
    "newest_posted": "2026-12-18",
    "oldest_posted": "2026-12-18",
    "sample_titles": [
     "T&T - Amplify Program April 2027 Technology & Transformation - Indonesia 1",
-    "Internal Compliance",
     "Intern",
-    "Apprenticeship - Financial Reporting",
-    "Customer Relationship Management Internship"
+    "Product Management Intern, Non-Flight Transportation",
+    "Teknikal Support",
+    "Corporate Assistance Officer"
    ],
    "unique_ids": 10
   }
