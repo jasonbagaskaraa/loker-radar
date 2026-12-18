@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797587990.5124218,
-  "linkedin": 1797587472.5946767
+  "kalibrr": 1797588110.7251277,
+  "linkedin": 1797588110.7251277
  },
  "last_run": {
-  "at": "2026-12-18T09:59:50.512408+00:00",
+  "at": "2026-12-18T10:01:50.725114+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 3,
+  "passed_filter": 4,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -124,7 +125,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-18T09:59:50.512408+00:00",
+   "at": "2026-12-18T10:01:50.725114+00:00",
    "error": "",
    "fetched": 291,
    "newest_posted": "2026-12-18T06:51:59.810201+00:00",
@@ -139,19 +140,18 @@
    "unique_ids": 286
   },
   "linkedin": {
-   "at": "2026-12-18T09:51:12.594659+00:00",
+   "at": "2026-12-18T10:01:50.725114+00:00",
    "error": "",
-   "fetched": 10,
-   "newest_posted": "2026-12-18",
+   "fetched": 4,
+   "newest_posted": "2026-12-17",
    "oldest_posted": "2026-12-17",
    "sample_titles": [
-    "IT Intern",
-    "IT Infrastructure Intern",
-    "Impact Internship - Operations (IWS) January Intake 2027",
     "Mobile Application Developer",
-    "Intern"
+    "Impact Internship - Operations (IWS) January Intake 2027",
+    "AI Engineer",
+    "IT Intern"
    ],
-   "unique_ids": 10
+   "unique_ids": 4
   }
  }
 }
