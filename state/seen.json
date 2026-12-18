@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797565734.459154,
-  "linkedin": 1797565255.0586107
+  "kalibrr": 1797565855.1299636,
+  "linkedin": 1797565855.1299636
  },
  "last_run": {
-  "at": "2026-12-18T03:48:54.459137+00:00",
+  "at": "2026-12-18T03:50:55.129947+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 3,
+  "passed_filter": 6,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -122,7 +123,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-18T03:48:54.459137+00:00",
+   "at": "2026-12-18T03:50:55.129947+00:00",
    "error": "",
    "fetched": 289,
    "newest_posted": "2026-12-18T02:57:33.709790+00:00",
@@ -134,20 +135,20 @@
     "Compliance Intern",
     "Demand Planning Intern"
    ],
-   "unique_ids": 276
+   "unique_ids": 284
   },
   "linkedin": {
-   "at": "2026-12-18T03:40:55.058593+00:00",
+   "at": "2026-12-18T03:50:55.129947+00:00",
    "error": "",
    "fetched": 10,
    "newest_posted": "2026-12-17",
    "oldest_posted": "2026-12-17",
    "sample_titles": [
-    "Business Development Intern",
-    "Brand Specialist Intern (Urban View)",
-    "Finance - L’Oréal Internship 2027",
+    "IT Intern",
+    "IT Infrastructure Intern",
     "Impact Internship - Operations (IWS) January Intake 2027",
-    "Sales Support (JD YOUNG Internship Program) (Open)"
+    "Development Control Officer Intern",
+    "Mobile Application Developer"
    ],
    "unique_ids": 10
   }
