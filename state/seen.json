@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 1,
+   "fails": 0,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797603592.3194063,
-  "linkedin": 1797603112.6968546
+  "kalibrr": 1797603712.926475,
+  "linkedin": 1797603712.926475
  },
  "last_run": {
-  "at": "2026-12-18T14:19:52.319389+00:00",
+  "at": "2026-12-18T14:21:52.926461+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -126,7 +127,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-18T14:19:52.319389+00:00",
+   "at": "2026-12-18T14:21:52.926461+00:00",
    "error": "",
    "fetched": 292,
    "newest_posted": "2026-12-18T11:36:49.776551+00:00",
@@ -138,16 +139,22 @@
     "Compliance Intern",
     "Demand Planning Intern"
    ],
-   "unique_ids": 288
+   "unique_ids": 289
   },
   "linkedin": {
-   "at": "2026-12-18T14:11:52.696839+00:00",
-   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "at": "2026-12-18T14:21:52.926461+00:00",
+   "error": "",
+   "fetched": 10,
+   "newest_posted": "2026-12-18",
+   "oldest_posted": "2026-12-17",
+   "sample_titles": [
+    "Impact Internship - Operations (IWS) January Intake 2027",
+    "T&T - Amplify Program April 2027 Technology & Transformation - Indonesia 1",
+    "Intern",
+    "Product Management Intern, Non-Flight Transportation",
+    "Associate Business Analyst"
+   ],
+   "unique_ids": 10
   }
  }
 }
