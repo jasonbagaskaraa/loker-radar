@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797570552.9164624,
-  "linkedin": 1797570072.2491004
+  "kalibrr": 1797570672.63702,
+  "linkedin": 1797570672.63702
  },
  "last_run": {
-  "at": "2026-12-18T05:09:12.916443+00:00",
+  "at": "2026-12-18T05:11:12.637001+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -124,7 +125,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-18T05:09:12.916443+00:00",
+   "at": "2026-12-18T05:11:12.637001+00:00",
    "error": "",
    "fetched": 290,
    "newest_posted": "2026-12-18T03:53:13.542074+00:00",
@@ -136,22 +137,16 @@
     "Compliance Intern",
     "Demand Planning Intern"
    ],
-   "unique_ids": 252
+   "unique_ids": 248
   },
   "linkedin": {
-   "at": "2026-12-18T05:01:12.249082+00:00",
-   "error": "",
-   "fetched": 6,
-   "newest_posted": "2026-12-18",
-   "oldest_posted": "2026-12-17",
-   "sample_titles": [
-    "Software Engineer Intern (6 months Paid Internship)",
-    "Mobile Application Developer",
-    "Development Control Officer Intern",
-    "Impact Internship - Operations (IWS) January Intake 2027",
-    "AI Engineer"
-   ],
-   "unique_ids": 6
+   "at": "2026-12-18T05:11:12.637001+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
