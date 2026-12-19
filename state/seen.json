@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797683457.7971864,
-  "linkedin": 1797682977.266488
+  "kalibrr": 1797683577.8437436,
+  "linkedin": 1797683577.8437436
  },
  "last_run": {
-  "at": "2026-12-19T12:30:57.797169+00:00",
+  "at": "2026-12-19T12:32:57.843726+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -128,7 +129,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-19T12:30:57.797169+00:00",
+   "at": "2026-12-19T12:32:57.843726+00:00",
    "error": "",
    "fetched": 293,
    "newest_posted": "2026-12-19T04:46:04.782656+00:00",
@@ -143,19 +144,13 @@
    "unique_ids": 289
   },
   "linkedin": {
-   "at": "2026-12-19T12:22:57.266471+00:00",
-   "error": "",
-   "fetched": 6,
-   "newest_posted": "2026-12-19",
-   "oldest_posted": "2026-12-18",
-   "sample_titles": [
-    "T&T - Amplify Program April 2027 Technology & Transformation - Indonesia 1",
-    "Product Management Intern, Non-Flight Transportation",
-    "IT Staff",
-    "Sampoerna Internship Program - Data, Insights & Analytics Intern",
-    "L1 SOC Analyst"
-   ],
-   "unique_ids": 6
+   "at": "2026-12-19T12:32:57.843726+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
