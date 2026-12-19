@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797685857.2940974,
-  "linkedin": 1797685377.5914934
+  "kalibrr": 1797685977.2716668,
+  "linkedin": 1797685977.2716668
  },
  "last_run": {
-  "at": "2026-12-19T13:10:57.294082+00:00",
+  "at": "2026-12-19T13:12:57.271648+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 5,
+  "passed_filter": 6,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -128,7 +129,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-19T13:10:57.294082+00:00",
+   "at": "2026-12-19T13:12:57.271648+00:00",
    "error": "",
    "fetched": 293,
    "newest_posted": "2026-12-19T04:46:04.782656+00:00",
@@ -140,16 +141,22 @@
     "Compliance Intern",
     "Demand Planning Intern"
    ],
-   "unique_ids": 289
+   "unique_ids": 288
   },
   "linkedin": {
-   "at": "2026-12-19T13:02:57.591475+00:00",
+   "at": "2026-12-19T13:12:57.271648+00:00",
    "error": "",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "fetched": 10,
+   "newest_posted": "2026-12-19",
+   "oldest_posted": "2026-12-18",
+   "sample_titles": [
+    "Sampoerna Internship Program - Data, Insights & Analytics Intern",
+    "T&T - Amplify Program April 2027 Technology & Transformation - Indonesia 1",
+    "Sampoerna Internship Program - Marketing Intern",
+    "Executive Data Analyst",
+    "Junior Operations Performance Management"
+   ],
+   "unique_ids": 10
   }
  }
 }
