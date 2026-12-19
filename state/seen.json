@@ -15,12 +15,13 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797666043.5964413,
-  "linkedin": 1797665563.836715
+  "kalibrr": 1797666163.1998887,
+  "linkedin": 1797666163.1998887
  },
  "last_run": {
-  "at": "2026-12-19T07:40:43.596425+00:00",
+  "at": "2026-12-19T07:42:43.199871+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -126,7 +127,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-19T07:40:43.596425+00:00",
+   "at": "2026-12-19T07:42:43.199871+00:00",
    "error": "",
    "fetched": 293,
    "newest_posted": "2026-12-19T04:46:04.782656+00:00",
@@ -141,17 +142,19 @@
    "unique_ids": 289
   },
   "linkedin": {
-   "at": "2026-12-19T07:32:43.836699+00:00",
+   "at": "2026-12-19T07:42:43.199871+00:00",
    "error": "",
-   "fetched": 3,
+   "fetched": 10,
    "newest_posted": "2026-12-18",
    "oldest_posted": "2026-12-18",
    "sample_titles": [
     "T&T - Amplify Program April 2027 Technology & Transformation - Indonesia 1",
-    "Junior Software Engineer",
-    "Product Management Intern, Non-Flight Transportation"
+    "Internal Compliance",
+    "Apprenticeship - Financial Reporting",
+    "Customer Relationship Management Internship",
+    "Fashion Global Regional Key Account Manager Project Intern (TikTok Shop by Tokopedia) - 2026 Start - 2027 Start"
    ],
-   "unique_ids": 3
+   "unique_ids": 10
   }
  }
 }
