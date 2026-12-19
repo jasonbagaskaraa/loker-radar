@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797686458.1680968,
-  "linkedin": 1797685977.2716668
+  "kalibrr": 1797686579.1098626,
+  "linkedin": 1797686579.1098626
  },
  "last_run": {
-  "at": "2026-12-19T13:20:58.168079+00:00",
+  "at": "2026-12-19T13:22:59.109845+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 5,
+  "passed_filter": 6,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -128,7 +129,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-19T13:20:58.168079+00:00",
+   "at": "2026-12-19T13:22:59.109845+00:00",
    "error": "",
    "fetched": 293,
    "newest_posted": "2026-12-19T04:46:04.782656+00:00",
@@ -140,22 +141,22 @@
     "Compliance Intern",
     "Demand Planning Intern"
    ],
-   "unique_ids": 237
+   "unique_ids": 287
   },
   "linkedin": {
-   "at": "2026-12-19T13:12:57.271648+00:00",
+   "at": "2026-12-19T13:22:59.109845+00:00",
    "error": "",
-   "fetched": 10,
+   "fetched": 5,
    "newest_posted": "2026-12-19",
    "oldest_posted": "2026-12-18",
    "sample_titles": [
+    "Associate Quality Assurance",
     "Sampoerna Internship Program - Data, Insights & Analytics Intern",
-    "T&T - Amplify Program April 2027 Technology & Transformation - Indonesia 1",
-    "Sampoerna Internship Program - Marketing Intern",
-    "Executive Data Analyst",
-    "Junior Operations Performance Management"
+    "L1 SOC Analyst",
+    "Apprenticeship - Program Management (PRULeads)",
+    "Impact Internship: Operations (Quality Management)"
    ],
-   "unique_ids": 10
+   "unique_ids": 5
   }
  }
 }
