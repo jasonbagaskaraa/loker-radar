@@ -15,12 +15,13 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797678058.107835,
-  "linkedin": 1797677577.5603123
+  "kalibrr": 1797678177.264587,
+  "linkedin": 1797678177.264587
  },
  "last_run": {
-  "at": "2026-12-19T11:00:58.107817+00:00",
+  "at": "2026-12-19T11:02:57.264568+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -128,7 +129,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-19T11:00:58.107817+00:00",
+   "at": "2026-12-19T11:02:57.264568+00:00",
    "error": "",
    "fetched": 293,
    "newest_posted": "2026-12-19T04:46:04.782656+00:00",
@@ -140,22 +141,19 @@
     "Compliance Intern",
     "Demand Planning Intern"
    ],
-   "unique_ids": 290
+   "unique_ids": 289
   },
   "linkedin": {
-   "at": "2026-12-19T10:52:57.560295+00:00",
+   "at": "2026-12-19T11:02:57.264568+00:00",
    "error": "",
-   "fetched": 8,
-   "newest_posted": "2026-12-19",
+   "fetched": 2,
+   "newest_posted": "2026-12-18",
    "oldest_posted": "2026-12-18",
    "sample_titles": [
     "T&T - Amplify Program April 2027 Technology & Transformation - Indonesia 1",
-    "Product Management Intern, Non-Flight Transportation",
-    "IT Staff",
-    "Sampoerna Internship Program - Data, Insights & Analytics Intern",
-    "Customer Relationship Management Internship"
+    "Product Management Intern, Non-Flight Transportation"
    ],
-   "unique_ids": 8
+   "unique_ids": 2
   }
  }
 }
