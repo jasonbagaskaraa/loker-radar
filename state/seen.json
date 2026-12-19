@@ -15,12 +15,13 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797672057.8779027,
-  "linkedin": 1797671577.5930681
+  "kalibrr": 1797672177.506002,
+  "linkedin": 1797672177.506002
  },
  "last_run": {
-  "at": "2026-12-19T09:20:57.877884+00:00",
+  "at": "2026-12-19T09:22:57.505984+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -126,7 +127,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-19T09:20:57.877884+00:00",
+   "at": "2026-12-19T09:22:57.505984+00:00",
    "error": "",
    "fetched": 293,
    "newest_posted": "2026-12-19T04:46:04.782656+00:00",
@@ -138,22 +139,22 @@
     "Compliance Intern",
     "Demand Planning Intern"
    ],
-   "unique_ids": 289
+   "unique_ids": 290
   },
   "linkedin": {
-   "at": "2026-12-19T09:12:57.593050+00:00",
+   "at": "2026-12-19T09:22:57.505984+00:00",
    "error": "",
-   "fetched": 10,
-   "newest_posted": "2026-12-18",
+   "fetched": 7,
+   "newest_posted": "2026-12-19",
    "oldest_posted": "2026-12-18",
    "sample_titles": [
     "T&T - Amplify Program April 2027 Technology & Transformation - Indonesia 1",
-    "Apprenticeship - Financial Reporting",
+    "Product Management Intern, Non-Flight Transportation",
+    "IT Staff",
     "Customer Relationship Management Internship",
-    "Fashion Global Regional Key Account Manager Project Intern (TikTok Shop by Tokopedia) - 2026 Start - 2027 Start",
-    "Sampoerna Internship Program - Marketing Intern"
+    "L1 SOC Analyst"
    ],
-   "unique_ids": 10
+   "unique_ids": 7
   }
  }
 }
