@@ -15,12 +15,13 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797660643.2137885,
-  "linkedin": 1797660164.1636007
+  "kalibrr": 1797660764.0241964,
+  "linkedin": 1797660764.0241964
  },
  "last_run": {
-  "at": "2026-12-19T06:10:43.213772+00:00",
+  "at": "2026-12-19T06:12:44.024179+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -126,7 +127,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-19T06:10:43.213772+00:00",
+   "at": "2026-12-19T06:12:44.024179+00:00",
    "error": "",
    "fetched": 293,
    "newest_posted": "2026-12-19T04:46:04.782656+00:00",
@@ -141,17 +142,19 @@
    "unique_ids": 285
   },
   "linkedin": {
-   "at": "2026-12-19T06:02:44.163584+00:00",
+   "at": "2026-12-19T06:12:44.024179+00:00",
    "error": "",
-   "fetched": 3,
+   "fetched": 10,
    "newest_posted": "2026-12-18",
    "oldest_posted": "2026-12-18",
    "sample_titles": [
     "T&T - Amplify Program April 2027 Technology & Transformation - Indonesia 1",
-    "Junior Software Engineer",
-    "Product Management Intern, Non-Flight Transportation"
+    "Internal Compliance",
+    "Intern",
+    "Apprenticeship - Financial Reporting",
+    "Customer Relationship Management Internship"
    ],
-   "unique_ids": 3
+   "unique_ids": 10
   }
  }
 }
