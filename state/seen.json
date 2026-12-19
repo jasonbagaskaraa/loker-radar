@@ -15,12 +15,13 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797688859.124612,
-  "linkedin": 1797688378.7929034
+  "kalibrr": 1797688978.7098439,
+  "linkedin": 1797688978.7098439
  },
  "last_run": {
-  "at": "2026-12-19T14:00:59.124593+00:00",
+  "at": "2026-12-19T14:02:58.709826+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -128,7 +129,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-19T14:00:59.124593+00:00",
+   "at": "2026-12-19T14:02:58.709826+00:00",
    "error": "",
    "fetched": 293,
    "newest_posted": "2026-12-19T04:46:04.782656+00:00",
@@ -140,22 +141,18 @@
     "Compliance Intern",
     "Demand Planning Intern"
    ],
-   "unique_ids": 288
+   "unique_ids": 286
   },
   "linkedin": {
-   "at": "2026-12-19T13:52:58.792886+00:00",
+   "at": "2026-12-19T14:02:58.709826+00:00",
    "error": "",
-   "fetched": 5,
+   "fetched": 1,
    "newest_posted": "2026-12-19",
-   "oldest_posted": "2026-12-18",
+   "oldest_posted": "2026-12-19",
    "sample_titles": [
-    "Associate Quality Assurance",
-    "Sampoerna Internship Program - Data, Insights & Analytics Intern",
-    "L1 SOC Analyst",
-    "Apprenticeship - Program Management (PRULeads)",
-    "Impact Internship: Operations (Quality Management)"
+    "Impact Internship - Operations (SMD) January Intake 2027"
    ],
-   "unique_ids": 5
+   "unique_ids": 1
   }
  }
 }
