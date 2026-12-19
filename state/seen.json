@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797702572.0156198,
-  "linkedin": 1797702091.2928445
+  "kalibrr": 1797702691.665993,
+  "linkedin": 1797702691.665993
  },
  "last_run": {
-  "at": "2026-12-19T17:49:32.015604+00:00",
+  "at": "2026-12-19T17:51:31.665979+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 5,
+  "passed_filter": 6,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -128,7 +129,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-19T17:49:32.015604+00:00",
+   "at": "2026-12-19T17:51:31.665979+00:00",
    "error": "",
    "fetched": 290,
    "newest_posted": "2026-12-19T04:46:04.782656+00:00",
@@ -143,17 +144,17 @@
    "unique_ids": 287
   },
   "linkedin": {
-   "at": "2026-12-19T17:41:31.292831+00:00",
+   "at": "2026-12-19T17:51:31.665979+00:00",
    "error": "",
    "fetched": 10,
    "newest_posted": "2026-12-19",
    "oldest_posted": "2026-12-18",
    "sample_titles": [
-    "Sampoerna Internship Program - Data, Insights & Analytics Intern",
     "Impact Internship - Operations (SMD) January Intake 2027",
-    "Impact Internship - Operations (Supply Chain) January Intake 2027",
-    "Consultant, Internship, Indonesia",
-    "Sampoerna Internship Program - Marketing Intern"
+    "Impact Internship - Operations (Education & Training) January Intake 2027",
+    "Associate Quality Assurance",
+    "Sampoerna Internship Program - Data, Insights & Analytics Intern",
+    "L1 SOC Analyst"
    ],
    "unique_ids": 10
   }
