@@ -15,12 +15,13 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797721187.2821367,
-  "linkedin": 1797720707.5688505
+  "kalibrr": 1797721307.3697019,
+  "linkedin": 1797721307.3697019
  },
  "last_run": {
-  "at": "2026-12-19T22:59:47.282115+00:00",
+  "at": "2026-12-19T23:01:47.369686+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -128,7 +129,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-19T22:59:47.282115+00:00",
+   "at": "2026-12-19T23:01:47.369686+00:00",
    "error": "",
    "fetched": 290,
    "newest_posted": "2026-12-19T04:46:04.782656+00:00",
@@ -143,19 +144,15 @@
    "unique_ids": 287
   },
   "linkedin": {
-   "at": "2026-12-19T22:51:47.568831+00:00",
+   "at": "2026-12-19T23:01:47.369686+00:00",
    "error": "",
-   "fetched": 10,
+   "fetched": 1,
    "newest_posted": "2026-12-19",
    "oldest_posted": "2026-12-19",
    "sample_titles": [
-    "Impact Internship - Operations (SMD) January Intake 2027",
-    "Impact Internship - Operations (Education & Training) January Intake 2027",
-    "Associate Quality Assurance",
-    "Sampoerna Internship Program - Data, Insights & Analytics Intern",
-    "Customer Technical Support"
+    "Impact Internship - Operations (SMD) January Intake 2027"
    ],
-   "unique_ids": 10
+   "unique_ids": 1
   }
  }
 }
