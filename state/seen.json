@@ -9,22 +9,23 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 1,
+   "fails": 0,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797690058.9380622,
-  "linkedin": 1797689578.929229
+  "kalibrr": 1797690179.0040016,
+  "linkedin": 1797690179.0040016
  },
  "last_run": {
-  "at": "2026-12-19T14:20:58.938043+00:00",
+  "at": "2026-12-19T14:22:59.003984+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 5,
+  "passed_filter": 6,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -128,7 +129,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-19T14:20:58.938043+00:00",
+   "at": "2026-12-19T14:22:59.003984+00:00",
    "error": "",
    "fetched": 293,
    "newest_posted": "2026-12-19T04:46:04.782656+00:00",
@@ -140,16 +141,22 @@
     "Compliance Intern",
     "Demand Planning Intern"
    ],
-   "unique_ids": 289
+   "unique_ids": 287
   },
   "linkedin": {
-   "at": "2026-12-19T14:12:58.929211+00:00",
-   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "at": "2026-12-19T14:22:59.003984+00:00",
+   "error": "",
+   "fetched": 6,
+   "newest_posted": "2026-12-19",
+   "oldest_posted": "2026-12-18",
+   "sample_titles": [
+    "Impact Internship - Operations (SMD) January Intake 2027",
+    "Associate Quality Assurance",
+    "Sampoerna Internship Program - Data, Insights & Analytics Intern",
+    "L1 SOC Analyst",
+    "Apprenticeship - Program Management (PRULeads)"
+   ],
+   "unique_ids": 6
   }
  }
 }
