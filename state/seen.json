@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797678657.3094807,
-  "linkedin": 1797678177.264587
+  "kalibrr": 1797678777.9901056,
+  "linkedin": 1797678777.9901056
  },
  "last_run": {
-  "at": "2026-12-19T11:10:57.309463+00:00",
+  "at": "2026-12-19T11:12:57.990089+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 5,
+  "passed_filter": 6,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -128,7 +129,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-19T11:10:57.309463+00:00",
+   "at": "2026-12-19T11:12:57.990089+00:00",
    "error": "",
    "fetched": 293,
    "newest_posted": "2026-12-19T04:46:04.782656+00:00",
@@ -143,16 +144,19 @@
    "unique_ids": 289
   },
   "linkedin": {
-   "at": "2026-12-19T11:02:57.264568+00:00",
+   "at": "2026-12-19T11:12:57.990089+00:00",
    "error": "",
-   "fetched": 2,
-   "newest_posted": "2026-12-18",
+   "fetched": 10,
+   "newest_posted": "2026-12-19",
    "oldest_posted": "2026-12-18",
    "sample_titles": [
+    "Sampoerna Internship Program - Data, Insights & Analytics Intern",
     "T&T - Amplify Program April 2027 Technology & Transformation - Indonesia 1",
+    "Sampoerna Internship Program - Marketing Intern",
+    "Executive Data Analyst",
     "Product Management Intern, Non-Flight Transportation"
    ],
-   "unique_ids": 2
+   "unique_ids": 10
   }
  }
 }
