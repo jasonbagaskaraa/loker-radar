@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 1,
+   "fails": 0,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797650443.9764864,
-  "linkedin": 1797649948.7654092
+  "kalibrr": 1797650563.6663468,
+  "linkedin": 1797650563.6663468
  },
  "last_run": {
-  "at": "2026-12-19T03:20:43.976470+00:00",
+  "at": "2026-12-19T03:22:43.666328+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -126,7 +127,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-19T03:20:43.976470+00:00",
+   "at": "2026-12-19T03:22:43.666328+00:00",
    "error": "",
    "fetched": 292,
    "newest_posted": "2026-12-18T11:36:49.776551+00:00",
@@ -138,16 +139,22 @@
     "Compliance Intern",
     "Demand Planning Intern"
    ],
-   "unique_ids": 286
+   "unique_ids": 289
   },
   "linkedin": {
-   "at": "2026-12-19T03:12:28.765389+00:00",
-   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "at": "2026-12-19T03:22:43.666328+00:00",
+   "error": "",
+   "fetched": 9,
+   "newest_posted": "2026-12-18",
+   "oldest_posted": "2026-12-18",
+   "sample_titles": [
+    "T&T - Amplify Program April 2027 Technology & Transformation - Indonesia 1",
+    "Intern",
+    "Product Management Intern, Non-Flight Transportation",
+    "Teknikal Support",
+    "IT Staff"
+   ],
+   "unique_ids": 9
   }
  }
 }
