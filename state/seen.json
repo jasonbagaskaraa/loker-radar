@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 1,
+   "fails": 0,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797660043.1738617,
-  "linkedin": 1797659563.627577
+  "kalibrr": 1797660164.1636007,
+  "linkedin": 1797660164.1636007
  },
  "last_run": {
-  "at": "2026-12-19T06:00:43.173844+00:00",
+  "at": "2026-12-19T06:02:44.163584+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -126,7 +127,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-19T06:00:43.173844+00:00",
+   "at": "2026-12-19T06:02:44.163584+00:00",
    "error": "",
    "fetched": 293,
    "newest_posted": "2026-12-19T04:46:04.782656+00:00",
@@ -138,16 +139,20 @@
     "Compliance Intern",
     "Demand Planning Intern"
    ],
-   "unique_ids": 290
+   "unique_ids": 285
   },
   "linkedin": {
-   "at": "2026-12-19T05:52:43.627560+00:00",
-   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "at": "2026-12-19T06:02:44.163584+00:00",
+   "error": "",
+   "fetched": 3,
+   "newest_posted": "2026-12-18",
+   "oldest_posted": "2026-12-18",
+   "sample_titles": [
+    "T&T - Amplify Program April 2027 Technology & Transformation - Indonesia 1",
+    "Junior Software Engineer",
+    "Product Management Intern, Non-Flight Transportation"
+   ],
+   "unique_ids": 3
   }
  }
 }
