@@ -15,12 +15,13 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797681657.9181302,
-  "linkedin": 1797681177.1828465
+  "kalibrr": 1797681777.257791,
+  "linkedin": 1797681777.257791
  },
  "last_run": {
-  "at": "2026-12-19T12:00:57.918112+00:00",
+  "at": "2026-12-19T12:02:57.257774+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -128,7 +129,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-19T12:00:57.918112+00:00",
+   "at": "2026-12-19T12:02:57.257774+00:00",
    "error": "",
    "fetched": 293,
    "newest_posted": "2026-12-19T04:46:04.782656+00:00",
@@ -140,22 +141,19 @@
     "Compliance Intern",
     "Demand Planning Intern"
    ],
-   "unique_ids": 289
+   "unique_ids": 290
   },
   "linkedin": {
-   "at": "2026-12-19T11:52:57.182829+00:00",
+   "at": "2026-12-19T12:02:57.257774+00:00",
    "error": "",
-   "fetched": 5,
-   "newest_posted": "2026-12-19",
+   "fetched": 2,
+   "newest_posted": "2026-12-18",
    "oldest_posted": "2026-12-18",
    "sample_titles": [
     "T&T - Amplify Program April 2027 Technology & Transformation - Indonesia 1",
-    "Associate Quality Assurance",
-    "Sampoerna Internship Program - Data, Insights & Analytics Intern",
-    "L1 SOC Analyst",
-    "Apprenticeship - Program Management (PRULeads)"
+    "Product Management Intern, Non-Flight Transportation"
    ],
-   "unique_ids": 5
+   "unique_ids": 2
   }
  }
 }
