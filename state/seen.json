@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797687658.5964181,
-  "linkedin": 1797687178.5366144
+  "kalibrr": 1797687779.1469815,
+  "linkedin": 1797687779.1469815
  },
  "last_run": {
-  "at": "2026-12-19T13:40:58.596399+00:00",
+  "at": "2026-12-19T13:42:59.146962+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 5,
+  "passed_filter": 6,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -128,7 +129,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-19T13:40:58.596399+00:00",
+   "at": "2026-12-19T13:42:59.146962+00:00",
    "error": "",
    "fetched": 293,
    "newest_posted": "2026-12-19T04:46:04.782656+00:00",
@@ -140,16 +141,22 @@
     "Compliance Intern",
     "Demand Planning Intern"
    ],
-   "unique_ids": 287
+   "unique_ids": 288
   },
   "linkedin": {
-   "at": "2026-12-19T13:32:58.536596+00:00",
+   "at": "2026-12-19T13:42:59.146962+00:00",
    "error": "",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "fetched": 10,
+   "newest_posted": "2026-12-19",
+   "oldest_posted": "2026-12-18",
+   "sample_titles": [
+    "Sampoerna Internship Program - Data, Insights & Analytics Intern",
+    "Impact Internship - Operations (SMD) January Intake 2027",
+    "Sampoerna Internship Program - Marketing Intern",
+    "Executive Data Analyst",
+    "Impact Internship: Operations (Quality Management)"
+   ],
+   "unique_ids": 10
   }
  }
 }
