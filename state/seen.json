@@ -15,12 +15,13 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797672657.4303172,
-  "linkedin": 1797672177.506002
+  "kalibrr": 1797672777.2774138,
+  "linkedin": 1797672777.2774138
  },
  "last_run": {
-  "at": "2026-12-19T09:30:57.430298+00:00",
+  "at": "2026-12-19T09:32:57.277396+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -126,7 +127,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-19T09:30:57.430298+00:00",
+   "at": "2026-12-19T09:32:57.277396+00:00",
    "error": "",
    "fetched": 293,
    "newest_posted": "2026-12-19T04:46:04.782656+00:00",
@@ -141,19 +142,17 @@
    "unique_ids": 289
   },
   "linkedin": {
-   "at": "2026-12-19T09:22:57.505984+00:00",
+   "at": "2026-12-19T09:32:57.277396+00:00",
    "error": "",
-   "fetched": 7,
-   "newest_posted": "2026-12-19",
+   "fetched": 3,
+   "newest_posted": "2026-12-18",
    "oldest_posted": "2026-12-18",
    "sample_titles": [
     "T&T - Amplify Program April 2027 Technology & Transformation - Indonesia 1",
-    "Product Management Intern, Non-Flight Transportation",
-    "IT Staff",
-    "Customer Relationship Management Internship",
-    "L1 SOC Analyst"
+    "Junior Software Engineer",
+    "Product Management Intern, Non-Flight Transportation"
    ],
-   "unique_ids": 7
+   "unique_ids": 3
   }
  }
 }
