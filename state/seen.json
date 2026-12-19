@@ -15,12 +15,13 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797657044.104077,
-  "linkedin": 1797656563.4450543
+  "kalibrr": 1797657163.765206,
+  "linkedin": 1797657163.765206
  },
  "last_run": {
-  "at": "2026-12-19T05:10:44.104060+00:00",
+  "at": "2026-12-19T05:12:43.765191+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -126,7 +127,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-19T05:10:44.104060+00:00",
+   "at": "2026-12-19T05:12:43.765191+00:00",
    "error": "",
    "fetched": 293,
    "newest_posted": "2026-12-19T04:46:04.782656+00:00",
@@ -138,21 +139,22 @@
     "Compliance Intern",
     "Demand Planning Intern"
    ],
-   "unique_ids": 289
+   "unique_ids": 290
   },
   "linkedin": {
-   "at": "2026-12-19T05:02:43.445038+00:00",
+   "at": "2026-12-19T05:12:43.765191+00:00",
    "error": "",
-   "fetched": 4,
+   "fetched": 10,
    "newest_posted": "2026-12-18",
    "oldest_posted": "2026-12-18",
    "sample_titles": [
     "T&T - Amplify Program April 2027 Technology & Transformation - Indonesia 1",
-    "Junior Software Engineer",
-    "Product Management Intern, Non-Flight Transportation",
-    "Intern"
+    "Internal Compliance",
+    "Intern",
+    "Apprenticeship - Financial Reporting",
+    "Customer Relationship Management Internship"
    ],
-   "unique_ids": 4
+   "unique_ids": 10
   }
  }
 }
