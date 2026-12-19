@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797673257.4488688,
-  "linkedin": 1797672777.2774138
+  "kalibrr": 1797673377.2896788,
+  "linkedin": 1797673377.2896788
  },
  "last_run": {
-  "at": "2026-12-19T09:40:57.448851+00:00",
+  "at": "2026-12-19T09:42:57.289661+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
-  "matched_new": 0,
-  "passed_filter": 5,
+  "matched_new": 1,
+  "passed_filter": 6,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -51,6 +52,7 @@
   "LinkedIn:4479300586": "2026-12-08T14:31:32.928421+00:00",
   "LinkedIn:4484666860": "2026-12-17T11:50:30.031106+00:00",
   "LinkedIn:4485560491": "2026-12-17T12:50:30.046005+00:00",
+  "LinkedIn:4495594684": "2026-12-19T09:42:57.289661+00:00",
   "LinkedIn:4496146344": "2026-12-05T16:28:49.377148+00:00",
   "LinkedIn:4496149223": "2026-12-05T16:28:49.377148+00:00",
   "LinkedIn:4497373701": "2026-12-04T13:43:45.595516+00:00",
@@ -118,6 +120,7 @@
   "x:performance data management internship|bank digital bca bca digital": "2026-12-11T20:44:27.290410+00:00",
   "x:product intern user research data|tuntun sekuritas indonesia": "2026-12-11T08:43:55.264567+00:00",
   "x:quality assurance internship|wahana meditek indonesia": "2026-12-17T04:20:02.476368+00:00",
+  "x:sampoerna internship program data insights analytics intern|hm sampoerna": "2026-12-19T09:42:57.289661+00:00",
   "x:software engineer intern 6 months paid internship|hithink technology indonesia": "2026-12-18T04:21:12.112325+00:00",
   "x:software engineer intern|astrnt": "2026-12-04T13:43:45.595516+00:00",
   "x:software engineer intern|dexa group": "2026-12-10T20:23:29.992022+00:00",
@@ -126,7 +129,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-19T09:40:57.448851+00:00",
+   "at": "2026-12-19T09:42:57.289661+00:00",
    "error": "",
    "fetched": 293,
    "newest_posted": "2026-12-19T04:46:04.782656+00:00",
@@ -141,17 +144,19 @@
    "unique_ids": 289
   },
   "linkedin": {
-   "at": "2026-12-19T09:32:57.277396+00:00",
+   "at": "2026-12-19T09:42:57.289661+00:00",
    "error": "",
-   "fetched": 3,
-   "newest_posted": "2026-12-18",
+   "fetched": 10,
+   "newest_posted": "2026-12-19",
    "oldest_posted": "2026-12-18",
    "sample_titles": [
+    "Sampoerna Internship Program - Data, Insights & Analytics Intern",
     "T&T - Amplify Program April 2027 Technology & Transformation - Indonesia 1",
-    "Junior Software Engineer",
-    "Product Management Intern, Non-Flight Transportation"
+    "Customer Relationship Management Internship",
+    "Fashion Global Regional Key Account Manager Project Intern (TikTok Shop by Tokopedia) - 2026 Start - 2027 Start",
+    "Sampoerna Internship Program - Marketing Intern"
    ],
-   "unique_ids": 3
+   "unique_ids": 10
   }
  }
 }
