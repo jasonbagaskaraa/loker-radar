@@ -15,12 +15,13 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797692371.495318,
-  "linkedin": 1797691891.949159
+  "kalibrr": 1797692491.5527792,
+  "linkedin": 1797692491.5527792
  },
  "last_run": {
-  "at": "2026-12-19T14:59:31.495303+00:00",
+  "at": "2026-12-19T15:01:31.552760+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -128,7 +129,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-19T14:59:31.495303+00:00",
+   "at": "2026-12-19T15:01:31.552760+00:00",
    "error": "",
    "fetched": 293,
    "newest_posted": "2026-12-19T04:46:04.782656+00:00",
@@ -140,22 +141,18 @@
     "Compliance Intern",
     "Demand Planning Intern"
    ],
-   "unique_ids": 286
+   "unique_ids": 287
   },
   "linkedin": {
-   "at": "2026-12-19T14:51:31.949144+00:00",
+   "at": "2026-12-19T15:01:31.552760+00:00",
    "error": "",
-   "fetched": 6,
+   "fetched": 1,
    "newest_posted": "2026-12-19",
-   "oldest_posted": "2026-12-18",
+   "oldest_posted": "2026-12-19",
    "sample_titles": [
-    "Impact Internship - Operations (SMD) January Intake 2027",
-    "Associate Quality Assurance",
-    "Sampoerna Internship Program - Data, Insights & Analytics Intern",
-    "L1 SOC Analyst",
-    "Apprenticeship - Program Management (PRULeads)"
+    "Impact Internship - Operations (SMD) January Intake 2027"
    ],
-   "unique_ids": 6
+   "unique_ids": 1
   }
  }
 }
