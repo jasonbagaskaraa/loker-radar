@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797801057.2270162,
-  "linkedin": 1797800577.572064
+  "kalibrr": 1797801177.696232,
+  "linkedin": 1797801177.696232
  },
  "last_run": {
-  "at": "2026-12-20T21:10:57.226996+00:00",
+  "at": "2026-12-20T21:12:57.696215+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 5,
+  "passed_filter": 7,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -132,7 +133,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-20T21:10:57.226996+00:00",
+   "at": "2026-12-20T21:12:57.696215+00:00",
    "error": "",
    "fetched": 289,
    "newest_posted": "2026-12-19T04:46:04.782656+00:00",
@@ -141,22 +142,23 @@
     "Finance Intern",
     "Recruitment Intern",
     "Accounting Intern",
-    "Demand Planning Intern",
-    "Compliance Intern"
+    "Compliance Intern",
+    "Demand Planning Intern"
    ],
-   "unique_ids": 285
+   "unique_ids": 286
   },
   "linkedin": {
-   "at": "2026-12-20T21:02:57.572043+00:00",
+   "at": "2026-12-20T21:12:57.696215+00:00",
    "error": "",
-   "fetched": 2,
+   "fetched": 3,
    "newest_posted": "2026-12-20",
    "oldest_posted": "2026-12-20",
    "sample_titles": [
+    "Business Intelligence Intern",
     "Data Warehouse Intern",
-    "Business Intelligence Intern"
+    "Admin kelas (Internship Unpaid)"
    ],
-   "unique_ids": 2
+   "unique_ids": 3
   }
  }
 }
