@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797772821.9958508,
-  "linkedin": 1797772341.439753
+  "kalibrr": 1797772941.882431,
+  "linkedin": 1797772941.882431
  },
  "last_run": {
-  "at": "2026-12-20T13:20:21.995832+00:00",
+  "at": "2026-12-20T13:22:21.882411+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -132,7 +133,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-20T13:20:21.995832+00:00",
+   "at": "2026-12-20T13:22:21.882411+00:00",
    "error": "",
    "fetched": 290,
    "newest_posted": "2026-12-19T04:46:04.782656+00:00",
@@ -147,19 +148,13 @@
    "unique_ids": 285
   },
   "linkedin": {
-   "at": "2026-12-20T13:12:21.439735+00:00",
-   "error": "",
-   "fetched": 8,
-   "newest_posted": "2026-12-20",
-   "oldest_posted": "2026-12-19",
-   "sample_titles": [
-    "Data Warehouse Intern",
-    "Impact Internship - Operations (SMD) January Intake 2027",
-    "Impact Internship - Operations (Supply Chain) January Intake 2027",
-    "Consultant, Internship, Indonesia",
-    "Admin kelas (Internship Unpaid)"
-   ],
-   "unique_ids": 8
+   "at": "2026-12-20T13:22:21.882411+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
