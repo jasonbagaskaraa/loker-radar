@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797749404.4209943,
-  "linkedin": 1797748925.0482666
+  "kalibrr": 1797749524.781579,
+  "linkedin": 1797749524.781579
  },
  "last_run": {
-  "at": "2026-12-20T06:50:04.420977+00:00",
+  "at": "2026-12-20T06:52:04.781561+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -128,7 +129,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-20T06:50:04.420977+00:00",
+   "at": "2026-12-20T06:52:04.781561+00:00",
    "error": "",
    "fetched": 290,
    "newest_posted": "2026-12-19T04:46:04.782656+00:00",
@@ -143,19 +144,13 @@
    "unique_ids": 287
   },
   "linkedin": {
-   "at": "2026-12-20T06:42:05.048249+00:00",
-   "error": "",
-   "fetched": 10,
-   "newest_posted": "2026-12-20",
-   "oldest_posted": "2026-12-19",
-   "sample_titles": [
-    "Sampoerna Internship Program - Data, Insights & Analytics Intern",
-    "Impact Internship - Operations (SMD) January Intake 2027",
-    "Impact Internship - Operations (Supply Chain) January Intake 2027",
-    "Consultant, Internship, Indonesia",
-    "Sampoerna Internship Program - Commercial Intern"
-   ],
-   "unique_ids": 10
+   "at": "2026-12-20T06:52:04.781561+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
