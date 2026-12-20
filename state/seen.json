@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797725387.2901852,
-  "linkedin": 1797724907.17284
+  "kalibrr": 1797725507.988995,
+  "linkedin": 1797725507.988995
  },
  "last_run": {
-  "at": "2026-12-20T00:09:47.290167+00:00",
+  "at": "2026-12-20T00:11:47.988981+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 5,
+  "passed_filter": 6,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -128,7 +129,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-20T00:09:47.290167+00:00",
+   "at": "2026-12-20T00:11:47.988981+00:00",
    "error": "",
    "fetched": 290,
    "newest_posted": "2026-12-19T04:46:04.782656+00:00",
@@ -140,18 +141,22 @@
     "Compliance Intern",
     "Demand Planning Intern"
    ],
-   "unique_ids": 287
+   "unique_ids": 285
   },
   "linkedin": {
-   "at": "2026-12-20T00:01:47.172821+00:00",
+   "at": "2026-12-20T00:11:47.988981+00:00",
    "error": "",
-   "fetched": 1,
+   "fetched": 10,
    "newest_posted": "2026-12-19",
    "oldest_posted": "2026-12-19",
    "sample_titles": [
-    "Impact Internship - Operations (SMD) January Intake 2027"
+    "Sampoerna Internship Program - Data, Insights & Analytics Intern",
+    "Impact Internship - Operations (SMD) January Intake 2027",
+    "Impact Internship - Operations (Supply Chain) January Intake 2027",
+    "Consultant, Internship, Indonesia",
+    "Sampoerna Internship Program - Commercial Intern"
    ],
-   "unique_ids": 1
+   "unique_ids": 10
   }
  }
 }
