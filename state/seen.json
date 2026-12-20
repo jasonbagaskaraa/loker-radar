@@ -9,22 +9,23 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 1,
+   "fails": 0,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797775839.8991723,
-  "linkedin": 1797775359.8008852
+  "kalibrr": 1797775960.134728,
+  "linkedin": 1797775960.134728
  },
  "last_run": {
-  "at": "2026-12-20T14:10:39.899153+00:00",
+  "at": "2026-12-20T14:12:40.134707+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 5,
+  "passed_filter": 7,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -132,7 +133,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-20T14:10:39.899153+00:00",
+   "at": "2026-12-20T14:12:40.134707+00:00",
    "error": "",
    "fetched": 290,
    "newest_posted": "2026-12-19T04:46:04.782656+00:00",
@@ -147,13 +148,19 @@
    "unique_ids": 287
   },
   "linkedin": {
-   "at": "2026-12-20T14:02:39.800866+00:00",
-   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "at": "2026-12-20T14:12:40.134707+00:00",
+   "error": "",
+   "fetched": 7,
+   "newest_posted": "2026-12-20",
+   "oldest_posted": "2026-12-19",
+   "sample_titles": [
+    "Business Intelligence Intern",
+    "Data Warehouse Intern",
+    "Impact Internship - Operations (Supply Chain) January Intake 2027",
+    "Consultant, Internship, Indonesia",
+    "Impact Internship - Operations (NPI) January Intake 2027"
+   ],
+   "unique_ids": 7
   }
  }
 }
