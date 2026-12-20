@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797771022.0565872,
-  "linkedin": 1797770541.2635381
+  "kalibrr": 1797771141.660756,
+  "linkedin": 1797771141.660756
  },
  "last_run": {
-  "at": "2026-12-20T12:50:22.056554+00:00",
+  "at": "2026-12-20T12:52:21.660739+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 5,
+  "passed_filter": 7,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -132,11 +133,11 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-20T12:50:22.056554+00:00",
+   "at": "2026-12-20T12:52:21.660739+00:00",
    "error": "",
    "fetched": 290,
    "newest_posted": "2026-12-19T04:46:04.782656+00:00",
-   "oldest_posted": "2026-02-20T02:33:25.418814+00:00",
+   "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
    "sample_titles": [
     "Finance Intern",
     "Recruitment Intern",
@@ -144,22 +145,22 @@
     "Compliance Intern",
     "Demand Planning Intern"
    ],
-   "unique_ids": 243
+   "unique_ids": 267
   },
   "linkedin": {
-   "at": "2026-12-20T12:42:21.263519+00:00",
+   "at": "2026-12-20T12:52:21.660739+00:00",
    "error": "",
-   "fetched": 8,
+   "fetched": 10,
    "newest_posted": "2026-12-20",
    "oldest_posted": "2026-12-19",
    "sample_titles": [
-    "Business Intelligence Intern",
     "Data Warehouse Intern",
+    "Business Intelligence Intern",
     "Impact Internship - Operations (SMD) January Intake 2027",
-    "Impact Internship - Operations (Supply Chain) January Intake 2027",
-    "Consultant, Internship, Indonesia"
+    "Impact Internship - Operations (Education & Training) January Intake 2027",
+    "Admin kelas (Internship Unpaid)"
    ],
-   "unique_ids": 8
+   "unique_ids": 10
   }
  }
 }
