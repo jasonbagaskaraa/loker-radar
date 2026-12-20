@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797804057.801797,
-  "linkedin": 1797803578.0066729
+  "kalibrr": 1797804177.7607753,
+  "linkedin": 1797804177.7607753
  },
  "last_run": {
-  "at": "2026-12-20T22:00:57.801778+00:00",
+  "at": "2026-12-20T22:02:57.760756+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 5,
+  "passed_filter": 7,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -132,7 +133,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-20T22:00:57.801778+00:00",
+   "at": "2026-12-20T22:02:57.760756+00:00",
    "error": "",
    "fetched": 289,
    "newest_posted": "2026-12-19T04:46:04.782656+00:00",
@@ -147,18 +148,16 @@
    "unique_ids": 286
   },
   "linkedin": {
-   "at": "2026-12-20T21:52:58.006653+00:00",
+   "at": "2026-12-20T22:02:57.760756+00:00",
    "error": "",
-   "fetched": 4,
+   "fetched": 2,
    "newest_posted": "2026-12-20",
    "oldest_posted": "2026-12-20",
    "sample_titles": [
     "Data Warehouse Intern",
-    "Business Intelligence Intern",
-    "Admin kelas (Internship Unpaid)",
-    "System Administrator"
+    "Business Intelligence Intern"
    ],
-   "unique_ids": 4
+   "unique_ids": 2
   }
  }
 }
