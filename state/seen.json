@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797768621.6190922,
-  "linkedin": 1797768141.2332683
+  "kalibrr": 1797768741.5534563,
+  "linkedin": 1797768741.5534563
  },
  "last_run": {
-  "at": "2026-12-20T12:10:21.619071+00:00",
+  "at": "2026-12-20T12:12:21.553435+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
-  "matched_new": 0,
-  "passed_filter": 5,
+  "matched_new": 1,
+  "passed_filter": 6,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -51,6 +52,7 @@
   "LinkedIn:4479300586": "2026-12-08T14:31:32.928421+00:00",
   "LinkedIn:4484666860": "2026-12-17T11:50:30.031106+00:00",
   "LinkedIn:4485560491": "2026-12-17T12:50:30.046005+00:00",
+  "LinkedIn:4495382616": "2026-12-20T12:12:21.553435+00:00",
   "LinkedIn:4495594684": "2026-12-19T09:42:57.289661+00:00",
   "LinkedIn:4496146344": "2026-12-05T16:28:49.377148+00:00",
   "LinkedIn:4496149223": "2026-12-05T16:28:49.377148+00:00",
@@ -93,6 +95,7 @@
   "x:data analyst intern group service|seven retail group": "2026-12-15T12:58:27.019197+00:00",
   "x:data analyst intern|polytama propindo": "2026-12-11T08:43:55.264567+00:00",
   "x:data intern|tada": "2026-12-09T03:22:02.067467+00:00",
+  "x:data warehouse intern|tiket com global tiket network": "2026-12-20T12:12:21.553435+00:00",
   "x:devsecops intern next level internship|mekari": "2026-12-05T16:28:49.377148+00:00",
   "x:digital partnership intern tribun network|kompas gramedia": "2026-12-16T09:33:23.945650+00:00",
   "x:full stack engineer intern|wolftagon": "2026-12-08T14:31:32.928421+00:00",
@@ -128,7 +131,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-20T12:10:21.619071+00:00",
+   "at": "2026-12-20T12:12:21.553435+00:00",
    "error": "",
    "fetched": 290,
    "newest_posted": "2026-12-19T04:46:04.782656+00:00",
@@ -140,18 +143,22 @@
     "Compliance Intern",
     "Demand Planning Intern"
    ],
-   "unique_ids": 283
+   "unique_ids": 287
   },
   "linkedin": {
-   "at": "2026-12-20T12:02:21.233247+00:00",
+   "at": "2026-12-20T12:12:21.553435+00:00",
    "error": "",
-   "fetched": 1,
-   "newest_posted": "2026-12-19",
+   "fetched": 8,
+   "newest_posted": "2026-12-20",
    "oldest_posted": "2026-12-19",
    "sample_titles": [
-    "Impact Internship - Operations (SMD) January Intake 2027"
+    "Data Warehouse Intern",
+    "Impact Internship - Operations (SMD) January Intake 2027",
+    "Impact Internship - Operations (Supply Chain) January Intake 2027",
+    "Consultant, Internship, Indonesia",
+    "Admin kelas (Internship Unpaid)"
    ],
-   "unique_ids": 1
+   "unique_ids": 8
   }
  }
 }
