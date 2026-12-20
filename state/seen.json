@@ -9,22 +9,23 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 1,
+   "fails": 0,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797772221.673248,
-  "linkedin": 1797771741.7303524
+  "kalibrr": 1797772341.439753,
+  "linkedin": 1797772341.439753
  },
  "last_run": {
-  "at": "2026-12-20T13:10:21.673230+00:00",
+  "at": "2026-12-20T13:12:21.439735+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 5,
+  "passed_filter": 6,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -132,7 +133,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-20T13:10:21.673230+00:00",
+   "at": "2026-12-20T13:12:21.439735+00:00",
    "error": "",
    "fetched": 290,
    "newest_posted": "2026-12-19T04:46:04.782656+00:00",
@@ -144,16 +145,22 @@
     "Compliance Intern",
     "Demand Planning Intern"
    ],
-   "unique_ids": 287
+   "unique_ids": 285
   },
   "linkedin": {
-   "at": "2026-12-20T13:02:21.730335+00:00",
-   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "at": "2026-12-20T13:12:21.439735+00:00",
+   "error": "",
+   "fetched": 8,
+   "newest_posted": "2026-12-20",
+   "oldest_posted": "2026-12-19",
+   "sample_titles": [
+    "Data Warehouse Intern",
+    "Impact Internship - Operations (SMD) January Intake 2027",
+    "Impact Internship - Operations (Supply Chain) January Intake 2027",
+    "Consultant, Internship, Indonesia",
+    "Admin kelas (Internship Unpaid)"
+   ],
+   "unique_ids": 8
   }
  }
 }
