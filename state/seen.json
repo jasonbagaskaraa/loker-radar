@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797781239.2520773,
-  "linkedin": 1797780760.1663542
+  "kalibrr": 1797781359.7176259,
+  "linkedin": 1797781359.7176259
  },
  "last_run": {
-  "at": "2026-12-20T15:40:39.252058+00:00",
+  "at": "2026-12-20T15:42:39.717606+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 5,
+  "passed_filter": 7,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -132,7 +133,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-20T15:40:39.252058+00:00",
+   "at": "2026-12-20T15:42:39.717606+00:00",
    "error": "",
    "fetched": 290,
    "newest_posted": "2026-12-19T04:46:04.782656+00:00",
@@ -147,16 +148,18 @@
    "unique_ids": 287
   },
   "linkedin": {
-   "at": "2026-12-20T15:32:40.166334+00:00",
+   "at": "2026-12-20T15:42:39.717606+00:00",
    "error": "",
-   "fetched": 2,
+   "fetched": 4,
    "newest_posted": "2026-12-20",
-   "oldest_posted": "2026-12-20",
+   "oldest_posted": "2026-12-19",
    "sample_titles": [
+    "Business Intelligence Intern",
     "Data Warehouse Intern",
-    "Business Intelligence Intern"
+    "Impact Internship - Operations (NPI) January Intake 2027",
+    "Admin kelas (Internship Unpaid)"
    ],
-   "unique_ids": 2
+   "unique_ids": 4
   }
  }
 }
