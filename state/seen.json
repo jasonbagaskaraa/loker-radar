@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797775239.3271654,
-  "linkedin": 1797774741.9371557
+  "kalibrr": 1797775359.8008852,
+  "linkedin": 1797775359.8008852
  },
  "last_run": {
-  "at": "2026-12-20T14:00:39.327144+00:00",
+  "at": "2026-12-20T14:02:39.800866+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -132,7 +133,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-20T14:00:39.327144+00:00",
+   "at": "2026-12-20T14:02:39.800866+00:00",
    "error": "",
    "fetched": 290,
    "newest_posted": "2026-12-19T04:46:04.782656+00:00",
@@ -144,22 +145,16 @@
     "Compliance Intern",
     "Demand Planning Intern"
    ],
-   "unique_ids": 283
+   "unique_ids": 284
   },
   "linkedin": {
-   "at": "2026-12-20T13:52:21.937136+00:00",
-   "error": "",
-   "fetched": 8,
-   "newest_posted": "2026-12-20",
-   "oldest_posted": "2026-12-19",
-   "sample_titles": [
-    "Data Warehouse Intern",
-    "Business Intelligence Intern",
-    "Impact Internship - Operations (Education & Training) January Intake 2027",
-    "Impact Internship - Operations (NPI) January Intake 2027",
-    "Admin kelas (Internship Unpaid)"
-   ],
-   "unique_ids": 8
+   "at": "2026-12-20T14:02:39.800866+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
