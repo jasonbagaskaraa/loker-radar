@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797769221.9769807,
-  "linkedin": 1797768741.5534563
+  "kalibrr": 1797769341.1713874,
+  "linkedin": 1797769341.1713874
  },
  "last_run": {
-  "at": "2026-12-20T12:20:21.976958+00:00",
+  "at": "2026-12-20T12:22:21.171365+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
-  "matched_new": 0,
-  "passed_filter": 5,
+  "matched_new": 1,
+  "passed_filter": 7,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -51,6 +52,7 @@
   "LinkedIn:4479300586": "2026-12-08T14:31:32.928421+00:00",
   "LinkedIn:4484666860": "2026-12-17T11:50:30.031106+00:00",
   "LinkedIn:4485560491": "2026-12-17T12:50:30.046005+00:00",
+  "LinkedIn:4487353625": "2026-12-20T12:22:21.171365+00:00",
   "LinkedIn:4495382616": "2026-12-20T12:12:21.553435+00:00",
   "LinkedIn:4495594684": "2026-12-19T09:42:57.289661+00:00",
   "LinkedIn:4496146344": "2026-12-05T16:28:49.377148+00:00",
@@ -89,6 +91,7 @@
   "x:ai application engineering intern|cloudmile": "2026-12-10T07:13:02.282117+00:00",
   "x:ai content creator paid intern|asa indonesia": "2026-12-08T10:51:20.234040+00:00",
   "x:ai robotics engineering intern|oriv global group": "2026-12-09T10:02:13.988395+00:00",
+  "x:business intelligence intern|tiket com global tiket network": "2026-12-20T12:22:21.171365+00:00",
   "x:center of excellence coe data migration intern|smart": "2026-12-07T20:10:57.349765+00:00",
   "x:cloud engineer intern|cloudmile": "2026-12-07T14:20:44.005720+00:00",
   "x:data analyst intern group service|seven retail group": "2026-12-15T12:58:27.019197+00:00",
@@ -130,7 +133,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-20T12:20:21.976958+00:00",
+   "at": "2026-12-20T12:22:21.171365+00:00",
    "error": "",
    "fetched": 290,
    "newest_posted": "2026-12-19T04:46:04.782656+00:00",
@@ -142,22 +145,22 @@
     "Compliance Intern",
     "Demand Planning Intern"
    ],
-   "unique_ids": 264
+   "unique_ids": 244
   },
   "linkedin": {
-   "at": "2026-12-20T12:12:21.553435+00:00",
+   "at": "2026-12-20T12:22:21.171365+00:00",
    "error": "",
-   "fetched": 8,
+   "fetched": 10,
    "newest_posted": "2026-12-20",
    "oldest_posted": "2026-12-19",
    "sample_titles": [
     "Data Warehouse Intern",
+    "Business Intelligence Intern",
     "Impact Internship - Operations (SMD) January Intake 2027",
-    "Impact Internship - Operations (Supply Chain) January Intake 2027",
-    "Consultant, Internship, Indonesia",
+    "Impact Internship - Operations (Education & Training) January Intake 2027",
     "Admin kelas (Internship Unpaid)"
    ],
-   "unique_ids": 8
+   "unique_ids": 10
   }
  }
 }
