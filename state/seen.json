@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797807057.5114324,
-  "linkedin": 1797806577.730695
+  "kalibrr": 1797807177.5554385,
+  "linkedin": 1797807177.5554385
  },
  "last_run": {
-  "at": "2026-12-20T22:50:57.511414+00:00",
+  "at": "2026-12-20T22:52:57.555423+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 5,
+  "passed_filter": 7,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -132,7 +133,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-20T22:50:57.511414+00:00",
+   "at": "2026-12-20T22:52:57.555423+00:00",
    "error": "",
    "fetched": 289,
    "newest_posted": "2026-12-19T04:46:04.782656+00:00",
@@ -144,20 +145,21 @@
     "Demand Planning Intern",
     "Compliance Intern"
    ],
-   "unique_ids": 286
+   "unique_ids": 285
   },
   "linkedin": {
-   "at": "2026-12-20T22:42:57.730680+00:00",
+   "at": "2026-12-20T22:52:57.555423+00:00",
    "error": "",
-   "fetched": 3,
+   "fetched": 4,
    "newest_posted": "2026-12-20",
    "oldest_posted": "2026-12-20",
    "sample_titles": [
-    "Business Intelligence Intern",
     "Data Warehouse Intern",
-    "Admin kelas (Internship Unpaid)"
+    "Business Intelligence Intern",
+    "Admin kelas (Internship Unpaid)",
+    "System Administrator"
    ],
-   "unique_ids": 3
+   "unique_ids": 4
   }
  }
 }
