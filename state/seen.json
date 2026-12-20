@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797780039.2279606,
-  "linkedin": 1797779559.301963
+  "kalibrr": 1797780160.172314,
+  "linkedin": 1797780160.172314
  },
  "last_run": {
-  "at": "2026-12-20T15:20:39.227941+00:00",
+  "at": "2026-12-20T15:22:40.172294+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 5,
+  "passed_filter": 7,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -132,7 +133,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-20T15:20:39.227941+00:00",
+   "at": "2026-12-20T15:22:40.172294+00:00",
    "error": "",
    "fetched": 290,
    "newest_posted": "2026-12-19T04:46:04.782656+00:00",
@@ -147,16 +148,16 @@
    "unique_ids": 287
   },
   "linkedin": {
-   "at": "2026-12-20T15:12:39.301943+00:00",
+   "at": "2026-12-20T15:22:40.172294+00:00",
    "error": "",
    "fetched": 4,
    "newest_posted": "2026-12-20",
    "oldest_posted": "2026-12-19",
    "sample_titles": [
-    "Business Intelligence Intern",
     "Data Warehouse Intern",
-    "Impact Internship - Operations (NPI) January Intake 2027",
-    "Admin kelas (Internship Unpaid)"
+    "Business Intelligence Intern",
+    "Admin kelas (Internship Unpaid)",
+    "Customer Technical Support"
    ],
    "unique_ids": 4
   }
