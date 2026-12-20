@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 2,
+   "fails": 0,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797764422.0770967,
-  "linkedin": 1797763941.8003929
+  "kalibrr": 1797764541.2825432,
+  "linkedin": 1797764541.2825432
  },
  "last_run": {
-  "at": "2026-12-20T11:00:22.077078+00:00",
+  "at": "2026-12-20T11:02:21.282527+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -128,7 +129,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-20T11:00:22.077078+00:00",
+   "at": "2026-12-20T11:02:21.282527+00:00",
    "error": "",
    "fetched": 290,
    "newest_posted": "2026-12-19T04:46:04.782656+00:00",
@@ -140,16 +141,18 @@
     "Compliance Intern",
     "Demand Planning Intern"
    ],
-   "unique_ids": 286
+   "unique_ids": 287
   },
   "linkedin": {
-   "at": "2026-12-20T10:52:21.800376+00:00",
-   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "at": "2026-12-20T11:02:21.282527+00:00",
+   "error": "",
+   "fetched": 1,
+   "newest_posted": "2026-12-19",
+   "oldest_posted": "2026-12-19",
+   "sample_titles": [
+    "Impact Internship - Operations (SMD) January Intake 2027"
+   ],
+   "unique_ids": 1
   }
  }
 }
