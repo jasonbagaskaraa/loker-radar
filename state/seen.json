@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797792041.0675433,
-  "linkedin": 1797791560.7831135
+  "kalibrr": 1797792160.871281,
+  "linkedin": 1797792160.871281
  },
  "last_run": {
-  "at": "2026-12-20T18:40:41.067520+00:00",
+  "at": "2026-12-20T18:42:40.871261+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -132,7 +133,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-20T18:40:41.067520+00:00",
+   "at": "2026-12-20T18:42:40.871261+00:00",
    "error": "",
    "fetched": 289,
    "newest_posted": "2026-12-19T04:46:04.782656+00:00",
@@ -144,19 +145,16 @@
     "Compliance Intern",
     "Demand Planning Intern"
    ],
-   "unique_ids": 280
+   "unique_ids": 281
   },
   "linkedin": {
-   "at": "2026-12-20T18:32:40.783090+00:00",
-   "error": "",
-   "fetched": 2,
-   "newest_posted": "2026-12-20",
-   "oldest_posted": "2026-12-20",
-   "sample_titles": [
-    "Data Warehouse Intern",
-    "Business Intelligence Intern"
-   ],
-   "unique_ids": 2
+   "at": "2026-12-20T18:42:40.871261+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
