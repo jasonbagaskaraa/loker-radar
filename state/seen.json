@@ -15,12 +15,13 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797768021.9327693,
-  "linkedin": 1797767541.2886646
+  "kalibrr": 1797768141.2332683,
+  "linkedin": 1797768141.2332683
  },
  "last_run": {
-  "at": "2026-12-20T12:00:21.932749+00:00",
+  "at": "2026-12-20T12:02:21.233247+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -128,7 +129,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-20T12:00:21.932749+00:00",
+   "at": "2026-12-20T12:02:21.233247+00:00",
    "error": "",
    "fetched": 290,
    "newest_posted": "2026-12-19T04:46:04.782656+00:00",
@@ -140,22 +141,18 @@
     "Compliance Intern",
     "Demand Planning Intern"
    ],
-   "unique_ids": 287
+   "unique_ids": 286
   },
   "linkedin": {
-   "at": "2026-12-20T11:52:21.288645+00:00",
+   "at": "2026-12-20T12:02:21.233247+00:00",
    "error": "",
-   "fetched": 8,
-   "newest_posted": "2026-12-20",
+   "fetched": 1,
+   "newest_posted": "2026-12-19",
    "oldest_posted": "2026-12-19",
    "sample_titles": [
-    "Impact Internship - Operations (SMD) January Intake 2027",
-    "Impact Internship - Operations (Education & Training) January Intake 2027",
-    "Admin kelas (Internship Unpaid)",
-    "Customer Technical Support",
-    "Consultant, Internship, Indonesia"
+    "Impact Internship - Operations (SMD) January Intake 2027"
    ],
-   "unique_ids": 8
+   "unique_ids": 1
   }
  }
 }
