@@ -9,22 +9,23 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 1,
+   "fails": 0,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797828074.504024,
-  "linkedin": 1797827594.8114138
+  "kalibrr": 1797828194.498762,
+  "linkedin": 1797828194.498762
  },
  "last_run": {
-  "at": "2026-12-21T04:41:14.504006+00:00",
+  "at": "2026-12-21T04:43:14.498745+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
-  "matched_new": 0,
-  "passed_filter": 5,
+  "matched_new": 1,
+  "passed_filter": 8,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -87,6 +88,7 @@
   "LinkedIn:4502359361": "2026-12-17T10:50:19.083530+00:00",
   "LinkedIn:4502633959": "2026-12-15T10:38:13.974724+00:00",
   "LinkedIn:4503646154": "2026-12-21T04:23:14.281183+00:00",
+  "LinkedIn:4504560178": "2026-12-21T04:43:14.498745+00:00",
   "x:ai administrative intern paid internship|hithink technology indonesia": "2026-12-16T07:59:23.220535+00:00",
   "x:ai application engineering intern|cloudmile": "2026-12-10T07:13:02.282117+00:00",
   "x:ai content creator paid intern|asa indonesia": "2026-12-08T10:51:20.234040+00:00",
@@ -97,6 +99,7 @@
   "x:data analyst intern group service|seven retail group": "2026-12-15T12:58:27.019197+00:00",
   "x:data analyst intern|polytama propindo": "2026-12-11T08:43:55.264567+00:00",
   "x:data intern|tada": "2026-12-09T03:22:02.067467+00:00",
+  "x:data support business strategy intern|prudential syariah": "2026-12-21T04:43:14.498745+00:00",
   "x:data warehouse intern|tiket com global tiket network": "2026-12-20T12:12:21.553435+00:00",
   "x:devsecops intern next level internship|mekari": "2026-12-05T16:28:49.377148+00:00",
   "x:digital partnership intern tribun network|kompas gramedia": "2026-12-16T09:33:23.945650+00:00",
@@ -134,7 +137,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-21T04:41:14.504006+00:00",
+   "at": "2026-12-21T04:43:14.498745+00:00",
    "error": "",
    "fetched": 289,
    "newest_posted": "2026-12-21T04:33:58.887655+00:00",
@@ -146,16 +149,22 @@
     "Compliance Intern",
     "Demand Planning Intern"
    ],
-   "unique_ids": 286
+   "unique_ids": 285
   },
   "linkedin": {
-   "at": "2026-12-21T04:33:14.811396+00:00",
-   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "at": "2026-12-21T04:43:14.498745+00:00",
+   "error": "",
+   "fetched": 8,
+   "newest_posted": "2026-12-21",
+   "oldest_posted": "2026-12-20",
+   "sample_titles": [
+    "Business Intelligence Intern",
+    "Data Warehouse Intern",
+    "Data Support Business Strategy Intern",
+    "Talent Assessment Internship",
+    "Marketing Operations Intern"
+   ],
+   "unique_ids": 8
   }
  }
 }
