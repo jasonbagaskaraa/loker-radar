@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797895331.8342485,
-  "linkedin": 1797894851.22024
+  "kalibrr": 1797895451.182803,
+  "linkedin": 1797895451.182803
  },
  "last_run": {
-  "at": "2026-12-21T23:22:11.834228+00:00",
+  "at": "2026-12-21T23:24:11.182786+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 5,
+  "passed_filter": 10,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -150,7 +151,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-21T23:22:11.834228+00:00",
+   "at": "2026-12-21T23:24:11.182786+00:00",
    "error": "",
    "fetched": 287,
    "newest_posted": "2026-12-21T07:33:47.949212+00:00",
@@ -162,20 +163,20 @@
     "Demand Planning Intern",
     "Compliance Intern"
    ],
-   "unique_ids": 284
+   "unique_ids": 281
   },
   "linkedin": {
-   "at": "2026-12-21T23:14:11.220223+00:00",
+   "at": "2026-12-21T23:24:11.182786+00:00",
    "error": "",
    "fetched": 10,
    "newest_posted": "2026-12-21",
    "oldest_posted": "2026-12-21",
    "sample_titles": [
-    "Group Pricing Intern",
-    "Talent Assessment Internship",
+    "Sampoerna Internship Program - Information Technology Intern - Software Development",
     "Web Developer Intern",
-    "Internship post medical check up - KFD",
-    "Apprenticeship - Agency Business Conduct Controlling"
+    "Tencent Cloud – Solution Architecture Intern, Gen AI & Cloud(Indoensia)",
+    "API Integration Intern",
+    "Laravel Programmer Intern Batch Januari 2027 (PAID)"
    ],
    "unique_ids": 10
   }
