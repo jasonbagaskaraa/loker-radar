@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797877914.9001741,
-  "linkedin": 1797877434.2286866
+  "kalibrr": 1797878034.8183813,
+  "linkedin": 1797878034.8183813
  },
  "last_run": {
-  "at": "2026-12-21T18:31:54.900156+00:00",
+  "at": "2026-12-21T18:33:54.818362+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -150,7 +151,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-21T18:31:54.900156+00:00",
+   "at": "2026-12-21T18:33:54.818362+00:00",
    "error": "",
    "fetched": 287,
    "newest_posted": "2026-12-21T07:33:47.949212+00:00",
@@ -162,22 +163,16 @@
     "Compliance Intern",
     "Demand Planning Intern"
    ],
-   "unique_ids": 284
+   "unique_ids": 281
   },
   "linkedin": {
-   "at": "2026-12-21T18:23:54.228667+00:00",
-   "error": "",
-   "fetched": 10,
-   "newest_posted": "2026-12-21",
-   "oldest_posted": "2026-12-21",
-   "sample_titles": [
-    "Sampoerna Internship Program - Information Technology Intern - Software Development",
-    "Web Developer Intern",
-    "Tencent Cloud – Solution Architecture Intern, Gen AI & Cloud(Indoensia)",
-    "API Integration Intern",
-    "Laravel Programmer Intern Batch Januari 2027 (PAID)"
-   ],
-   "unique_ids": 10
+   "at": "2026-12-21T18:33:54.818362+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
