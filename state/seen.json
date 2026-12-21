@@ -9,22 +9,23 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 2,
+   "fails": 0,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797837074.3853006,
-  "linkedin": 1797836594.5710435
+  "kalibrr": 1797837194.2566948,
+  "linkedin": 1797837194.2566948
  },
  "last_run": {
-  "at": "2026-12-21T07:11:14.385282+00:00",
+  "at": "2026-12-21T07:13:14.256675+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 5,
+  "passed_filter": 8,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -136,7 +137,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-21T07:11:14.385282+00:00",
+   "at": "2026-12-21T07:13:14.256675+00:00",
    "error": "",
    "fetched": 291,
    "newest_posted": "2026-12-21T06:59:56.541737+00:00",
@@ -151,13 +152,19 @@
    "unique_ids": 286
   },
   "linkedin": {
-   "at": "2026-12-21T07:03:14.571013+00:00",
-   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "at": "2026-12-21T07:13:14.256675+00:00",
+   "error": "",
+   "fetched": 8,
+   "newest_posted": "2026-12-21",
+   "oldest_posted": "2026-12-20",
+   "sample_titles": [
+    "Business Intelligence Intern",
+    "Data Warehouse Intern",
+    "Data Support Business Strategy Intern",
+    "Talent Assessment Internship",
+    "Internship post medical check up - KFD"
+   ],
+   "unique_ids": 8
   }
  }
 }
