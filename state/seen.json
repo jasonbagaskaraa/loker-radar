@@ -9,22 +9,23 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 1,
+   "fails": 0,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797826874.6636348,
-  "linkedin": 1797826394.7155952
+  "kalibrr": 1797826994.2812018,
+  "linkedin": 1797826994.2812018
  },
  "last_run": {
-  "at": "2026-12-21T04:21:14.663615+00:00",
+  "at": "2026-12-21T04:23:14.281183+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
-  "matched_new": 0,
-  "passed_filter": 5,
+  "matched_new": 1,
+  "passed_filter": 8,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -86,6 +87,7 @@
   "LinkedIn:4502102099": "2026-12-16T07:59:23.220535+00:00",
   "LinkedIn:4502359361": "2026-12-17T10:50:19.083530+00:00",
   "LinkedIn:4502633959": "2026-12-15T10:38:13.974724+00:00",
+  "LinkedIn:4503646154": "2026-12-21T04:23:14.281183+00:00",
   "x:ai administrative intern paid internship|hithink technology indonesia": "2026-12-16T07:59:23.220535+00:00",
   "x:ai application engineering intern|cloudmile": "2026-12-10T07:13:02.282117+00:00",
   "x:ai content creator paid intern|asa indonesia": "2026-12-08T10:51:20.234040+00:00",
@@ -113,6 +115,7 @@
   "x:it intern period january 2027|surya semesta internusa": "2026-12-09T12:02:15.179117+00:00",
   "x:it intern|app group": "2026-12-14T10:37:23.198842+00:00",
   "x:it intern|laku6 com": "2026-12-17T12:50:30.046005+00:00",
+  "x:it security internship|mnc financial services mnc kapital indonesia": "2026-12-21T04:23:14.281183+00:00",
   "x:it security intern|dans multi pro": "2026-12-14T11:09:23.360444+00:00",
   "x:it support intern|kpn corp": "2026-12-17T10:50:19.083530+00:00",
   "x:it support operational intern|kpn corp": "2026-12-14T10:57:24.101757+00:00",
@@ -132,7 +135,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-21T04:21:14.663615+00:00",
+   "at": "2026-12-21T04:23:14.281183+00:00",
    "error": "",
    "fetched": 289,
    "newest_posted": "2026-12-21T04:18:48.310720+00:00",
@@ -144,16 +147,22 @@
     "Compliance Intern",
     "Demand Planning Intern"
    ],
-   "unique_ids": 282
+   "unique_ids": 286
   },
   "linkedin": {
-   "at": "2026-12-21T04:13:14.715577+00:00",
-   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "at": "2026-12-21T04:23:14.281183+00:00",
+   "error": "",
+   "fetched": 10,
+   "newest_posted": "2026-12-21",
+   "oldest_posted": "2026-12-20",
+   "sample_titles": [
+    "IT Security Internship",
+    "Data Warehouse Intern",
+    "Business Intelligence Intern",
+    "Project Management Intern",
+    "Admin kelas (Internship Unpaid)"
+   ],
+   "unique_ids": 10
   }
  }
 }
