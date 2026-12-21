@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797865914.9293284,
-  "linkedin": 1797865434.343785
+  "kalibrr": 1797866034.1747723,
+  "linkedin": 1797866034.1747723
  },
  "last_run": {
-  "at": "2026-12-21T15:11:54.929312+00:00",
+  "at": "2026-12-21T15:13:54.174757+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 5,
+  "passed_filter": 7,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -146,7 +147,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-21T15:11:54.929312+00:00",
+   "at": "2026-12-21T15:13:54.174757+00:00",
    "error": "",
    "fetched": 290,
    "newest_posted": "2026-12-21T07:33:47.949212+00:00",
@@ -158,20 +159,20 @@
     "Compliance Intern",
     "Demand Planning Intern"
    ],
-   "unique_ids": 285
+   "unique_ids": 287
   },
   "linkedin": {
-   "at": "2026-12-21T15:03:54.343768+00:00",
+   "at": "2026-12-21T15:13:54.174757+00:00",
    "error": "",
    "fetched": 10,
    "newest_posted": "2026-12-21",
    "oldest_posted": "2026-12-21",
    "sample_titles": [
+    "Group Pricing Intern",
+    "Data Support Business Strategy Intern",
+    "Talent Assessment Internship",
     "Web Developer Intern",
-    "Laravel Programmer Intern Batch Januari 2027 (PAID)",
-    "API Integration Intern",
-    "Development Control Officer - Intern",
-    "[Tencent Cloud 2028 Bright Star Program] Product Solution Architect Intern, Data & AI"
+    "Internship post medical check up - KFD"
    ],
    "unique_ids": 10
   }
