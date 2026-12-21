@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797846693.0760667,
-  "linkedin": 1797846212.2724617
+  "kalibrr": 1797846812.2837863,
+  "linkedin": 1797846812.2837863
  },
  "last_run": {
-  "at": "2026-12-21T09:51:33.076045+00:00",
+  "at": "2026-12-21T09:53:32.283764+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 5,
+  "passed_filter": 8,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -136,7 +137,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-21T09:51:33.076045+00:00",
+   "at": "2026-12-21T09:53:32.283764+00:00",
    "error": "",
    "fetched": 291,
    "newest_posted": "2026-12-21T07:33:47.949212+00:00",
@@ -148,20 +149,20 @@
     "Compliance Intern",
     "Demand Planning Intern"
    ],
-   "unique_ids": 286
+   "unique_ids": 284
   },
   "linkedin": {
-   "at": "2026-12-21T09:43:32.272439+00:00",
+   "at": "2026-12-21T09:53:32.283764+00:00",
    "error": "",
    "fetched": 10,
    "newest_posted": "2026-12-21",
    "oldest_posted": "2026-12-20",
    "sample_titles": [
-    "Business Intelligence Intern",
     "Data Warehouse Intern",
-    "Group Pricing Intern",
-    "Data Support Business Strategy Intern",
-    "Talent Assessment Internship"
+    "Laravel Programmer Intern Batch Januari 2027 (PAID)",
+    "Business Intelligence Intern",
+    "IT ETS L1 Application Support",
+    "CRM Intern (Internship)"
    ],
    "unique_ids": 10
   }
