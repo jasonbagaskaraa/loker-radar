@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797855094.760978,
-  "linkedin": 1797854614.2651522
+  "kalibrr": 1797855214.9100487,
+  "linkedin": 1797855214.9100487
  },
  "last_run": {
-  "at": "2026-12-21T12:11:34.760956+00:00",
+  "at": "2026-12-21T12:13:34.910029+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 5,
+  "passed_filter": 7,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -138,7 +139,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-21T12:11:34.760956+00:00",
+   "at": "2026-12-21T12:13:34.910029+00:00",
    "error": "",
    "fetched": 290,
    "newest_posted": "2026-12-21T07:33:47.949212+00:00",
@@ -153,19 +154,19 @@
    "unique_ids": 284
   },
   "linkedin": {
-   "at": "2026-12-21T12:03:34.265135+00:00",
+   "at": "2026-12-21T12:13:34.910029+00:00",
    "error": "",
-   "fetched": 6,
+   "fetched": 10,
    "newest_posted": "2026-12-21",
-   "oldest_posted": "2026-12-20",
+   "oldest_posted": "2026-12-21",
    "sample_titles": [
-    "Web Developer Intern",
-    "Laravel Programmer Intern Batch Januari 2027 (PAID)",
-    "Data Warehouse Intern",
-    "API Integration Intern",
-    "Development Control Officer - Intern"
+    "Group Pricing Intern",
+    "Data Support Business Strategy Intern",
+    "Talent Assessment Internship",
+    "CRM Intern (Internship)",
+    "Web Developer Intern"
    ],
-   "unique_ids": 6
+   "unique_ids": 10
   }
  }
 }
