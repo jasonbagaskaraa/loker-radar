@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797840692.2667966,
-  "linkedin": 1797840212.2258282
+  "kalibrr": 1797840812.7896929,
+  "linkedin": 1797840812.7896929
  },
  "last_run": {
-  "at": "2026-12-21T08:11:32.266773+00:00",
+  "at": "2026-12-21T08:13:32.789673+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 5,
+  "passed_filter": 8,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -136,7 +137,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-21T08:11:32.266773+00:00",
+   "at": "2026-12-21T08:13:32.789673+00:00",
    "error": "",
    "fetched": 292,
    "newest_posted": "2026-12-21T07:33:47.949212+00:00",
@@ -148,20 +149,22 @@
     "Compliance Intern",
     "Demand Planning Intern"
    ],
-   "unique_ids": 288
+   "unique_ids": 289
   },
   "linkedin": {
-   "at": "2026-12-21T08:03:32.225807+00:00",
+   "at": "2026-12-21T08:13:32.789673+00:00",
    "error": "",
-   "fetched": 3,
+   "fetched": 7,
    "newest_posted": "2026-12-21",
    "oldest_posted": "2026-12-20",
    "sample_titles": [
+    "Business Intelligence Intern",
     "Data Warehouse Intern",
-    "IT Security Internship",
-    "Business Intelligence Intern"
+    "Data Support Business Strategy Intern",
+    "Talent Assessment Internship",
+    "CRM Intern (Internship)"
    ],
-   "unique_ids": 3
+   "unique_ids": 7
   }
  }
 }
