@@ -5,7 +5,7 @@
    "warned": false
   },
   "kalibrr": {
-   "fails": 1,
+   "fails": 0,
    "warned": false
   },
   "linkedin": {
@@ -15,17 +15,16 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797837812.668166,
+  "kalibrr": 1797837932.5646634,
   "linkedin": 1797837812.668166
  },
  "last_run": {
-  "at": "2026-12-21T07:23:32.668142+00:00",
+  "at": "2026-12-21T07:25:32.564641+00:00",
   "checked": [
-   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 3,
+  "passed_filter": 5,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -137,13 +136,19 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-21T07:23:32.668142+00:00",
-   "error": "HTTP 521 dari https://www.kalibrr.com/kjs/job_board/search?limit=50&offset=0&text=intern&count",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "at": "2026-12-21T07:25:32.564641+00:00",
+   "error": "",
+   "fetched": 291,
+   "newest_posted": "2026-12-21T06:59:56.541737+00:00",
+   "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
+   "sample_titles": [
+    "Finance Intern",
+    "Recruitment Intern",
+    "Accounting Intern",
+    "Compliance Intern",
+    "Demand Planning Intern"
+   ],
+   "unique_ids": 285
   },
   "linkedin": {
    "at": "2026-12-21T07:23:32.668142+00:00",
