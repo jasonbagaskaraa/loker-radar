@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797843092.5374062,
-  "linkedin": 1797842612.8651586
+  "kalibrr": 1797843213.005878,
+  "linkedin": 1797843213.005878
  },
  "last_run": {
-  "at": "2026-12-21T08:51:32.537383+00:00",
+  "at": "2026-12-21T08:53:33.005854+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 5,
+  "passed_filter": 8,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -136,7 +137,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-21T08:51:32.537383+00:00",
+   "at": "2026-12-21T08:53:33.005854+00:00",
    "error": "",
    "fetched": 292,
    "newest_posted": "2026-12-21T07:33:47.949212+00:00",
@@ -151,19 +152,19 @@
    "unique_ids": 289
   },
   "linkedin": {
-   "at": "2026-12-21T08:43:32.865138+00:00",
+   "at": "2026-12-21T08:53:33.005854+00:00",
    "error": "",
-   "fetched": 9,
+   "fetched": 10,
    "newest_posted": "2026-12-21",
    "oldest_posted": "2026-12-20",
    "sample_titles": [
-    "Business Intelligence Intern",
     "Data Warehouse Intern",
-    "Data Support Business Strategy Intern",
-    "Talent Assessment Internship",
-    "CRM Intern (Internship)"
+    "Laravel Programmer Intern Batch Januari 2027 (PAID)",
+    "Business Intelligence Intern",
+    "Project Management Intern",
+    "IT ETS L1 Application Support"
    ],
-   "unique_ids": 9
+   "unique_ids": 10
   }
  }
 }
