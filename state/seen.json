@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797832874.579554,
-  "linkedin": 1797832394.3087816
+  "kalibrr": 1797832994.8438427,
+  "linkedin": 1797832994.8438427
  },
  "last_run": {
-  "at": "2026-12-21T06:01:14.579532+00:00",
+  "at": "2026-12-21T06:03:14.843821+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -136,7 +137,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-21T06:01:14.579532+00:00",
+   "at": "2026-12-21T06:03:14.843821+00:00",
    "error": "",
    "fetched": 289,
    "newest_posted": "2026-12-21T04:33:58.887655+00:00",
@@ -151,19 +152,13 @@
    "unique_ids": 283
   },
   "linkedin": {
-   "at": "2026-12-21T05:53:14.308763+00:00",
-   "error": "",
-   "fetched": 9,
-   "newest_posted": "2026-12-21",
-   "oldest_posted": "2026-12-20",
-   "sample_titles": [
-    "IT Security Internship",
-    "Data Warehouse Intern",
-    "Business Intelligence Intern",
-    "Project Management Intern",
-    "Admin kelas (Internship Unpaid)"
-   ],
-   "unique_ids": 9
+   "at": "2026-12-21T06:03:14.843821+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
