@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797831074.2902696,
-  "linkedin": 1797830594.5182037
+  "kalibrr": 1797831194.1850224,
+  "linkedin": 1797831194.1850224
  },
  "last_run": {
-  "at": "2026-12-21T05:31:14.290251+00:00",
+  "at": "2026-12-21T05:33:14.185002+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 5,
+  "passed_filter": 8,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -136,7 +137,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-21T05:31:14.290251+00:00",
+   "at": "2026-12-21T05:33:14.185002+00:00",
    "error": "",
    "fetched": 289,
    "newest_posted": "2026-12-21T04:33:58.887655+00:00",
@@ -148,22 +149,20 @@
     "Compliance Intern",
     "Demand Planning Intern"
    ],
-   "unique_ids": 283
+   "unique_ids": 282
   },
   "linkedin": {
-   "at": "2026-12-21T05:23:14.518186+00:00",
+   "at": "2026-12-21T05:33:14.185002+00:00",
    "error": "",
-   "fetched": 9,
+   "fetched": 3,
    "newest_posted": "2026-12-21",
    "oldest_posted": "2026-12-20",
    "sample_titles": [
-    "IT Security Internship",
     "Data Warehouse Intern",
-    "Business Intelligence Intern",
-    "Project Management Intern",
-    "Admin kelas (Internship Unpaid)"
+    "IT Security Internship",
+    "Business Intelligence Intern"
    ],
-   "unique_ids": 9
+   "unique_ids": 3
   }
  }
 }
