@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797861714.9562566,
-  "linkedin": 1797861234.4721332
+  "kalibrr": 1797861835.121567,
+  "linkedin": 1797861835.121567
  },
  "last_run": {
-  "at": "2026-12-21T14:01:54.956240+00:00",
+  "at": "2026-12-21T14:03:55.121546+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 5,
+  "passed_filter": 11,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -146,7 +147,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-21T14:01:54.956240+00:00",
+   "at": "2026-12-21T14:03:55.121546+00:00",
    "error": "",
    "fetched": 290,
    "newest_posted": "2026-12-21T07:33:47.949212+00:00",
@@ -158,20 +159,20 @@
     "Compliance Intern",
     "Demand Planning Intern"
    ],
-   "unique_ids": 287
+   "unique_ids": 285
   },
   "linkedin": {
-   "at": "2026-12-21T13:53:54.472114+00:00",
+   "at": "2026-12-21T14:03:55.121546+00:00",
    "error": "",
    "fetched": 10,
    "newest_posted": "2026-12-21",
    "oldest_posted": "2026-12-21",
    "sample_titles": [
     "Web Developer Intern",
-    "API Integration Intern",
     "Laravel Programmer Intern Batch Januari 2027 (PAID)",
+    "API Integration Intern",
     "Development Control Officer - Intern",
-    "[Tencent Cloud 2028 Bright Star Program] Product Solution Architect Intern, Edge & Networking"
+    "[Tencent Cloud 2028 Bright Star Program] Product Solution Architect Intern, Data & AI"
    ],
    "unique_ids": 10
   }
