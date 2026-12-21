@@ -9,22 +9,23 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 1,
+   "fails": 0,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797812457.8284376,
-  "linkedin": 1797811977.86301
+  "kalibrr": 1797812578.0620363,
+  "linkedin": 1797812578.0620363
  },
  "last_run": {
-  "at": "2026-12-21T00:20:57.828423+00:00",
+  "at": "2026-12-21T00:22:58.062020+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 5,
+  "passed_filter": 7,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -132,7 +133,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-21T00:20:57.828423+00:00",
+   "at": "2026-12-21T00:22:58.062020+00:00",
    "error": "",
    "fetched": 287,
    "newest_posted": "2026-12-19T04:46:04.782656+00:00",
@@ -141,19 +142,23 @@
     "Finance Intern",
     "Recruitment Intern",
     "Accounting Intern",
-    "Demand Planning Intern",
-    "Compliance Intern"
+    "Compliance Intern",
+    "Demand Planning Intern"
    ],
-   "unique_ids": 284
+   "unique_ids": 283
   },
   "linkedin": {
-   "at": "2026-12-21T00:12:57.862993+00:00",
-   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "at": "2026-12-21T00:22:58.062020+00:00",
+   "error": "",
+   "fetched": 3,
+   "newest_posted": "2026-12-20",
+   "oldest_posted": "2026-12-20",
+   "sample_titles": [
+    "Data Warehouse Intern",
+    "Business Intelligence Intern",
+    "Admin kelas (Internship Unpaid)"
+   ],
+   "unique_ids": 3
   }
  }
 }
