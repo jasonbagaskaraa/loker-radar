@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797891131.413428,
-  "linkedin": 1797890651.2070878
+  "kalibrr": 1797891251.66664,
+  "linkedin": 1797891251.66664
  },
  "last_run": {
-  "at": "2026-12-21T22:12:11.413412+00:00",
+  "at": "2026-12-21T22:14:11.666624+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -150,7 +151,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-21T22:12:11.413412+00:00",
+   "at": "2026-12-21T22:14:11.666624+00:00",
    "error": "",
    "fetched": 287,
    "newest_posted": "2026-12-21T07:33:47.949212+00:00",
@@ -162,22 +163,16 @@
     "Demand Planning Intern",
     "Compliance Intern"
    ],
-   "unique_ids": 284
+   "unique_ids": 282
   },
   "linkedin": {
-   "at": "2026-12-21T22:04:11.207070+00:00",
-   "error": "",
-   "fetched": 10,
-   "newest_posted": "2026-12-21",
-   "oldest_posted": "2026-12-21",
-   "sample_titles": [
-    "Sampoerna Internship Program - Information Technology Intern - Software Development",
-    "Web Developer Intern",
-    "Laravel Programmer Intern Batch Januari 2027 (PAID)",
-    "API Integration Intern",
-    "Development Control Officer - Intern"
-   ],
-   "unique_ids": 10
+   "at": "2026-12-21T22:14:11.666624+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
