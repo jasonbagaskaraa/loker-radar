@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797832274.5590625,
-  "linkedin": 1797831795.0796602
+  "kalibrr": 1797832394.3087816,
+  "linkedin": 1797832394.3087816
  },
  "last_run": {
-  "at": "2026-12-21T05:51:14.559043+00:00",
+  "at": "2026-12-21T05:53:14.308763+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 5,
+  "passed_filter": 8,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -136,7 +137,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-21T05:51:14.559043+00:00",
+   "at": "2026-12-21T05:53:14.308763+00:00",
    "error": "",
    "fetched": 289,
    "newest_posted": "2026-12-21T04:33:58.887655+00:00",
@@ -144,26 +145,26 @@
    "sample_titles": [
     "Finance Intern",
     "Recruitment Intern",
-    "Accounting Intern",
     "Compliance Intern",
+    "Accounting Intern",
     "Demand Planning Intern"
    ],
    "unique_ids": 282
   },
   "linkedin": {
-   "at": "2026-12-21T05:43:15.079643+00:00",
+   "at": "2026-12-21T05:53:14.308763+00:00",
    "error": "",
-   "fetched": 6,
+   "fetched": 9,
    "newest_posted": "2026-12-21",
    "oldest_posted": "2026-12-20",
    "sample_titles": [
-    "Business Intelligence Intern",
+    "IT Security Internship",
     "Data Warehouse Intern",
-    "Data Support Business Strategy Intern",
-    "Talent Assessment Internship",
-    "Finance Accounting (MAGANG)"
+    "Business Intelligence Intern",
+    "Project Management Intern",
+    "Admin kelas (Internship Unpaid)"
    ],
-   "unique_ids": 6
+   "unique_ids": 9
   }
  }
 }
