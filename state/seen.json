@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797822074.5770679,
-  "linkedin": 1797821595.1708732
+  "kalibrr": 1797822195.0705633,
+  "linkedin": 1797822195.0705633
  },
  "last_run": {
-  "at": "2026-12-21T03:01:14.577050+00:00",
+  "at": "2026-12-21T03:03:15.070543+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 5,
+  "passed_filter": 7,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -132,7 +133,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-21T03:01:14.577050+00:00",
+   "at": "2026-12-21T03:03:15.070543+00:00",
    "error": "",
    "fetched": 287,
    "newest_posted": "2026-12-19T04:46:04.782656+00:00",
@@ -147,19 +148,16 @@
    "unique_ids": 282
   },
   "linkedin": {
-   "at": "2026-12-21T02:53:15.170854+00:00",
+   "at": "2026-12-21T03:03:15.070543+00:00",
    "error": "",
-   "fetched": 6,
-   "newest_posted": "2026-12-21",
+   "fetched": 2,
+   "newest_posted": "2026-12-20",
    "oldest_posted": "2026-12-20",
    "sample_titles": [
     "Data Warehouse Intern",
-    "Business Intelligence Intern",
-    "Admin kelas (Internship Unpaid)",
-    "Junior IT Operations L0",
-    "Marketing Operations Intern"
+    "Business Intelligence Intern"
    ],
-   "unique_ids": 6
+   "unique_ids": 2
   }
  }
 }
