@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797859914.5087075,
-  "linkedin": 1797859434.3133352
+  "kalibrr": 1797860034.446867,
+  "linkedin": 1797860034.446867
  },
  "last_run": {
-  "at": "2026-12-21T13:31:54.508688+00:00",
+  "at": "2026-12-21T13:33:54.446848+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
-  "matched_new": 0,
-  "passed_filter": 5,
+  "matched_new": 2,
+  "passed_filter": 11,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -90,7 +91,9 @@
   "LinkedIn:4504560178": "2026-12-21T04:43:14.498745+00:00",
   "LinkedIn:4504574713": "2026-12-21T10:13:33.087579+00:00",
   "LinkedIn:4504593854": "2026-12-21T13:23:54.313315+00:00",
+  "LinkedIn:4504597760": "2026-12-21T13:33:54.446848+00:00",
   "LinkedIn:4504802465": "2026-12-21T13:23:54.313315+00:00",
+  "LinkedIn:4504807249": "2026-12-21T13:33:54.446848+00:00",
   "x:ai administrative intern paid internship|hithink technology indonesia": "2026-12-16T07:59:23.220535+00:00",
   "x:ai application engineering intern|cloudmile": "2026-12-10T07:13:02.282117+00:00",
   "x:ai content creator paid intern|asa indonesia": "2026-12-08T10:51:20.234040+00:00",
@@ -135,14 +138,16 @@
   "x:software engineer intern|astrnt": "2026-12-04T13:43:45.595516+00:00",
   "x:software engineer intern|dexa group": "2026-12-10T20:23:29.992022+00:00",
   "x:tencent cloud 2028 bright star program product solution architect intern cloud compute|tencent": "2026-12-21T13:23:54.313315+00:00",
+  "x:tencent cloud 2028 bright star program product solution architect intern data ai|tencent": "2026-12-21T13:33:54.446848+00:00",
   "x:tencent cloud 2028 bright star program product solution architect intern edge networking|tencent": "2026-12-21T13:23:54.313315+00:00",
+  "x:tencent cloud 2028 bright star program product solution architect intern mpaas|tencent": "2026-12-21T13:33:54.446848+00:00",
   "x:tencent cloud ai native solution architecture intern 6 months indonesia|tencent": "2026-12-04T13:43:45.595516+00:00",
   "x:test engineer intern|qwiik": "2026-12-05T16:28:49.377148+00:00",
   "x:web developer intern|triputra group": "2026-12-21T10:13:33.087579+00:00"
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-21T13:31:54.508688+00:00",
+   "at": "2026-12-21T13:33:54.446848+00:00",
    "error": "",
    "fetched": 290,
    "newest_posted": "2026-12-21T07:33:47.949212+00:00",
@@ -154,20 +159,20 @@
     "Compliance Intern",
     "Demand Planning Intern"
    ],
-   "unique_ids": 286
+   "unique_ids": 284
   },
   "linkedin": {
-   "at": "2026-12-21T13:23:54.313315+00:00",
+   "at": "2026-12-21T13:33:54.446848+00:00",
    "error": "",
    "fetched": 10,
    "newest_posted": "2026-12-21",
    "oldest_posted": "2026-12-21",
    "sample_titles": [
     "Web Developer Intern",
-    "API Integration Intern",
     "Laravel Programmer Intern Batch Januari 2027 (PAID)",
+    "API Integration Intern",
     "Development Control Officer - Intern",
-    "[Tencent Cloud 2028 Bright Star Program] Product Solution Architect Intern, Edge & Networking"
+    "[Tencent Cloud 2028 Bright Star Program] Product Solution Architect Intern, Data & AI"
    ],
    "unique_ids": 10
   }
