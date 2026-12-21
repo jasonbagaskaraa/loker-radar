@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797858714.7452817,
-  "linkedin": 1797858234.9961252
+  "kalibrr": 1797858834.7865424,
+  "linkedin": 1797858834.7865424
  },
  "last_run": {
-  "at": "2026-12-21T13:11:54.745263+00:00",
+  "at": "2026-12-21T13:13:54.786521+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -138,7 +139,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-21T13:11:54.745263+00:00",
+   "at": "2026-12-21T13:13:54.786521+00:00",
    "error": "",
    "fetched": 290,
    "newest_posted": "2026-12-21T07:33:47.949212+00:00",
@@ -150,21 +151,16 @@
     "Compliance Intern",
     "Demand Planning Intern"
    ],
-   "unique_ids": 285
+   "unique_ids": 286
   },
   "linkedin": {
-   "at": "2026-12-21T13:03:54.996107+00:00",
-   "error": "",
-   "fetched": 4,
-   "newest_posted": "2026-12-21",
-   "oldest_posted": "2026-12-21",
-   "sample_titles": [
-    "Web Developer Intern",
-    "Laravel Programmer Intern Batch Januari 2027 (PAID)",
-    "API Integration Intern",
-    "Development Control Officer - Intern"
-   ],
-   "unique_ids": 4
+   "at": "2026-12-21T13:13:54.786521+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
