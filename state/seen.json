@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797847892.8199914,
-  "linkedin": 1797847412.9611604
+  "kalibrr": 1797848013.0876324,
+  "linkedin": 1797848013.0876324
  },
  "last_run": {
-  "at": "2026-12-21T10:11:32.819973+00:00",
+  "at": "2026-12-21T10:13:33.087579+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
-  "matched_new": 0,
-  "passed_filter": 5,
+  "matched_new": 1,
+  "passed_filter": 9,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -88,6 +89,7 @@
   "LinkedIn:4502633959": "2026-12-15T10:38:13.974724+00:00",
   "LinkedIn:4503646154": "2026-12-21T04:23:14.281183+00:00",
   "LinkedIn:4504560178": "2026-12-21T04:43:14.498745+00:00",
+  "LinkedIn:4504574713": "2026-12-21T10:13:33.087579+00:00",
   "x:ai administrative intern paid internship|hithink technology indonesia": "2026-12-16T07:59:23.220535+00:00",
   "x:ai application engineering intern|cloudmile": "2026-12-10T07:13:02.282117+00:00",
   "x:ai content creator paid intern|asa indonesia": "2026-12-08T10:51:20.234040+00:00",
@@ -132,11 +134,12 @@
   "x:software engineer intern|astrnt": "2026-12-04T13:43:45.595516+00:00",
   "x:software engineer intern|dexa group": "2026-12-10T20:23:29.992022+00:00",
   "x:tencent cloud ai native solution architecture intern 6 months indonesia|tencent": "2026-12-04T13:43:45.595516+00:00",
-  "x:test engineer intern|qwiik": "2026-12-05T16:28:49.377148+00:00"
+  "x:test engineer intern|qwiik": "2026-12-05T16:28:49.377148+00:00",
+  "x:web developer intern|triputra group": "2026-12-21T10:13:33.087579+00:00"
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-21T10:11:32.819973+00:00",
+   "at": "2026-12-21T10:13:33.087579+00:00",
    "error": "",
    "fetched": 291,
    "newest_posted": "2026-12-21T07:33:47.949212+00:00",
@@ -148,20 +151,22 @@
     "Compliance Intern",
     "Demand Planning Intern"
    ],
-   "unique_ids": 287
+   "unique_ids": 284
   },
   "linkedin": {
-   "at": "2026-12-21T10:03:32.961142+00:00",
+   "at": "2026-12-21T10:13:33.087579+00:00",
    "error": "",
-   "fetched": 3,
+   "fetched": 10,
    "newest_posted": "2026-12-21",
    "oldest_posted": "2026-12-20",
    "sample_titles": [
-    "Laravel Programmer Intern Batch Januari 2027 (PAID)",
+    "Business Intelligence Intern",
     "Data Warehouse Intern",
-    "Business Intelligence Intern"
+    "Group Pricing Intern",
+    "Data Support Business Strategy Intern",
+    "Talent Assessment Internship"
    ],
-   "unique_ids": 3
+   "unique_ids": 10
   }
  }
 }
