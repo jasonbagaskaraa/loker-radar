@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797823874.4367037,
-  "linkedin": 1797823394.453656
+  "kalibrr": 1797823994.6782951,
+  "linkedin": 1797823994.6782951
  },
  "last_run": {
-  "at": "2026-12-21T03:31:14.436685+00:00",
+  "at": "2026-12-21T03:33:14.678278+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -132,7 +133,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-21T03:31:14.436685+00:00",
+   "at": "2026-12-21T03:33:14.678278+00:00",
    "error": "",
    "fetched": 287,
    "newest_posted": "2026-12-19T04:46:04.782656+00:00",
@@ -144,22 +145,16 @@
     "Demand Planning Intern",
     "Compliance Intern"
    ],
-   "unique_ids": 281
+   "unique_ids": 284
   },
   "linkedin": {
-   "at": "2026-12-21T03:23:14.453637+00:00",
-   "error": "",
-   "fetched": 6,
-   "newest_posted": "2026-12-21",
-   "oldest_posted": "2026-12-20",
-   "sample_titles": [
-    "Data Warehouse Intern",
-    "Business Intelligence Intern",
-    "Admin kelas (Internship Unpaid)",
-    "Junior IT Operations L0",
-    "Marketing Operations Intern"
-   ],
-   "unique_ids": 6
+   "at": "2026-12-21T03:33:14.678278+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
