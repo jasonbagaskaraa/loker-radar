@@ -9,22 +9,23 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 1,
+   "fails": 0,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797873714.9247715,
-  "linkedin": 1797873234.8884814
+  "kalibrr": 1797873834.6711853,
+  "linkedin": 1797873834.6711853
  },
  "last_run": {
-  "at": "2026-12-21T17:21:54.924754+00:00",
+  "at": "2026-12-21T17:23:54.671169+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
-  "matched_new": 0,
-  "passed_filter": 5,
+  "matched_new": 1,
+  "passed_filter": 10,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -52,6 +53,7 @@
   "LinkedIn:4484666860": "2026-12-17T11:50:30.031106+00:00",
   "LinkedIn:4485560491": "2026-12-17T12:50:30.046005+00:00",
   "LinkedIn:4487353625": "2026-12-20T12:22:21.171365+00:00",
+  "LinkedIn:4487850139": "2026-12-21T17:23:54.671169+00:00",
   "LinkedIn:4488769160": "2026-12-21T15:53:55.103776+00:00",
   "LinkedIn:4495382616": "2026-12-20T12:12:21.553435+00:00",
   "LinkedIn:4495594684": "2026-12-19T09:42:57.289661+00:00",
@@ -134,6 +136,7 @@
   "x:product intern user research data|tuntun sekuritas indonesia": "2026-12-11T08:43:55.264567+00:00",
   "x:quality assurance internship|wahana meditek indonesia": "2026-12-17T04:20:02.476368+00:00",
   "x:sampoerna internship program data insights analytics intern|hm sampoerna": "2026-12-19T09:42:57.289661+00:00",
+  "x:sampoerna internship program information technology intern software development|hm sampoerna": "2026-12-21T17:23:54.671169+00:00",
   "x:software engineer intern 6 months paid internship|hithink technology indonesia": "2026-12-18T04:21:12.112325+00:00",
   "x:software engineer intern|astrnt": "2026-12-04T13:43:45.595516+00:00",
   "x:software engineer intern|dexa group": "2026-12-10T20:23:29.992022+00:00",
@@ -148,7 +151,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-21T17:21:54.924754+00:00",
+   "at": "2026-12-21T17:23:54.671169+00:00",
    "error": "",
    "fetched": 290,
    "newest_posted": "2026-12-21T07:33:47.949212+00:00",
@@ -160,16 +163,22 @@
     "Compliance Intern",
     "Demand Planning Intern"
    ],
-   "unique_ids": 286
+   "unique_ids": 285
   },
   "linkedin": {
-   "at": "2026-12-21T17:13:54.888464+00:00",
-   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "at": "2026-12-21T17:23:54.671169+00:00",
+   "error": "",
+   "fetched": 10,
+   "newest_posted": "2026-12-21",
+   "oldest_posted": "2026-12-21",
+   "sample_titles": [
+    "Sampoerna Internship Program - Information Technology Intern - Software Development",
+    "Web Developer Intern",
+    "Tencent Cloud – Solution Architecture Intern, Gen AI & Cloud(Indoensia)",
+    "API Integration Intern",
+    "Laravel Programmer Intern Batch Januari 2027 (PAID)"
+   ],
+   "unique_ids": 10
   }
  }
 }
