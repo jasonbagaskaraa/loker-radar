@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797966195.7821941,
-  "linkedin": 1797965715.5597372
+  "kalibrr": 1797966315.7288518,
+  "linkedin": 1797966315.7288518
  },
  "last_run": {
-  "at": "2026-12-22T19:03:15.782176+00:00",
+  "at": "2026-12-22T19:05:15.728833+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -154,34 +155,28 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-22T19:03:15.782176+00:00",
+   "at": "2026-12-22T19:05:15.728833+00:00",
    "error": "",
    "fetched": 294,
    "newest_posted": "2026-12-22T10:32:55.582558+00:00",
    "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
    "sample_titles": [
-    "Finance Intern",
     "Purchasing Intern",
+    "Finance Intern",
     "HR Intern",
     "Recruitment Intern",
     "Accounting Intern"
    ],
-   "unique_ids": 289
+   "unique_ids": 290
   },
   "linkedin": {
-   "at": "2026-12-22T18:55:15.559720+00:00",
-   "error": "",
-   "fetched": 10,
-   "newest_posted": "2026-12-22",
-   "oldest_posted": "2026-12-22",
-   "sample_titles": [
-    "Test Engineer Intern",
-    "Process Excellence Intern",
-    "Activation Intern (Next Level Internship)",
-    "Junior Application Support (Banking)",
-    "IT Support Technician"
-   ],
-   "unique_ids": 10
+   "at": "2026-12-22T19:05:15.728833+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
