@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797925361.2698026,
-  "linkedin": 1797924882.0461614
+  "kalibrr": 1797925482.0598927,
+  "linkedin": 1797925482.0598927
  },
  "last_run": {
-  "at": "2026-12-22T07:42:41.269790+00:00",
+  "at": "2026-12-22T07:44:42.059881+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 5,
+  "passed_filter": 8,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -152,7 +153,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-22T07:42:41.269790+00:00",
+   "at": "2026-12-22T07:44:42.059881+00:00",
    "error": "",
    "fetched": 286,
    "newest_posted": "2026-12-22T03:21:26.518254+00:00",
@@ -164,20 +165,20 @@
     "Compliance Intern",
     "Demand Planning Intern"
    ],
-   "unique_ids": 281
+   "unique_ids": 280
   },
   "linkedin": {
-   "at": "2026-12-22T07:34:42.046149+00:00",
+   "at": "2026-12-22T07:44:42.059881+00:00",
    "error": "",
    "fetched": 10,
    "newest_posted": "2026-12-22",
    "oldest_posted": "2026-12-21",
    "sample_titles": [
-    "Sampoerna Internship Program - Information Technology Intern - Software Development",
+    "Research Intern",
+    "Operation Support Intern",
     "Web Developer Intern",
-    "Laravel Programmer Intern Batch Januari 2027 (PAID)",
-    "API Integration Intern",
-    "Tencent Cloud – Solution Architecture Intern, Gen AI & Cloud(Indoensia)"
+    "Apprenticeship - Agency Business Conduct Controlling",
+    "Sampoerna Internship Program - Marketing Intern"
    ],
    "unique_ids": 10
   }
