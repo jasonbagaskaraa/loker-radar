@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797936161.2297144,
-  "linkedin": 1797935681.4977067
+  "kalibrr": 1797936282.0680928,
+  "linkedin": 1797936282.0680928
  },
  "last_run": {
-  "at": "2026-12-22T10:42:41.229704+00:00",
+  "at": "2026-12-22T10:44:42.068081+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 5,
+  "passed_filter": 7,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -154,7 +155,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-22T10:42:41.229704+00:00",
+   "at": "2026-12-22T10:44:42.068081+00:00",
    "error": "",
    "fetched": 295,
    "newest_posted": "2026-12-22T10:32:55.582558+00:00",
@@ -166,20 +167,20 @@
     "Accounting Intern",
     "Compliance Intern"
    ],
-   "unique_ids": 291
+   "unique_ids": 290
   },
   "linkedin": {
-   "at": "2026-12-22T10:34:41.497697+00:00",
+   "at": "2026-12-22T10:44:42.068081+00:00",
    "error": "",
    "fetched": 10,
    "newest_posted": "2026-12-22",
    "oldest_posted": "2026-12-21",
    "sample_titles": [
-    "Sampoerna Internship Program - Information Technology Intern - Software Development",
-    "Web Developer Intern",
-    "API Integration Intern",
-    "Tencent Cloud – Solution Architecture Intern, Gen AI & Cloud(Indoensia)",
-    "Test Engineer Intern"
+    "Research Intern",
+    "Supply Chain Intern",
+    "Operation Support Intern",
+    "Sampoerna Internship Program - Marketing Intern",
+    "Asset Control Intern"
    ],
    "unique_ids": 10
   }
