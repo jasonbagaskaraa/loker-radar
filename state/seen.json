@@ -15,23 +15,24 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797928961.7476645,
-  "linkedin": 1797928482.0674253
+  "kalibrr": 1797929081.3042133,
+  "linkedin": 1797929081.3042133
  },
  "last_run": {
-  "at": "2026-12-22T08:42:41.747653+00:00",
+  "at": "2026-12-22T08:44:41.304202+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 5,
+  "passed_filter": 7,
   "profile_loaded": true,
   "skipped_old": 0
  },
  "query_diag": {
   "kalibrr:intern": {
-   "count": 268,
-   "n": 268,
+   "count": 267,
+   "n": 267,
    "newest": "2026-12-22T08:23:53.703006+00:00",
    "pages": 6
   },
@@ -152,9 +153,9 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-22T08:42:41.747653+00:00",
+   "at": "2026-12-22T08:44:41.304202+00:00",
    "error": "",
-   "fetched": 292,
+   "fetched": 291,
    "newest_posted": "2026-12-22T08:23:53.703006+00:00",
    "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
    "sample_titles": [
@@ -164,20 +165,20 @@
     "Compliance Intern",
     "Brand Communication Intern"
    ],
-   "unique_ids": 287
+   "unique_ids": 285
   },
   "linkedin": {
-   "at": "2026-12-22T08:34:42.067414+00:00",
+   "at": "2026-12-22T08:44:41.304202+00:00",
    "error": "",
    "fetched": 10,
    "newest_posted": "2026-12-22",
    "oldest_posted": "2026-12-21",
    "sample_titles": [
-    "Sampoerna Internship Program - Information Technology Intern - Software Development",
+    "Research Intern",
+    "Operation Support Intern",
     "Web Developer Intern",
-    "API Integration Intern",
-    "Tencent Cloud – Solution Architecture Intern, Gen AI & Cloud(Indoensia)",
-    "Test Engineer Intern"
+    "Sampoerna Internship Program - Marketing Intern",
+    "SR&T - Amplify Program - Strategy, Risk & Transactions - Indonesia"
    ],
    "unique_ids": 10
   }
