@@ -15,24 +15,25 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797931361.2663507,
-  "linkedin": 1797930882.0871058
+  "kalibrr": 1797931481.741565,
+  "linkedin": 1797931481.741565
  },
  "last_run": {
-  "at": "2026-12-22T09:22:41.266339+00:00",
+  "at": "2026-12-22T09:24:41.741554+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 4,
+  "passed_filter": 9,
   "profile_loaded": true,
   "skipped_old": 0
  },
  "query_diag": {
   "kalibrr:intern": {
-   "count": 268,
-   "n": 268,
-   "newest": "2026-12-22T09:12:38.550601+00:00",
+   "count": 269,
+   "n": 269,
+   "newest": "2026-12-22T09:24:21.626464+00:00",
    "pages": 6
   },
   "kalibrr:magang": {
@@ -152,10 +153,10 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-22T09:22:41.266339+00:00",
+   "at": "2026-12-22T09:24:41.741554+00:00",
    "error": "",
-   "fetched": 292,
-   "newest_posted": "2026-12-22T09:12:38.550601+00:00",
+   "fetched": 293,
+   "newest_posted": "2026-12-22T09:24:21.626464+00:00",
    "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
    "sample_titles": [
     "Finance Intern",
@@ -164,20 +165,20 @@
     "Compliance Intern",
     "Brand Communication Intern"
    ],
-   "unique_ids": 246
+   "unique_ids": 287
   },
   "linkedin": {
-   "at": "2026-12-22T09:14:42.087094+00:00",
+   "at": "2026-12-22T09:24:41.741554+00:00",
    "error": "",
    "fetched": 10,
    "newest_posted": "2026-12-22",
    "oldest_posted": "2026-12-21",
    "sample_titles": [
-    "Research Intern",
-    "Supply Chain Intern",
-    "Operation Support Intern",
+    "Sampoerna Internship Program - Information Technology Intern - Software Development",
     "Web Developer Intern",
-    "Sampoerna Internship Program - Marketing Intern"
+    "Tencent Cloud – Solution Architecture Intern, Gen AI & Cloud(Indoensia)",
+    "API Integration Intern",
+    "[Tencent Cloud 2028 Bright Star Program] Product Solution Architect Intern, Edge & Networking"
    ],
    "unique_ids": 10
   }
