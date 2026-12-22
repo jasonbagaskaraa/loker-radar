@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797900145.2908106,
-  "linkedin": 1797899666.0911536
+  "kalibrr": 1797900266.067016,
+  "linkedin": 1797900266.067016
  },
  "last_run": {
-  "at": "2026-12-22T00:42:25.290791+00:00",
+  "at": "2026-12-22T00:44:26.066994+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 5,
+  "passed_filter": 8,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -150,7 +151,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-22T00:42:25.290791+00:00",
+   "at": "2026-12-22T00:44:26.066994+00:00",
    "error": "",
    "fetched": 287,
    "newest_posted": "2026-12-21T07:33:47.949212+00:00",
@@ -162,20 +163,20 @@
     "Demand Planning Intern",
     "Compliance Intern"
    ],
-   "unique_ids": 283
+   "unique_ids": 284
   },
   "linkedin": {
-   "at": "2026-12-22T00:34:26.091139+00:00",
+   "at": "2026-12-22T00:44:26.066994+00:00",
    "error": "",
    "fetched": 10,
    "newest_posted": "2026-12-21",
    "oldest_posted": "2026-12-21",
    "sample_titles": [
-    "Sampoerna Internship Program - Information Technology Intern - Software Development",
+    "Group Pricing Intern",
+    "Talent Assessment Internship",
     "Web Developer Intern",
-    "Laravel Programmer Intern Batch Januari 2027 (PAID)",
-    "API Integration Intern",
-    "Development Control Officer - Intern"
+    "Internship post medical check up - KFD",
+    "Apprenticeship - Agency Business Conduct Controlling"
    ],
    "unique_ids": 10
   }
