@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797939761.9202178,
-  "linkedin": 1797939282.094696
+  "kalibrr": 1797939881.9619398,
+  "linkedin": 1797939881.9619398
  },
  "last_run": {
-  "at": "2026-12-22T11:42:41.920207+00:00",
+  "at": "2026-12-22T11:44:41.961928+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 5,
+  "passed_filter": 7,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -154,7 +155,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-22T11:42:41.920207+00:00",
+   "at": "2026-12-22T11:44:41.961928+00:00",
    "error": "",
    "fetched": 295,
    "newest_posted": "2026-12-22T10:32:55.582558+00:00",
@@ -166,20 +167,20 @@
     "Accounting Intern",
     "Compliance Intern"
    ],
-   "unique_ids": 291
+   "unique_ids": 290
   },
   "linkedin": {
-   "at": "2026-12-22T11:34:42.094685+00:00",
+   "at": "2026-12-22T11:44:41.961928+00:00",
    "error": "",
    "fetched": 10,
    "newest_posted": "2026-12-22",
    "oldest_posted": "2026-12-21",
    "sample_titles": [
-    "Sampoerna Internship Program - Information Technology Intern - Software Development",
-    "Tencent Cloud – Solution Architecture Intern, Gen AI & Cloud(Indoensia)",
-    "Test Engineer Intern",
-    "[Tencent Cloud 2028 Bright Star Program] Product Solution Architect Intern, Data & AI",
-    "Application Developer - Malang (.NET)"
+    "Research Intern",
+    "Supply Chain Intern",
+    "Operation Support Intern",
+    "Sampoerna Internship Program - Marketing Intern",
+    "Asset Control Intern"
    ],
    "unique_ids": 10
   }
