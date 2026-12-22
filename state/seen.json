@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797927161.2553067,
-  "linkedin": 1797926681.9806588
+  "kalibrr": 1797927281.2677598,
+  "linkedin": 1797927281.2677598
  },
  "last_run": {
-  "at": "2026-12-22T08:12:41.255295+00:00",
+  "at": "2026-12-22T08:14:41.267748+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 5,
+  "passed_filter": 8,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -152,32 +153,32 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-22T08:12:41.255295+00:00",
+   "at": "2026-12-22T08:14:41.267748+00:00",
    "error": "",
    "fetched": 290,
    "newest_posted": "2026-12-22T08:10:51.321579+00:00",
    "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
    "sample_titles": [
+    "Finance Intern",
     "Purchasing Intern",
     "HR Intern",
-    "Finance Intern",
     "Recruitment Intern",
     "Accounting Intern"
    ],
-   "unique_ids": 285
+   "unique_ids": 286
   },
   "linkedin": {
-   "at": "2026-12-22T08:04:41.980647+00:00",
+   "at": "2026-12-22T08:14:41.267748+00:00",
    "error": "",
    "fetched": 10,
    "newest_posted": "2026-12-22",
    "oldest_posted": "2026-12-21",
    "sample_titles": [
-    "Sampoerna Internship Program - Information Technology Intern - Software Development",
+    "Research Intern",
+    "Operation Support Intern",
     "Web Developer Intern",
-    "Laravel Programmer Intern Batch Januari 2027 (PAID)",
-    "API Integration Intern",
-    "Tencent Cloud – Solution Architecture Intern, Gen AI & Cloud(Indoensia)"
+    "Sampoerna Internship Program - Marketing Intern",
+    "Performance Marketing Intern"
    ],
    "unique_ids": 10
   }
