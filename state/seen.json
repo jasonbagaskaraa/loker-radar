@@ -15,24 +15,25 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797927761.90622,
-  "linkedin": 1797927281.2677598
+  "kalibrr": 1797927881.9806507,
+  "linkedin": 1797927881.9806507
  },
  "last_run": {
-  "at": "2026-12-22T08:22:41.906208+00:00",
+  "at": "2026-12-22T08:24:41.980639+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 5,
+  "passed_filter": 10,
   "profile_loaded": true,
   "skipped_old": 0
  },
  "query_diag": {
   "kalibrr:intern": {
-   "count": 267,
-   "n": 267,
-   "newest": "2026-12-22T08:21:06.746960+00:00",
+   "count": 268,
+   "n": 268,
+   "newest": "2026-12-22T08:23:53.703006+00:00",
    "pages": 6
   },
   "kalibrr:magang": {
@@ -152,10 +153,10 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-22T08:22:41.906208+00:00",
+   "at": "2026-12-22T08:24:41.980639+00:00",
    "error": "",
-   "fetched": 291,
-   "newest_posted": "2026-12-22T08:21:06.746960+00:00",
+   "fetched": 292,
+   "newest_posted": "2026-12-22T08:23:53.703006+00:00",
    "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
    "sample_titles": [
     "Finance Intern",
@@ -167,17 +168,17 @@
    "unique_ids": 286
   },
   "linkedin": {
-   "at": "2026-12-22T08:14:41.267748+00:00",
+   "at": "2026-12-22T08:24:41.980639+00:00",
    "error": "",
    "fetched": 10,
    "newest_posted": "2026-12-22",
    "oldest_posted": "2026-12-21",
    "sample_titles": [
-    "Research Intern",
-    "Operation Support Intern",
+    "Sampoerna Internship Program - Information Technology Intern - Software Development",
     "Web Developer Intern",
-    "Sampoerna Internship Program - Marketing Intern",
-    "Performance Marketing Intern"
+    "Tencent Cloud – Solution Architecture Intern, Gen AI & Cloud(Indoensia)",
+    "API Integration Intern",
+    "[Tencent Cloud 2028 Bright Star Program] Product Solution Architect Intern, Edge & Networking"
    ],
    "unique_ids": 10
   }
