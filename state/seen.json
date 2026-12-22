@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797946977.5811112,
-  "linkedin": 1797946497.1649437
+  "kalibrr": 1797947097.2646675,
+  "linkedin": 1797947097.2646675
  },
  "last_run": {
-  "at": "2026-12-22T13:42:57.581097+00:00",
+  "at": "2026-12-22T13:44:57.264650+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 5,
+  "passed_filter": 7,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -154,7 +155,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-22T13:42:57.581097+00:00",
+   "at": "2026-12-22T13:44:57.264650+00:00",
    "error": "",
    "fetched": 295,
    "newest_posted": "2026-12-22T10:32:55.582558+00:00",
@@ -166,22 +167,22 @@
     "Accounting Intern",
     "Compliance Intern"
    ],
-   "unique_ids": 290
+   "unique_ids": 291
   },
   "linkedin": {
-   "at": "2026-12-22T13:34:57.164930+00:00",
+   "at": "2026-12-22T13:44:57.264650+00:00",
    "error": "",
-   "fetched": 5,
+   "fetched": 10,
    "newest_posted": "2026-12-22",
    "oldest_posted": "2026-12-21",
    "sample_titles": [
-    "Sampoerna Internship Program - Information Technology Intern - Software Development",
     "Software Engineering & Quantitative Research",
-    "Tencent Cloud – Solution Architecture Intern, Gen AI & Cloud(Indoensia)",
-    "Test Engineer Intern",
-    "Application Developer - Malang (.NET)"
+    "Impact Internship: Operations (Production Engineering)",
+    "Research Intern",
+    "Supply Chain Intern",
+    "Operation Support Intern"
    ],
-   "unique_ids": 5
+   "unique_ids": 10
   }
  }
 }
