@@ -15,17 +15,16 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797930882.0871058,
+  "kalibrr": 1797931001.5250661,
   "linkedin": 1797930882.0871058
  },
  "last_run": {
-  "at": "2026-12-22T09:14:42.087094+00:00",
+  "at": "2026-12-22T09:16:41.525054+00:00",
   "checked": [
-   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 7,
+  "passed_filter": 4,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -153,7 +152,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-22T09:14:42.087094+00:00",
+   "at": "2026-12-22T09:16:41.525054+00:00",
    "error": "",
    "fetched": 292,
    "newest_posted": "2026-12-22T09:12:38.550601+00:00",
@@ -165,7 +164,7 @@
     "Compliance Intern",
     "Brand Communication Intern"
    ],
-   "unique_ids": 286
+   "unique_ids": 285
   },
   "linkedin": {
    "at": "2026-12-22T09:14:42.087094+00:00",
