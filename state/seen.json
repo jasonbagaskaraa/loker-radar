@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797925961.8354812,
-  "linkedin": 1797925482.0598927
+  "kalibrr": 1797926082.061281,
+  "linkedin": 1797926082.061281
  },
  "last_run": {
-  "at": "2026-12-22T07:52:41.835470+00:00",
+  "at": "2026-12-22T07:54:42.061269+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 5,
+  "passed_filter": 11,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -152,7 +153,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-22T07:52:41.835470+00:00",
+   "at": "2026-12-22T07:54:42.061269+00:00",
    "error": "",
    "fetched": 288,
    "newest_posted": "2026-12-22T07:52:30.570481+00:00",
@@ -164,20 +165,20 @@
     "Compliance Intern",
     "Brand Communication Intern"
    ],
-   "unique_ids": 281
+   "unique_ids": 283
   },
   "linkedin": {
-   "at": "2026-12-22T07:44:42.059881+00:00",
+   "at": "2026-12-22T07:54:42.061269+00:00",
    "error": "",
    "fetched": 10,
    "newest_posted": "2026-12-22",
    "oldest_posted": "2026-12-21",
    "sample_titles": [
-    "Research Intern",
-    "Operation Support Intern",
+    "Sampoerna Internship Program - Information Technology Intern - Software Development",
     "Web Developer Intern",
-    "Apprenticeship - Agency Business Conduct Controlling",
-    "Sampoerna Internship Program - Marketing Intern"
+    "Tencent Cloud – Solution Architecture Intern, Gen AI & Cloud(Indoensia)",
+    "API Integration Intern",
+    "Laravel Programmer Intern Batch Januari 2027 (PAID)"
    ],
    "unique_ids": 10
   }
