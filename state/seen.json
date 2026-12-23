@@ -9,22 +9,23 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 1,
+   "fails": 0,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798052100.790786,
-  "linkedin": 1798051620.8073876
+  "kalibrr": 1798052220.4784813,
+  "linkedin": 1798052220.4784813
  },
  "last_run": {
-  "at": "2026-12-23T18:55:00.790754+00:00",
+  "at": "2026-12-23T18:57:00.478464+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
-  "matched_new": 0,
-  "passed_filter": 4,
+  "matched_new": 1,
+  "passed_filter": 7,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -102,6 +103,7 @@
   "LinkedIn:4504802465": "2026-12-21T13:23:54.313315+00:00",
   "LinkedIn:4504807249": "2026-12-21T13:33:54.446848+00:00",
   "LinkedIn:4505619353": "2026-12-23T05:05:56.069052+00:00",
+  "LinkedIn:4506106002": "2026-12-23T18:57:00.478464+00:00",
   "x:ai administrative intern paid internship|hithink technology indonesia": "2026-12-16T07:59:23.220535+00:00",
   "x:ai application engineering intern|cloudmile": "2026-12-10T07:13:02.282117+00:00",
   "x:ai content creator paid intern|asa indonesia": "2026-12-08T10:51:20.234040+00:00",
@@ -151,6 +153,7 @@
   "x:software engineer intern 6 months paid internship|hithink technology indonesia": "2026-12-18T04:21:12.112325+00:00",
   "x:software engineer intern|astrnt": "2026-12-04T13:43:45.595516+00:00",
   "x:software engineer intern|dexa group": "2026-12-10T20:23:29.992022+00:00",
+  "x:software engineering intern|alta exchange": "2026-12-23T18:57:00.478464+00:00",
   "x:software quality assurance qa intern remote khusus mahasiswa|andya teknologi sejahtera": "2026-12-23T09:26:23.228279+00:00",
   "x:tencent cloud 2028 bright star program product solution architect intern cloud compute|tencent": "2026-12-21T13:23:54.313315+00:00",
   "x:tencent cloud 2028 bright star program product solution architect intern data ai|tencent": "2026-12-21T13:33:54.446848+00:00",
@@ -164,28 +167,34 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-23T18:55:00.790754+00:00",
+   "at": "2026-12-23T18:57:00.478464+00:00",
    "error": "",
    "fetched": 293,
    "newest_posted": "2026-12-23T08:43:25.893127+00:00",
    "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
    "sample_titles": [
-    "Finance Intern",
     "Purchasing Intern",
+    "Finance Intern",
     "HR Intern",
     "Recruitment Intern",
     "Accounting Intern"
    ],
-   "unique_ids": 287
+   "unique_ids": 289
   },
   "linkedin": {
-   "at": "2026-12-23T18:47:00.807371+00:00",
-   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "at": "2026-12-23T18:57:00.478464+00:00",
+   "error": "",
+   "fetched": 10,
+   "newest_posted": "2026-12-23",
+   "oldest_posted": "2026-12-23",
+   "sample_titles": [
+    "HRIS Developer Intern",
+    "Software Engineering Intern",
+    "Internship-Cloud/Cybersecurity Engineer/Presales/Sales",
+    "Impact Internship: Operations (Production)",
+    "Junior Engineer Computing & Network (Makassar)"
+   ],
+   "unique_ids": 10
   }
  }
 }
