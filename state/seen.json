@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798034681.3540819,
-  "linkedin": 1798034201.6319964
+  "kalibrr": 1798034802.1823678,
+  "linkedin": 1798034802.1823678
  },
  "last_run": {
-  "at": "2026-12-23T14:04:41.354065+00:00",
+  "at": "2026-12-23T14:06:42.182348+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 4,
+  "passed_filter": 7,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -164,7 +165,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-23T14:04:41.354065+00:00",
+   "at": "2026-12-23T14:06:42.182348+00:00",
    "error": "",
    "fetched": 294,
    "newest_posted": "2026-12-23T08:43:25.893127+00:00",
@@ -179,19 +180,19 @@
    "unique_ids": 290
   },
   "linkedin": {
-   "at": "2026-12-23T13:56:41.631982+00:00",
+   "at": "2026-12-23T14:06:42.182348+00:00",
    "error": "",
-   "fetched": 10,
+   "fetched": 5,
    "newest_posted": "2026-12-23",
-   "oldest_posted": "2026-12-22",
+   "oldest_posted": "2026-12-23",
    "sample_titles": [
     "HRIS Developer Intern",
     "Internship-Cloud/Cybersecurity Engineer/Presales/Sales",
     "Software Quality Assurance (QA) Intern — Remote (Khusus Mahasiswa)",
     "Impact Internship: Operations (Production)",
-    "Junior Engineer Computing & Network (Makassar)"
+    "Junior Java Developer"
    ],
-   "unique_ids": 10
+   "unique_ids": 5
   }
  }
 }
