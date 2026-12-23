@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798031681.8169932,
-  "linkedin": 1798031201.615699
+  "kalibrr": 1798031801.2283573,
+  "linkedin": 1798031801.2283573
  },
  "last_run": {
-  "at": "2026-12-23T13:14:41.816975+00:00",
+  "at": "2026-12-23T13:16:41.228338+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 4,
+  "passed_filter": 5,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -162,7 +163,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-23T13:14:41.816975+00:00",
+   "at": "2026-12-23T13:16:41.228338+00:00",
    "error": "",
    "fetched": 294,
    "newest_posted": "2026-12-23T08:43:25.893127+00:00",
@@ -174,20 +175,22 @@
     "Recruitment Intern",
     "Accounting Intern"
    ],
-   "unique_ids": 288
+   "unique_ids": 289
   },
   "linkedin": {
-   "at": "2026-12-23T13:06:41.615680+00:00",
+   "at": "2026-12-23T13:16:41.228338+00:00",
    "error": "",
-   "fetched": 3,
+   "fetched": 10,
    "newest_posted": "2026-12-23",
-   "oldest_posted": "2026-12-23",
+   "oldest_posted": "2026-12-22",
    "sample_titles": [
-    "HRIS Developer Intern",
-    "Software Quality Assurance (QA) Intern — Remote (Khusus Mahasiswa)",
-    "Junior Java Developer"
+    "Impact Internship: Operations (Production)",
+    "SR&T Intern, Forensic & Financial Crime - ID",
+    "Sampoerna Internship Program - Operations Intern",
+    "Magang Administrasi (admin) Bekasi",
+    "HRIS Developer Intern"
    ],
-   "unique_ids": 3
+   "unique_ids": 10
   }
  }
 }
