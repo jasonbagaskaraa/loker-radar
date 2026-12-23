@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798032281.840161,
-  "linkedin": 1798031801.2283573
+  "kalibrr": 1798032402.118526,
+  "linkedin": 1798032402.118526
  },
  "last_run": {
-  "at": "2026-12-23T13:24:41.840141+00:00",
+  "at": "2026-12-23T13:26:42.118505+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
-  "matched_new": 0,
-  "passed_filter": 4,
+  "matched_new": 1,
+  "passed_filter": 7,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -55,6 +56,7 @@
   "LinkedIn:4487353625": "2026-12-20T12:22:21.171365+00:00",
   "LinkedIn:4487850139": "2026-12-21T17:23:54.671169+00:00",
   "LinkedIn:4488769160": "2026-12-21T15:53:55.103776+00:00",
+  "LinkedIn:4494980529": "2026-12-23T13:26:42.118505+00:00",
   "LinkedIn:4495382616": "2026-12-20T12:12:21.553435+00:00",
   "LinkedIn:4495594684": "2026-12-19T09:42:57.289661+00:00",
   "LinkedIn:4496146344": "2026-12-05T16:28:49.377148+00:00",
@@ -123,6 +125,7 @@
   "x:hris developer intern|triputra group": "2026-12-23T05:05:56.069052+00:00",
   "x:information technology intern|anugrah neo energy materials": "2026-12-16T06:29:23.311439+00:00",
   "x:information technology intern|kyoraku blowmolding indonesia": "2026-12-05T03:05:23.832167+00:00",
+  "x:internship cloud cybersecurity engineer presales sales|sangfor technologies": "2026-12-23T13:26:42.118505+00:00",
   "x:internship post sales master data penjamin kfd|kimia farma": "2026-12-07T06:10:08.233171+00:00",
   "x:it business analyst intern period january 2027|surya semesta internusa": "2026-12-10T12:03:16.150501+00:00",
   "x:it engineer intern|kpn corp": "2026-12-10T04:22:51.940072+00:00",
@@ -162,7 +165,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-23T13:24:41.840141+00:00",
+   "at": "2026-12-23T13:26:42.118505+00:00",
    "error": "",
    "fetched": 294,
    "newest_posted": "2026-12-23T08:43:25.893127+00:00",
@@ -174,20 +177,20 @@
     "Recruitment Intern",
     "Accounting Intern"
    ],
-   "unique_ids": 289
+   "unique_ids": 288
   },
   "linkedin": {
-   "at": "2026-12-23T13:16:41.228338+00:00",
+   "at": "2026-12-23T13:26:42.118505+00:00",
    "error": "",
    "fetched": 10,
    "newest_posted": "2026-12-23",
    "oldest_posted": "2026-12-22",
    "sample_titles": [
+    "HRIS Developer Intern",
+    "Internship-Cloud/Cybersecurity Engineer/Presales/Sales",
+    "Software Quality Assurance (QA) Intern — Remote (Khusus Mahasiswa)",
     "Impact Internship: Operations (Production)",
-    "SR&T Intern, Forensic & Financial Crime - ID",
-    "Sampoerna Internship Program - Operations Intern",
-    "Magang Administrasi (admin) Bekasi",
-    "HRIS Developer Intern"
+    "Junior Engineer Computing & Network (Makassar)"
    ],
    "unique_ids": 10
   }
