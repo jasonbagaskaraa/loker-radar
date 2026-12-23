@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798043682.1197767,
-  "linkedin": 1798043201.5990915
+  "kalibrr": 1798043801.4880261,
+  "linkedin": 1798043801.4880261
  },
  "last_run": {
-  "at": "2026-12-23T16:34:42.119760+00:00",
+  "at": "2026-12-23T16:36:41.488007+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 4,
+  "passed_filter": 6,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -164,14 +165,14 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-23T16:34:42.119760+00:00",
+   "at": "2026-12-23T16:36:41.488007+00:00",
    "error": "",
    "fetched": 294,
    "newest_posted": "2026-12-23T08:43:25.893127+00:00",
    "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
    "sample_titles": [
-    "Finance Intern",
     "Purchasing Intern",
+    "Finance Intern",
     "HR Intern",
     "Recruitment Intern",
     "Accounting Intern"
@@ -179,19 +180,18 @@
    "unique_ids": 290
   },
   "linkedin": {
-   "at": "2026-12-23T16:26:41.599074+00:00",
+   "at": "2026-12-23T16:36:41.488007+00:00",
    "error": "",
-   "fetched": 10,
+   "fetched": 4,
    "newest_posted": "2026-12-23",
    "oldest_posted": "2026-12-23",
    "sample_titles": [
     "HRIS Developer Intern",
     "Internship-Cloud/Cybersecurity Engineer/Presales/Sales",
     "Impact Internship: Operations (Production)",
-    "Junior Engineer Computing & Network (Makassar)",
-    "Cloud Support Analyst"
+    "Junior Java Developer"
    ],
-   "unique_ids": 10
+   "unique_ids": 4
   }
  }
 }
