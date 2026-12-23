@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797991435.156561,
-  "linkedin": 1797990955.438265
+  "kalibrr": 1797991556.089815,
+  "linkedin": 1797991556.089815
  },
  "last_run": {
-  "at": "2026-12-23T02:03:55.156540+00:00",
+  "at": "2026-12-23T02:05:56.089794+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 5,
+  "passed_filter": 6,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -154,7 +155,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-23T02:03:55.156540+00:00",
+   "at": "2026-12-23T02:05:56.089794+00:00",
    "error": "",
    "fetched": 292,
    "newest_posted": "2026-12-22T10:32:55.582558+00:00",
@@ -169,19 +170,16 @@
    "unique_ids": 287
   },
   "linkedin": {
-   "at": "2026-12-23T01:55:55.438247+00:00",
+   "at": "2026-12-23T02:05:56.089794+00:00",
    "error": "",
-   "fetched": 10,
+   "fetched": 2,
    "newest_posted": "2026-12-22",
    "oldest_posted": "2026-12-22",
    "sample_titles": [
     "Test Engineer Intern",
-    "Process Excellence Intern",
-    "Activation Intern (Next Level Internship)",
-    "IT Support Technician",
-    "Information Technology Operations Engineer"
+    "Application Developer - Malang (.NET)"
    ],
-   "unique_ids": 10
+   "unique_ids": 2
   }
  }
 }
