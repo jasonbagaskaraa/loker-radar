@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798023863.7897782,
-  "linkedin": 1798023383.1952004
+  "kalibrr": 1798023984.038503,
+  "linkedin": 1798023984.038503
  },
  "last_run": {
-  "at": "2026-12-23T11:04:23.789763+00:00",
+  "at": "2026-12-23T11:06:24.038489+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 4,
+  "passed_filter": 6,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -162,34 +163,32 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-23T11:04:23.789763+00:00",
+   "at": "2026-12-23T11:06:24.038489+00:00",
    "error": "",
    "fetched": 294,
    "newest_posted": "2026-12-23T08:43:25.893127+00:00",
    "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
    "sample_titles": [
-    "Purchasing Intern",
     "Finance Intern",
+    "Purchasing Intern",
     "HR Intern",
     "Recruitment Intern",
     "Accounting Intern"
    ],
-   "unique_ids": 287
+   "unique_ids": 290
   },
   "linkedin": {
-   "at": "2026-12-23T10:56:23.195187+00:00",
+   "at": "2026-12-23T11:06:24.038489+00:00",
    "error": "",
-   "fetched": 10,
+   "fetched": 3,
    "newest_posted": "2026-12-23",
-   "oldest_posted": "2026-12-22",
+   "oldest_posted": "2026-12-23",
    "sample_titles": [
     "HRIS Developer Intern",
     "Software Quality Assurance (QA) Intern — Remote (Khusus Mahasiswa)",
-    "Junior Engineer Computing & Network (Makassar)",
-    "Activation Intern (Next Level Internship)",
-    "Cloud Support Analyst"
+    "Junior Java Developer"
    ],
-   "unique_ids": 10
+   "unique_ids": 3
   }
  }
 }
