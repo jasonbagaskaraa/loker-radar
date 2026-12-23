@@ -9,22 +9,23 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 1,
+   "fails": 0,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798040081.633046,
-  "linkedin": 1798039601.84957
+  "kalibrr": 1798040201.9839025,
+  "linkedin": 1798040201.9839025
  },
  "last_run": {
-  "at": "2026-12-23T15:34:41.633029+00:00",
+  "at": "2026-12-23T15:36:41.983887+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 4,
+  "passed_filter": 6,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -164,7 +165,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-23T15:34:41.633029+00:00",
+   "at": "2026-12-23T15:36:41.983887+00:00",
    "error": "",
    "fetched": 294,
    "newest_posted": "2026-12-23T08:43:25.893127+00:00",
@@ -179,13 +180,18 @@
    "unique_ids": 289
   },
   "linkedin": {
-   "at": "2026-12-23T15:26:41.849553+00:00",
-   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "at": "2026-12-23T15:36:41.983887+00:00",
+   "error": "",
+   "fetched": 4,
+   "newest_posted": "2026-12-23",
+   "oldest_posted": "2026-12-23",
+   "sample_titles": [
+    "HRIS Developer Intern",
+    "Internship-Cloud/Cybersecurity Engineer/Presales/Sales",
+    "Impact Internship: Operations (Production)",
+    "Junior Java Developer"
+   ],
+   "unique_ids": 4
   }
  }
 }
