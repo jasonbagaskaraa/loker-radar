@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798025681.3495433,
-  "linkedin": 1798025201.4747407
+  "kalibrr": 1798025801.8684824,
+  "linkedin": 1798025801.8684824
  },
  "last_run": {
-  "at": "2026-12-23T11:34:41.349525+00:00",
+  "at": "2026-12-23T11:36:41.868463+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -162,7 +163,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-23T11:34:41.349525+00:00",
+   "at": "2026-12-23T11:36:41.868463+00:00",
    "error": "",
    "fetched": 294,
    "newest_posted": "2026-12-23T08:43:25.893127+00:00",
@@ -174,22 +175,16 @@
     "Recruitment Intern",
     "Accounting Intern"
    ],
-   "unique_ids": 290
+   "unique_ids": 289
   },
   "linkedin": {
-   "at": "2026-12-23T11:26:41.474706+00:00",
-   "error": "",
-   "fetched": 10,
-   "newest_posted": "2026-12-23",
-   "oldest_posted": "2026-12-22",
-   "sample_titles": [
-    "HRIS Developer Intern",
-    "Software Quality Assurance (QA) Intern — Remote (Khusus Mahasiswa)",
-    "Junior Engineer Computing & Network (Makassar)",
-    "Activation Intern (Next Level Internship)",
-    "Cloud Support Analyst"
-   ],
-   "unique_ids": 10
+   "at": "2026-12-23T11:36:41.868463+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
