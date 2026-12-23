@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798044282.100699,
-  "linkedin": 1798043801.4880261
+  "kalibrr": 1798044402.0866582,
+  "linkedin": 1798044402.0866582
  },
  "last_run": {
-  "at": "2026-12-23T16:44:42.100680+00:00",
+  "at": "2026-12-23T16:46:42.086636+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 4,
+  "passed_filter": 5,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -164,7 +165,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-23T16:44:42.100680+00:00",
+   "at": "2026-12-23T16:46:42.086636+00:00",
    "error": "",
    "fetched": 294,
    "newest_posted": "2026-12-23T08:43:25.893127+00:00",
@@ -176,21 +177,22 @@
     "Recruitment Intern",
     "Accounting Intern"
    ],
-   "unique_ids": 290
+   "unique_ids": 289
   },
   "linkedin": {
-   "at": "2026-12-23T16:36:41.488007+00:00",
+   "at": "2026-12-23T16:46:42.086636+00:00",
    "error": "",
-   "fetched": 4,
+   "fetched": 10,
    "newest_posted": "2026-12-23",
    "oldest_posted": "2026-12-23",
    "sample_titles": [
-    "HRIS Developer Intern",
-    "Internship-Cloud/Cybersecurity Engineer/Presales/Sales",
     "Impact Internship: Operations (Production)",
-    "Junior Java Developer"
+    "SR&T Intern, Forensic & Financial Crime - ID",
+    "Sampoerna Internship Program - Operations Intern",
+    "Magang Administrasi (admin) Bekasi",
+    "HRIS Developer Intern"
    ],
-   "unique_ids": 4
+   "unique_ids": 10
   }
  }
 }
