@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798035881.4541192,
-  "linkedin": 1798035401.6725776
+  "kalibrr": 1798036001.5362082,
+  "linkedin": 1798036001.5362082
  },
  "last_run": {
-  "at": "2026-12-23T14:24:41.454101+00:00",
+  "at": "2026-12-23T14:26:41.536192+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 4,
+  "passed_filter": 7,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -164,7 +165,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-23T14:24:41.454101+00:00",
+   "at": "2026-12-23T14:26:41.536192+00:00",
    "error": "",
    "fetched": 294,
    "newest_posted": "2026-12-23T08:43:25.893127+00:00",
@@ -176,20 +177,20 @@
     "Recruitment Intern",
     "Accounting Intern"
    ],
-   "unique_ids": 290
+   "unique_ids": 289
   },
   "linkedin": {
-   "at": "2026-12-23T14:16:41.672563+00:00",
+   "at": "2026-12-23T14:26:41.536192+00:00",
    "error": "",
    "fetched": 10,
    "newest_posted": "2026-12-23",
    "oldest_posted": "2026-12-22",
    "sample_titles": [
+    "HRIS Developer Intern",
+    "Internship-Cloud/Cybersecurity Engineer/Presales/Sales",
+    "Software Quality Assurance (QA) Intern — Remote (Khusus Mahasiswa)",
     "Impact Internship: Operations (Production)",
-    "SR&T Intern, Forensic & Financial Crime - ID",
-    "Sampoerna Internship Program - Operations Intern",
-    "Magang Administrasi (admin) Bekasi",
-    "HRIS Developer Intern"
+    "Junior Engineer Computing & Network (Makassar)"
    ],
    "unique_ids": 10
   }
