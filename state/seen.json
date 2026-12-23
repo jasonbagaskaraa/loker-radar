@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798005262.904968,
-  "linkedin": 1798004782.269912
+  "kalibrr": 1798005382.141404,
+  "linkedin": 1798005382.141404
  },
  "last_run": {
-  "at": "2026-12-23T05:54:22.904947+00:00",
+  "at": "2026-12-23T05:56:22.141386+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 5,
+  "passed_filter": 7,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -158,32 +159,32 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-23T05:54:22.904947+00:00",
+   "at": "2026-12-23T05:56:22.141386+00:00",
    "error": "",
    "fetched": 294,
    "newest_posted": "2026-12-23T02:42:57.775678+00:00",
    "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
    "sample_titles": [
-    "Finance Intern",
     "Purchasing Intern",
-    "Recruitment Intern",
+    "Finance Intern",
     "HR Intern",
+    "Recruitment Intern",
     "Accounting Intern"
    ],
-   "unique_ids": 290
+   "unique_ids": 288
   },
   "linkedin": {
-   "at": "2026-12-23T05:46:22.269898+00:00",
+   "at": "2026-12-23T05:56:22.141386+00:00",
    "error": "",
    "fetched": 10,
    "newest_posted": "2026-12-23",
    "oldest_posted": "2026-12-22",
    "sample_titles": [
-    "Impact Internship: Operations (Production Engineering)",
-    "Supply Chain Intern",
-    "Performance Marketing Internship",
-    "Magang Administrasi (admin) Bekasi",
-    "HRIS Developer Intern"
+    "HRIS Developer Intern",
+    "Activation Intern (Next Level Internship)",
+    "Cloud Support Analyst",
+    "Application Support Analyst",
+    "IT Support Technician"
    ],
    "unique_ids": 10
   }
