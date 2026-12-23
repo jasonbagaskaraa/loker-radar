@@ -15,23 +15,24 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798046700.3150752,
-  "linkedin": 1798046220.4974055
+  "kalibrr": 1798046820.3090572,
+  "linkedin": 1798046820.3090572
  },
  "last_run": {
-  "at": "2026-12-23T17:25:00.315058+00:00",
+  "at": "2026-12-23T17:27:00.309041+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 4,
+  "passed_filter": 6,
   "profile_loaded": true,
   "skipped_old": 0
  },
  "query_diag": {
   "kalibrr:intern": {
-   "count": 270,
-   "n": 270,
+   "count": 269,
+   "n": 269,
    "newest": "2026-12-23T08:43:25.893127+00:00",
    "pages": 6
   },
@@ -164,32 +165,32 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-23T17:25:00.315058+00:00",
+   "at": "2026-12-23T17:27:00.309041+00:00",
    "error": "",
-   "fetched": 294,
+   "fetched": 293,
    "newest_posted": "2026-12-23T08:43:25.893127+00:00",
    "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
    "sample_titles": [
-    "Finance Intern",
     "Purchasing Intern",
+    "Finance Intern",
     "HR Intern",
     "Recruitment Intern",
     "Accounting Intern"
    ],
-   "unique_ids": 289
+   "unique_ids": 288
   },
   "linkedin": {
-   "at": "2026-12-23T17:17:00.497389+00:00",
+   "at": "2026-12-23T17:27:00.309041+00:00",
    "error": "",
    "fetched": 10,
    "newest_posted": "2026-12-23",
    "oldest_posted": "2026-12-23",
    "sample_titles": [
+    "HRIS Developer Intern",
+    "Internship-Cloud/Cybersecurity Engineer/Presales/Sales",
     "Impact Internship: Operations (Production)",
-    "SR&T Intern, Forensic & Financial Crime - ID",
-    "Sampoerna Internship Program - Operations Intern",
-    "Magang Administrasi (admin) Bekasi",
-    "HRIS Developer Intern"
+    "Junior Engineer Computing & Network (Makassar)",
+    "Cloud Support Analyst"
    ],
    "unique_ids": 10
   }
