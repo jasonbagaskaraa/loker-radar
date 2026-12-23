@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798061701.3024576,
-  "linkedin": 1798061221.2216463
+  "kalibrr": 1798061821.4465837,
+  "linkedin": 1798061821.4465837
  },
  "last_run": {
-  "at": "2026-12-23T21:35:01.302440+00:00",
+  "at": "2026-12-23T21:37:01.446567+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 4,
+  "passed_filter": 8,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -168,7 +169,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-23T21:35:01.302440+00:00",
+   "at": "2026-12-23T21:37:01.446567+00:00",
    "error": "",
    "fetched": 293,
    "newest_posted": "2026-12-23T08:43:25.893127+00:00",
@@ -183,19 +184,19 @@
    "unique_ids": 288
   },
   "linkedin": {
-   "at": "2026-12-23T21:27:01.221628+00:00",
+   "at": "2026-12-23T21:37:01.446567+00:00",
    "error": "",
-   "fetched": 10,
+   "fetched": 6,
    "newest_posted": "2026-12-23",
    "oldest_posted": "2026-12-23",
    "sample_titles": [
-    "HRIS Developer Intern",
-    "Frontend Engineer Intern",
     "Software Engineering Intern",
+    "Frontend Engineer Intern",
+    "HRIS Developer Intern",
     "Internship-Cloud/Cybersecurity Engineer/Presales/Sales",
     "Impact Internship: Operations (Production)"
    ],
-   "unique_ids": 10
+   "unique_ids": 6
   }
  }
 }
