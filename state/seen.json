@@ -5,7 +5,7 @@
    "warned": false
   },
   "kalibrr": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   },
   "linkedin": {
@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797996235.162862,
-  "linkedin": 1797995755.7695625
+  "kalibrr": 1797996355.3137202,
+  "linkedin": 1797996355.3137202
  },
  "last_run": {
-  "at": "2026-12-23T03:23:55.162848+00:00",
+  "at": "2026-12-23T03:25:55.313705+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
-  "matched_new": 0,
-  "passed_filter": 5,
+  "matched_new": 1,
+  "passed_filter": 1,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -91,6 +92,7 @@
   "LinkedIn:4502633959": "2026-12-15T10:38:13.974724+00:00",
   "LinkedIn:4503136851": "2026-12-22T02:54:25.445454+00:00",
   "LinkedIn:4503646154": "2026-12-21T04:23:14.281183+00:00",
+  "LinkedIn:4504446319": "2026-12-23T03:25:55.313705+00:00",
   "LinkedIn:4504560178": "2026-12-21T04:43:14.498745+00:00",
   "LinkedIn:4504574713": "2026-12-21T10:13:33.087579+00:00",
   "LinkedIn:4504593854": "2026-12-21T13:23:54.313315+00:00",
@@ -104,6 +106,7 @@
   "x:business intelligence intern|tiket com global tiket network": "2026-12-20T12:22:21.171365+00:00",
   "x:center of excellence coe data migration intern|smart": "2026-12-07T20:10:57.349765+00:00",
   "x:cloud engineer intern|cloudmile": "2026-12-07T14:20:44.005720+00:00",
+  "x:content specialist ai search geo internship|gtmlab": "2026-12-23T03:25:55.313705+00:00",
   "x:data analyst intern group service|seven retail group": "2026-12-15T12:58:27.019197+00:00",
   "x:data analyst intern|polytama propindo": "2026-12-11T08:43:55.264567+00:00",
   "x:data intern|tada": "2026-12-09T03:22:02.067467+00:00",
@@ -154,32 +157,26 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-23T03:23:55.162848+00:00",
-   "error": "",
-   "fetched": 294,
-   "newest_posted": "2026-12-23T02:42:57.775678+00:00",
-   "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
-   "sample_titles": [
-    "Purchasing Intern",
-    "Finance Intern",
-    "HR Intern",
-    "Recruitment Intern",
-    "Accounting Intern"
-   ],
-   "unique_ids": 290
+   "at": "2026-12-23T03:25:55.313705+00:00",
+   "error": "HTTP 521 dari https://www.kalibrr.com/kjs/job_board/search?limit=50&offset=200&text=intern&cou",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   },
   "linkedin": {
-   "at": "2026-12-23T03:15:55.769547+00:00",
+   "at": "2026-12-23T03:25:55.313705+00:00",
    "error": "",
    "fetched": 10,
    "newest_posted": "2026-12-23",
    "oldest_posted": "2026-12-22",
    "sample_titles": [
-    "Impact Internship: Operations (Production Engineering)",
-    "Supply Chain Intern",
-    "Operation Support Intern",
+    "Activation Intern (Next Level Internship)",
     "ERP Finance Consultant - Intern",
-    "Performance Marketing Internship"
+    "IT Support Technician",
+    "Live Stream Operation Support (Internship)",
+    "Customer Technical Support"
    ],
    "unique_ids": 10
   }
