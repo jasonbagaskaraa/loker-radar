@@ -15,12 +15,13 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797993835.600468,
-  "linkedin": 1797993355.3375492
+  "kalibrr": 1797993956.1266406,
+  "linkedin": 1797993956.1266406
  },
  "last_run": {
-  "at": "2026-12-23T02:43:55.600448+00:00",
+  "at": "2026-12-23T02:45:56.126624+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -154,7 +155,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-23T02:43:55.600448+00:00",
+   "at": "2026-12-23T02:45:56.126624+00:00",
    "error": "",
    "fetched": 294,
    "newest_posted": "2026-12-23T02:42:57.775678+00:00",
@@ -166,19 +167,22 @@
     "HR Intern",
     "Accounting Intern"
    ],
-   "unique_ids": 259
+   "unique_ids": 289
   },
   "linkedin": {
-   "at": "2026-12-23T02:35:55.337533+00:00",
+   "at": "2026-12-23T02:45:56.126624+00:00",
    "error": "",
-   "fetched": 2,
-   "newest_posted": "2026-12-22",
+   "fetched": 10,
+   "newest_posted": "2026-12-23",
    "oldest_posted": "2026-12-22",
    "sample_titles": [
-    "Test Engineer Intern",
-    "Application Developer - Malang (.NET)"
+    "Impact Internship: Operations (Production Engineering)",
+    "Supply Chain Intern",
+    "Operation Support Intern",
+    "ERP Finance Consultant - Intern",
+    "Performance Marketing Internship"
    ],
-   "unique_ids": 2
+   "unique_ids": 10
   }
  }
 }
