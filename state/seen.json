@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798017864.1105742,
-  "linkedin": 1798017383.3743014
+  "kalibrr": 1798017983.2282965,
+  "linkedin": 1798017983.2282965
  },
  "last_run": {
-  "at": "2026-12-23T09:24:24.110560+00:00",
+  "at": "2026-12-23T09:26:23.228279+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
-  "matched_new": 0,
-  "passed_filter": 4,
+  "matched_new": 1,
+  "passed_filter": 7,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -97,6 +98,7 @@
   "LinkedIn:4504593854": "2026-12-21T13:23:54.313315+00:00",
   "LinkedIn:4504597760": "2026-12-21T13:33:54.446848+00:00",
   "LinkedIn:4504647688": "2026-12-23T06:26:22.279043+00:00",
+  "LinkedIn:4504658483": "2026-12-23T09:26:23.228279+00:00",
   "LinkedIn:4504802465": "2026-12-21T13:23:54.313315+00:00",
   "LinkedIn:4504807249": "2026-12-21T13:33:54.446848+00:00",
   "LinkedIn:4505619353": "2026-12-23T05:05:56.069052+00:00",
@@ -148,6 +150,7 @@
   "x:software engineer intern 6 months paid internship|hithink technology indonesia": "2026-12-18T04:21:12.112325+00:00",
   "x:software engineer intern|astrnt": "2026-12-04T13:43:45.595516+00:00",
   "x:software engineer intern|dexa group": "2026-12-10T20:23:29.992022+00:00",
+  "x:software quality assurance qa intern remote khusus mahasiswa|andya teknologi sejahtera": "2026-12-23T09:26:23.228279+00:00",
   "x:tencent cloud 2028 bright star program product solution architect intern cloud compute|tencent": "2026-12-21T13:23:54.313315+00:00",
   "x:tencent cloud 2028 bright star program product solution architect intern data ai|tencent": "2026-12-21T13:33:54.446848+00:00",
   "x:tencent cloud 2028 bright star program product solution architect intern edge networking|tencent": "2026-12-21T13:23:54.313315+00:00",
@@ -160,32 +163,32 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-23T09:24:24.110560+00:00",
+   "at": "2026-12-23T09:26:23.228279+00:00",
    "error": "",
    "fetched": 295,
    "newest_posted": "2026-12-23T08:43:25.893127+00:00",
    "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
    "sample_titles": [
-    "Finance Intern",
     "HR Intern",
     "Purchasing Intern",
+    "Finance Intern",
     "Recruitment Intern",
     "Accounting Intern"
    ],
-   "unique_ids": 288
+   "unique_ids": 290
   },
   "linkedin": {
-   "at": "2026-12-23T09:16:23.374285+00:00",
+   "at": "2026-12-23T09:26:23.228279+00:00",
    "error": "",
    "fetched": 10,
    "newest_posted": "2026-12-23",
    "oldest_posted": "2026-12-22",
    "sample_titles": [
-    "Impact Internship: Operations (Production Engineering)",
-    "Sampoerna Internship Program - Operations Intern",
-    "Magang Administrasi (admin) Bekasi",
     "HRIS Developer Intern",
-    "Finance Intern"
+    "Software Quality Assurance (QA) Intern — Remote (Khusus Mahasiswa)",
+    "Junior Engineer Computing & Network (Makassar)",
+    "Activation Intern (Next Level Internship)",
+    "Cloud Support Analyst"
    ],
    "unique_ids": 10
   }
