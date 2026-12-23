@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798010663.1191664,
-  "linkedin": 1798010182.3754373
+  "kalibrr": 1798010782.9381857,
+  "linkedin": 1798010782.9381857
  },
  "last_run": {
-  "at": "2026-12-23T07:24:23.119153+00:00",
+  "at": "2026-12-23T07:26:22.938170+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -160,34 +161,28 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-23T07:24:23.119153+00:00",
+   "at": "2026-12-23T07:26:22.938170+00:00",
    "error": "",
    "fetched": 294,
    "newest_posted": "2026-12-23T02:42:57.775678+00:00",
    "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
    "sample_titles": [
-    "Finance Intern",
     "Purchasing Intern",
-    "Recruitment Intern",
+    "Finance Intern",
     "HR Intern",
+    "Recruitment Intern",
     "Accounting Intern"
    ],
-   "unique_ids": 288
+   "unique_ids": 289
   },
   "linkedin": {
-   "at": "2026-12-23T07:16:22.375422+00:00",
-   "error": "",
-   "fetched": 10,
-   "newest_posted": "2026-12-23",
-   "oldest_posted": "2026-12-22",
-   "sample_titles": [
-    "Impact Internship: Operations (Production Engineering)",
-    "Supply Chain Intern",
-    "Magang Administrasi (admin) Bekasi",
-    "HRIS Developer Intern",
-    "Finance Intern"
-   ],
-   "unique_ids": 10
+   "at": "2026-12-23T07:26:22.938170+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
