@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1797998035.7999058,
-  "linkedin": 1797997555.214859
+  "kalibrr": 1797998155.2247448,
+  "linkedin": 1797998155.2247448
  },
  "last_run": {
-  "at": "2026-12-23T03:53:55.799887+00:00",
+  "at": "2026-12-23T03:55:55.224729+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 5,
+  "passed_filter": 6,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -156,32 +157,32 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-23T03:53:55.799887+00:00",
+   "at": "2026-12-23T03:55:55.224729+00:00",
    "error": "",
    "fetched": 294,
    "newest_posted": "2026-12-23T02:42:57.775678+00:00",
    "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
    "sample_titles": [
-    "Finance Intern",
     "Purchasing Intern",
-    "Recruitment Intern",
+    "Finance Intern",
     "HR Intern",
+    "Recruitment Intern",
     "Accounting Intern"
    ],
    "unique_ids": 289
   },
   "linkedin": {
-   "at": "2026-12-23T03:45:55.214837+00:00",
+   "at": "2026-12-23T03:55:55.224729+00:00",
    "error": "",
    "fetched": 10,
    "newest_posted": "2026-12-23",
    "oldest_posted": "2026-12-22",
    "sample_titles": [
-    "Impact Internship: Operations (Production Engineering)",
-    "Supply Chain Intern",
-    "Operation Support Intern",
-    "ESG Intern",
-    "ERP Finance Consultant - Intern"
+    "Activation Intern (Next Level Internship)",
+    "ERP Finance Consultant - Intern",
+    "IT Support Technician",
+    "Live Stream Operation Support (Internship)",
+    "Customer Technical Support"
    ],
    "unique_ids": 10
   }
