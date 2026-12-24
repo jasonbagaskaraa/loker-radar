@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798136775.7886314,
-  "linkedin": 1798136295.30028
+  "kalibrr": 1798136895.254832,
+  "linkedin": 1798136895.254832
  },
  "last_run": {
-  "at": "2026-12-24T18:26:15.788614+00:00",
+  "at": "2026-12-24T18:28:15.254814+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 4,
+  "passed_filter": 6,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -170,32 +171,32 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-24T18:26:15.788614+00:00",
+   "at": "2026-12-24T18:28:15.254814+00:00",
    "error": "",
    "fetched": 293,
    "newest_posted": "2026-12-24T09:46:57.426259+00:00",
    "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
    "sample_titles": [
-    "Purchasing Intern",
     "Finance Intern",
     "HR Intern",
+    "Purchasing Intern",
     "Recruitment Intern",
     "Accounting Intern"
    ],
-   "unique_ids": 289
+   "unique_ids": 279
   },
   "linkedin": {
-   "at": "2026-12-24T18:18:15.300264+00:00",
+   "at": "2026-12-24T18:28:15.254814+00:00",
    "error": "",
    "fetched": 10,
    "newest_posted": "2026-12-24",
    "oldest_posted": "2026-12-23",
    "sample_titles": [
-    "Sampoerna Internship Program - Finance Intern",
+    "Frontend Engineer Intern",
+    "Software Engineering Intern",
     "System Analyst Intern",
-    "Intern – RA/PV & Commercial",
-    "Commercial - L’Oréal Internship 2027",
-    "Business Development Intern (TikTok Local Services) - 2027 Start"
+    "＜正社員／高松市＞社内SE（基幹システムの運用／社内IT教育マネジメント）募集!!年間休日123日＆土日祝休み◎",
+    "Technical Support Engineer"
    ],
    "unique_ids": 10
   }
