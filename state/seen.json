@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798078521.1542873,
-  "linkedin": 1798078041.0300446
+  "kalibrr": 1798078640.6800432,
+  "linkedin": 1798078640.6800432
  },
  "last_run": {
-  "at": "2026-12-24T02:15:21.154271+00:00",
+  "at": "2026-12-24T02:17:20.680028+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
-  "matched_new": 0,
-  "passed_filter": 4,
+  "matched_new": 1,
+  "passed_filter": 6,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -32,7 +33,7 @@
   "kalibrr:intern": {
    "count": 269,
    "n": 269,
-   "newest": "2026-12-23T08:43:25.893127+00:00",
+   "newest": "2026-12-23T08:35:46.245407+00:00",
    "pages": 6
   },
   "kalibrr:magang": {
@@ -102,6 +103,7 @@
   "LinkedIn:4504802465": "2026-12-21T13:23:54.313315+00:00",
   "LinkedIn:4504807249": "2026-12-21T13:33:54.446848+00:00",
   "LinkedIn:4504930207": "2026-12-23T20:37:00.194813+00:00",
+  "LinkedIn:4504960240": "2026-12-24T02:17:20.680028+00:00",
   "LinkedIn:4505619353": "2026-12-23T05:05:56.069052+00:00",
   "LinkedIn:4506106002": "2026-12-23T18:57:00.478464+00:00",
   "x:ai administrative intern paid internship|hithink technology indonesia": "2026-12-16T07:59:23.220535+00:00",
@@ -122,6 +124,7 @@
   "x:frontend angular developer intern|accord innovations": "2026-12-23T06:26:22.279043+00:00",
   "x:frontend engineer intern|dealls jobs mentoring": "2026-12-23T20:37:00.194813+00:00",
   "x:full stack engineer intern|wolftagon": "2026-12-08T14:31:32.928421+00:00",
+  "x:fullstack developer intern|wolftagon": "2026-12-24T02:17:20.680028+00:00",
   "x:ga it admin intern|dekoruma": "2026-12-18T11:11:50.807053+00:00",
   "x:goto financial data scientist intern kyc|goto group": "2026-12-04T13:43:45.595516+00:00",
   "x:hris developer intern|triputra group": "2026-12-23T05:05:56.069052+00:00",
@@ -168,34 +171,34 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-24T02:15:21.154271+00:00",
+   "at": "2026-12-24T02:17:20.680028+00:00",
    "error": "",
    "fetched": 293,
-   "newest_posted": "2026-12-23T08:43:25.893127+00:00",
+   "newest_posted": "2026-12-23T08:35:46.245407+00:00",
    "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
    "sample_titles": [
-    "Purchasing Intern",
     "Finance Intern",
+    "Purchasing Intern",
     "HR Intern",
     "Recruitment Intern",
     "Accounting Intern"
    ],
-   "unique_ids": 279
+   "unique_ids": 261
   },
   "linkedin": {
-   "at": "2026-12-24T02:07:21.030026+00:00",
+   "at": "2026-12-24T02:17:20.680028+00:00",
    "error": "",
-   "fetched": 6,
-   "newest_posted": "2026-12-23",
+   "fetched": 10,
+   "newest_posted": "2026-12-24",
    "oldest_posted": "2026-12-23",
    "sample_titles": [
-    "Software Engineering Intern",
-    "Frontend Engineer Intern",
-    "HRIS Developer Intern",
-    "Internship-Cloud/Cybersecurity Engineer/Presales/Sales",
-    "Impact Internship: Operations (Production)"
+    "Business Analysis Project Intern (GBS ID) - 2027 Start",
+    "Content Special Project Intern (TikTok Shop by Tokopedia) - 2027 Start",
+    "Impact Internship: Operations (Production)",
+    "SR&T Intern, Forensic & Financial Crime - ID",
+    "Sampoerna Internship Program - Operations Intern"
    ],
-   "unique_ids": 6
+   "unique_ids": 10
   }
  }
 }
