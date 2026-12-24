@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798122956.2221963,
-  "linkedin": 1798122476.5850694
+  "kalibrr": 1798123076.5242832,
+  "linkedin": 1798123076.5242832
  },
  "last_run": {
-  "at": "2026-12-24T14:35:56.222180+00:00",
+  "at": "2026-12-24T14:37:56.524266+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 4,
+  "passed_filter": 6,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -170,7 +171,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-24T14:35:56.222180+00:00",
+   "at": "2026-12-24T14:37:56.524266+00:00",
    "error": "",
    "fetched": 296,
    "newest_posted": "2026-12-24T09:46:57.426259+00:00",
@@ -182,22 +183,20 @@
     "Recruitment Intern",
     "Accounting Intern"
    ],
-   "unique_ids": 264
+   "unique_ids": 275
   },
   "linkedin": {
-   "at": "2026-12-24T14:27:56.585053+00:00",
+   "at": "2026-12-24T14:37:56.524266+00:00",
    "error": "",
-   "fetched": 10,
+   "fetched": 3,
    "newest_posted": "2026-12-24",
    "oldest_posted": "2026-12-23",
    "sample_titles": [
-    "Frontend Engineer Intern",
     "Software Engineering Intern",
-    "System Analyst Intern",
-    "Business Analysis Project Intern (GBS ID) - 2027 Start",
-    "Technical Support Engineer"
+    "Frontend Engineer Intern",
+    "System Analyst Intern"
    ],
-   "unique_ids": 10
+   "unique_ids": 3
   }
  }
 }
