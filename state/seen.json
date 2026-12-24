@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798082720.8680315,
-  "linkedin": 1798082241.1374483
+  "kalibrr": 1798082840.288318,
+  "linkedin": 1798082840.288318
  },
  "last_run": {
-  "at": "2026-12-24T03:25:20.868014+00:00",
+  "at": "2026-12-24T03:27:20.288300+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 4,
+  "passed_filter": 9,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -170,14 +171,14 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-24T03:25:20.868014+00:00",
+   "at": "2026-12-24T03:27:20.288300+00:00",
    "error": "",
    "fetched": 293,
    "newest_posted": "2026-12-23T08:43:25.893127+00:00",
    "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
    "sample_titles": [
-    "Purchasing Intern",
     "Finance Intern",
+    "Purchasing Intern",
     "HR Intern",
     "Recruitment Intern",
     "Accounting Intern"
@@ -185,17 +186,17 @@
    "unique_ids": 289
   },
   "linkedin": {
-   "at": "2026-12-24T03:17:21.137431+00:00",
+   "at": "2026-12-24T03:27:20.288300+00:00",
    "error": "",
    "fetched": 10,
    "newest_posted": "2026-12-24",
    "oldest_posted": "2026-12-23",
    "sample_titles": [
-    "Business Analysis Project Intern (GBS ID) - 2027 Start",
-    "Content Special Project Intern (TikTok Shop by Tokopedia) - 2027 Start",
-    "Impact Internship: Operations (Production)",
-    "SR&T Intern, Forensic & Financial Crime - ID",
-    "Sampoerna Internship Program - Operations Intern"
+    "HRIS Developer Intern",
+    "Frontend Engineer Intern",
+    "Software Engineering Intern",
+    "Internship-Cloud/Cybersecurity Engineer/Presales/Sales",
+    "Fullstack Developer Intern"
    ],
    "unique_ids": 10
   }
