@@ -15,12 +15,13 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798151792.3464465,
-  "linkedin": 1798151313.0109816
+  "kalibrr": 1798151912.3002865,
+  "linkedin": 1798151912.3002865
  },
  "last_run": {
-  "at": "2026-12-24T22:36:32.346426+00:00",
+  "at": "2026-12-24T22:38:32.300264+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -170,34 +171,30 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-24T22:36:32.346426+00:00",
+   "at": "2026-12-24T22:38:32.300264+00:00",
    "error": "",
    "fetched": 293,
    "newest_posted": "2026-12-24T09:46:57.426259+00:00",
    "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
    "sample_titles": [
+    "Purchasing Intern",
     "Finance Intern",
     "HR Intern",
-    "Purchasing Intern",
     "Recruitment Intern",
     "Accounting Intern"
    ],
-   "unique_ids": 262
+   "unique_ids": 273
   },
   "linkedin": {
-   "at": "2026-12-24T22:28:33.010964+00:00",
+   "at": "2026-12-24T22:38:32.300264+00:00",
    "error": "",
-   "fetched": 8,
+   "fetched": 1,
    "newest_posted": "2026-12-24",
    "oldest_posted": "2026-12-24",
    "sample_titles": [
-    "System Analyst Intern",
-    "＜正社員／高松市＞社内SE（基幹システムの運用／社内IT教育マネジメント）募集!!年間休日123日＆土日祝休み◎",
-    "Product Designer (UI/UX) Intern",
-    "Technical Support Engineer",
-    "Cybersecurity Junior Consultant"
+    "System Analyst Intern"
    ],
-   "unique_ids": 8
+   "unique_ids": 1
   }
  }
 }
