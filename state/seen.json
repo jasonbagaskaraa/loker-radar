@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 1,
+   "fails": 0,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798094738.8589036,
-  "linkedin": 1798094258.8181472
+  "kalibrr": 1798094858.5337515,
+  "linkedin": 1798094858.5337515
  },
  "last_run": {
-  "at": "2026-12-24T06:45:38.858878+00:00",
+  "at": "2026-12-24T06:47:38.533730+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -170,28 +171,34 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-24T06:45:38.858878+00:00",
+   "at": "2026-12-24T06:47:38.533730+00:00",
    "error": "",
    "fetched": 294,
    "newest_posted": "2026-12-24T04:59:33.649597+00:00",
    "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
    "sample_titles": [
-    "Finance Intern",
     "Purchasing Intern",
+    "Finance Intern",
     "HR Intern",
     "Recruitment Intern",
     "Accounting Intern"
    ],
-   "unique_ids": 288
+   "unique_ids": 284
   },
   "linkedin": {
-   "at": "2026-12-24T06:37:38.818119+00:00",
-   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "at": "2026-12-24T06:47:38.533730+00:00",
+   "error": "",
+   "fetched": 10,
+   "newest_posted": "2026-12-24",
+   "oldest_posted": "2026-12-23",
+   "sample_titles": [
+    "Business Analysis Project Intern (GBS ID) - 2027 Start",
+    "Content Special Project Intern (TikTok Shop by Tokopedia) - 2027 Start",
+    "Impact Internship: Operations (Production)",
+    "SR&T Intern, Forensic & Financial Crime - ID",
+    "Sampoerna Internship Program - Operations Intern"
+   ],
+   "unique_ids": 10
   }
  }
 }
