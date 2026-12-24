@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798128975.1812296,
-  "linkedin": 1798128496.080467
+  "kalibrr": 1798129095.3373282,
+  "linkedin": 1798129095.3373282
  },
  "last_run": {
-  "at": "2026-12-24T16:16:15.181209+00:00",
+  "at": "2026-12-24T16:18:15.337310+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 4,
+  "passed_filter": 5,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -170,7 +171,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-24T16:16:15.181209+00:00",
+   "at": "2026-12-24T16:18:15.337310+00:00",
    "error": "",
    "fetched": 296,
    "newest_posted": "2026-12-24T09:46:57.426259+00:00",
@@ -182,20 +183,22 @@
     "Recruitment Intern",
     "Accounting Intern"
    ],
-   "unique_ids": 263
+   "unique_ids": 275
   },
   "linkedin": {
-   "at": "2026-12-24T16:08:16.080449+00:00",
+   "at": "2026-12-24T16:18:15.337310+00:00",
    "error": "",
-   "fetched": 3,
+   "fetched": 10,
    "newest_posted": "2026-12-24",
    "oldest_posted": "2026-12-23",
    "sample_titles": [
-    "Software Engineering Intern",
-    "Frontend Engineer Intern",
-    "System Analyst Intern"
+    "Business Analysis Project Intern (GBS ID) - 2027 Start",
+    "Content Special Project Intern (TikTok Shop by Tokopedia) - 2027 Start",
+    "Sampoerna Internship Program - Finance Intern",
+    "System Analyst Intern",
+    "Intern – RA/PV & Commercial"
    ],
-   "unique_ids": 3
+   "unique_ids": 10
   }
  }
 }
