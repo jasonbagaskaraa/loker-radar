@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798137376.0517926,
-  "linkedin": 1798136895.254832
+  "kalibrr": 1798137495.5763788,
+  "linkedin": 1798137495.5763788
  },
  "last_run": {
-  "at": "2026-12-24T18:36:16.051776+00:00",
+  "at": "2026-12-24T18:38:15.576362+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 4,
+  "passed_filter": 5,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -170,34 +171,31 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-24T18:36:16.051776+00:00",
+   "at": "2026-12-24T18:38:15.576362+00:00",
    "error": "",
    "fetched": 293,
    "newest_posted": "2026-12-24T09:46:57.426259+00:00",
    "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
    "sample_titles": [
-    "Purchasing Intern",
     "Finance Intern",
     "HR Intern",
+    "Purchasing Intern",
     "Recruitment Intern",
     "Accounting Intern"
    ],
-   "unique_ids": 289
+   "unique_ids": 261
   },
   "linkedin": {
-   "at": "2026-12-24T18:28:15.254814+00:00",
+   "at": "2026-12-24T18:38:15.576362+00:00",
    "error": "",
-   "fetched": 10,
+   "fetched": 2,
    "newest_posted": "2026-12-24",
    "oldest_posted": "2026-12-23",
    "sample_titles": [
     "Frontend Engineer Intern",
-    "Software Engineering Intern",
-    "System Analyst Intern",
-    "＜正社員／高松市＞社内SE（基幹システムの運用／社内IT教育マネジメント）募集!!年間休日123日＆土日祝休み◎",
-    "Technical Support Engineer"
+    "System Analyst Intern"
    ],
-   "unique_ids": 10
+   "unique_ids": 2
   }
  }
 }
