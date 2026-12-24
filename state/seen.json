@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 1,
+   "fails": 0,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798144575.4634147,
-  "linkedin": 1798144095.788626
+  "kalibrr": 1798144695.9453628,
+  "linkedin": 1798144695.9453628
  },
  "last_run": {
-  "at": "2026-12-24T20:36:15.463399+00:00",
+  "at": "2026-12-24T20:38:15.945347+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -170,7 +171,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-24T20:36:15.463399+00:00",
+   "at": "2026-12-24T20:38:15.945347+00:00",
    "error": "",
    "fetched": 293,
    "newest_posted": "2026-12-24T09:46:57.426259+00:00",
@@ -185,13 +186,15 @@
    "unique_ids": 263
   },
   "linkedin": {
-   "at": "2026-12-24T20:28:15.788609+00:00",
-   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "at": "2026-12-24T20:38:15.945347+00:00",
+   "error": "",
+   "fetched": 1,
+   "newest_posted": "2026-12-24",
+   "oldest_posted": "2026-12-24",
+   "sample_titles": [
+    "System Analyst Intern"
+   ],
+   "unique_ids": 1
   }
  }
 }
