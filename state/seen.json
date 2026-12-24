@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798098938.9753983,
-  "linkedin": 1798098458.881008
+  "kalibrr": 1798099058.4540882,
+  "linkedin": 1798099058.4540882
  },
  "last_run": {
-  "at": "2026-12-24T07:55:38.975374+00:00",
+  "at": "2026-12-24T07:57:38.454067+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 4,
+  "passed_filter": 7,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -32,7 +33,7 @@
   "kalibrr:intern": {
    "count": 270,
    "n": 270,
-   "newest": "2026-12-24T04:59:33.649597+00:00",
+   "newest": "2026-12-24T07:57:20.886795+00:00",
    "pages": 6
   },
   "kalibrr:magang": {
@@ -170,10 +171,10 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-24T07:55:38.975374+00:00",
+   "at": "2026-12-24T07:57:38.454067+00:00",
    "error": "",
    "fetched": 294,
-   "newest_posted": "2026-12-24T04:59:33.649597+00:00",
+   "newest_posted": "2026-12-24T07:57:20.886795+00:00",
    "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
    "sample_titles": [
     "Finance Intern",
@@ -182,20 +183,20 @@
     "Recruitment Intern",
     "Accounting Intern"
    ],
-   "unique_ids": 288
+   "unique_ids": 284
   },
   "linkedin": {
-   "at": "2026-12-24T07:47:38.880985+00:00",
+   "at": "2026-12-24T07:57:38.454067+00:00",
    "error": "",
    "fetched": 10,
    "newest_posted": "2026-12-24",
    "oldest_posted": "2026-12-23",
    "sample_titles": [
-    "Business Analysis Project Intern (GBS ID) - 2027 Start",
-    "Content Special Project Intern (TikTok Shop by Tokopedia) - 2027 Start",
+    "Frontend Engineer Intern",
+    "Software Engineering Intern",
+    "Internship-Cloud/Cybersecurity Engineer/Presales/Sales",
     "Impact Internship: Operations (Production)",
-    "SR&T Intern, Forensic & Financial Crime - ID",
-    "Sampoerna Internship Program - Operations Intern"
+    "Junior Engineer Computing & Network (Makassar)"
    ],
    "unique_ids": 10
   }
