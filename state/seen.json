@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798092338.4004352,
-  "linkedin": 1798091858.7186134
+  "kalibrr": 1798092458.9296155,
+  "linkedin": 1798092458.9296155
  },
  "last_run": {
-  "at": "2026-12-24T06:05:38.400412+00:00",
+  "at": "2026-12-24T06:07:38.929591+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -170,14 +171,14 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-24T06:05:38.400412+00:00",
+   "at": "2026-12-24T06:07:38.929591+00:00",
    "error": "",
    "fetched": 294,
    "newest_posted": "2026-12-24T04:59:33.649597+00:00",
    "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
    "sample_titles": [
-    "Purchasing Intern",
     "Finance Intern",
+    "Purchasing Intern",
     "HR Intern",
     "Recruitment Intern",
     "Accounting Intern"
@@ -185,19 +186,13 @@
    "unique_ids": 290
   },
   "linkedin": {
-   "at": "2026-12-24T05:57:38.718591+00:00",
-   "error": "",
-   "fetched": 10,
-   "newest_posted": "2026-12-24",
-   "oldest_posted": "2026-12-23",
-   "sample_titles": [
-    "Frontend Engineer Intern",
-    "Software Engineering Intern",
-    "Internship-Cloud/Cybersecurity Engineer/Presales/Sales",
-    "Fullstack Developer Intern",
-    "Impact Internship: Operations (Production)"
-   ],
-   "unique_ids": 10
+   "at": "2026-12-24T06:07:38.929591+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
