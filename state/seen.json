@@ -15,25 +15,24 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798088259.0036054,
+  "kalibrr": 1798088378.5297213,
   "linkedin": 1798088259.0036054
  },
  "last_run": {
-  "at": "2026-12-24T04:57:39.003583+00:00",
+  "at": "2026-12-24T04:59:38.529697+00:00",
   "checked": [
-   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 8,
+  "passed_filter": 4,
   "profile_loaded": true,
   "skipped_old": 0
  },
  "query_diag": {
   "kalibrr:intern": {
-   "count": 269,
-   "n": 269,
-   "newest": "2026-12-23T08:43:25.893127+00:00",
+   "count": 270,
+   "n": 270,
+   "newest": "2026-12-24T04:59:33.649597+00:00",
    "pages": 6
   },
   "kalibrr:magang": {
@@ -171,10 +170,10 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-24T04:57:39.003583+00:00",
+   "at": "2026-12-24T04:59:38.529697+00:00",
    "error": "",
-   "fetched": 293,
-   "newest_posted": "2026-12-23T08:43:25.893127+00:00",
+   "fetched": 294,
+   "newest_posted": "2026-12-24T04:59:33.649597+00:00",
    "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
    "sample_titles": [
     "Finance Intern",
@@ -183,7 +182,7 @@
     "HR Intern",
     "Accounting Intern"
    ],
-   "unique_ids": 285
+   "unique_ids": 289
   },
   "linkedin": {
    "at": "2026-12-24T04:57:39.003583+00:00",
