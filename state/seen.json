@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798131375.5155559,
-  "linkedin": 1798130895.4731443
+  "kalibrr": 1798131495.1966946,
+  "linkedin": 1798131495.1966946
  },
  "last_run": {
-  "at": "2026-12-24T16:56:15.515537+00:00",
+  "at": "2026-12-24T16:58:15.196677+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 4,
+  "passed_filter": 6,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -170,32 +171,32 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-24T16:56:15.515537+00:00",
+   "at": "2026-12-24T16:58:15.196677+00:00",
    "error": "",
    "fetched": 296,
    "newest_posted": "2026-12-24T09:46:57.426259+00:00",
    "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
    "sample_titles": [
+    "Purchasing Intern",
     "Finance Intern",
     "HR Intern",
-    "Purchasing Intern",
     "Recruitment Intern",
     "Accounting Intern"
    ],
-   "unique_ids": 277
+   "unique_ids": 292
   },
   "linkedin": {
-   "at": "2026-12-24T16:48:15.473127+00:00",
+   "at": "2026-12-24T16:58:15.196677+00:00",
    "error": "",
    "fetched": 10,
    "newest_posted": "2026-12-24",
    "oldest_posted": "2026-12-23",
    "sample_titles": [
-    "Business Analysis Project Intern (GBS ID) - 2027 Start",
-    "Content Special Project Intern (TikTok Shop by Tokopedia) - 2027 Start",
-    "Sampoerna Internship Program - Finance Intern",
+    "Frontend Engineer Intern",
+    "Software Engineering Intern",
     "System Analyst Intern",
-    "Intern – RA/PV & Commercial"
+    "Business Analysis Project Intern (GBS ID) - 2027 Start",
+    "＜正社員／高松市＞社内SE（基幹システムの運用／社内IT教育マネジメント）募集!!年間休日123日＆土日祝休み◎"
    ],
    "unique_ids": 10
   }
