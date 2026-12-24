@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798108555.6273727,
-  "linkedin": 1798108075.5681214
+  "kalibrr": 1798108675.3954482,
+  "linkedin": 1798108675.3954482
  },
  "last_run": {
-  "at": "2026-12-24T10:35:55.627360+00:00",
+  "at": "2026-12-24T10:37:55.395429+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 4,
+  "passed_filter": 7,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -170,34 +171,33 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-24T10:35:55.627360+00:00",
+   "at": "2026-12-24T10:37:55.395429+00:00",
    "error": "",
    "fetched": 296,
    "newest_posted": "2026-12-24T09:46:57.426259+00:00",
    "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
    "sample_titles": [
+    "Purchasing Intern",
     "Finance Intern",
     "HR Intern",
     "Recruitment Intern",
-    "Purchasing Intern",
     "Accounting Intern"
    ],
-   "unique_ids": 240
+   "unique_ids": 282
   },
   "linkedin": {
-   "at": "2026-12-24T10:27:55.568109+00:00",
+   "at": "2026-12-24T10:37:55.395429+00:00",
    "error": "",
-   "fetched": 10,
+   "fetched": 4,
    "newest_posted": "2026-12-24",
    "oldest_posted": "2026-12-23",
    "sample_titles": [
-    "Frontend Engineer Intern",
     "Software Engineering Intern",
+    "Frontend Engineer Intern",
     "Internship-Cloud/Cybersecurity Engineer/Presales/Sales",
-    "System Analyst Intern",
-    "Business Analysis Project Intern (GBS ID) - 2027 Start"
+    "System Analyst Intern"
    ],
-   "unique_ids": 10
+   "unique_ids": 4
   }
  }
 }
