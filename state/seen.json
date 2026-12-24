@@ -9,22 +9,23 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 3,
+   "fails": 0,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798133775.4713807,
-  "linkedin": 1798133295.9053128
+  "kalibrr": 1798133895.4867637,
+  "linkedin": 1798133895.4867637
  },
  "last_run": {
-  "at": "2026-12-24T17:36:15.471364+00:00",
+  "at": "2026-12-24T17:38:15.486746+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 4,
+  "passed_filter": 6,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -170,7 +171,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-24T17:36:15.471364+00:00",
+   "at": "2026-12-24T17:38:15.486746+00:00",
    "error": "",
    "fetched": 293,
    "newest_posted": "2026-12-24T09:46:57.426259+00:00",
@@ -185,13 +186,17 @@
    "unique_ids": 274
   },
   "linkedin": {
-   "at": "2026-12-24T17:28:15.905296+00:00",
-   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "at": "2026-12-24T17:38:15.486746+00:00",
+   "error": "",
+   "fetched": 3,
+   "newest_posted": "2026-12-24",
+   "oldest_posted": "2026-12-23",
+   "sample_titles": [
+    "Software Engineering Intern",
+    "Frontend Engineer Intern",
+    "System Analyst Intern"
+   ],
+   "unique_ids": 3
   }
  }
 }
