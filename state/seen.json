@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798097139.0241976,
-  "linkedin": 1798096658.3892827
+  "kalibrr": 1798097258.8781815,
+  "linkedin": 1798097258.8781815
  },
  "last_run": {
-  "at": "2026-12-24T07:25:39.024172+00:00",
+  "at": "2026-12-24T07:27:38.878157+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -170,7 +171,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-24T07:25:39.024172+00:00",
+   "at": "2026-12-24T07:27:38.878157+00:00",
    "error": "",
    "fetched": 294,
    "newest_posted": "2026-12-24T04:59:33.649597+00:00",
@@ -182,22 +183,16 @@
     "Recruitment Intern",
     "Accounting Intern"
    ],
-   "unique_ids": 282
+   "unique_ids": 289
   },
   "linkedin": {
-   "at": "2026-12-24T07:17:38.389260+00:00",
-   "error": "",
-   "fetched": 10,
-   "newest_posted": "2026-12-24",
-   "oldest_posted": "2026-12-23",
-   "sample_titles": [
-    "Business Analysis Project Intern (GBS ID) - 2027 Start",
-    "Content Special Project Intern (TikTok Shop by Tokopedia) - 2027 Start",
-    "Impact Internship: Operations (Production)",
-    "SR&T Intern, Forensic & Financial Crime - ID",
-    "Sampoerna Internship Program - Operations Intern"
-   ],
-   "unique_ids": 10
+   "at": "2026-12-24T07:27:38.878157+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
