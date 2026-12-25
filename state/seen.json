@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798209433.4187272,
-  "linkedin": 1798208954.0687907
+  "kalibrr": 1798209553.4709394,
+  "linkedin": 1798209553.4709394
  },
  "last_run": {
-  "at": "2026-12-25T14:37:13.418710+00:00",
+  "at": "2026-12-25T14:39:13.470924+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 4,
+  "passed_filter": 6,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -172,7 +173,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-25T14:37:13.418710+00:00",
+   "at": "2026-12-25T14:39:13.470924+00:00",
    "error": "",
    "fetched": 293,
    "newest_posted": "2026-12-24T09:46:57.426259+00:00",
@@ -184,22 +185,19 @@
     "Recruitment Intern",
     "Accounting Intern"
    ],
-   "unique_ids": 288
+   "unique_ids": 289
   },
   "linkedin": {
-   "at": "2026-12-25T14:29:14.068773+00:00",
+   "at": "2026-12-25T14:39:13.470924+00:00",
    "error": "",
-   "fetched": 7,
+   "fetched": 2,
    "newest_posted": "2026-12-25",
-   "oldest_posted": "2026-12-24",
+   "oldest_posted": "2026-12-25",
    "sample_titles": [
-    "Quality Assurance Intern",
     "GoTo Financial - Data Scientist Intern - KYC",
-    "＜正社員／高松市＞社内SE（基幹システムの運用／社内IT教育マネジメント）募集!!年間休日123日＆土日祝休み◎",
-    "Product Management Intern",
-    "System Administrator 1-IT"
+    "Quality Assurance Intern"
    ],
-   "unique_ids": 7
+   "unique_ids": 2
   }
  }
 }
