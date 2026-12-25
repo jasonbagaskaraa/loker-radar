@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798241285.3245218,
-  "linkedin": 1798240805.3569117
+  "kalibrr": 1798241406.006615,
+  "linkedin": 1798241406.006615
  },
  "last_run": {
-  "at": "2026-12-25T23:28:05.324503+00:00",
+  "at": "2026-12-25T23:30:06.006595+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 4,
+  "passed_filter": 6,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -172,7 +173,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-25T23:28:05.324503+00:00",
+   "at": "2026-12-25T23:30:06.006595+00:00",
    "error": "",
    "fetched": 291,
    "newest_posted": "2026-12-24T09:46:57.426259+00:00",
@@ -184,22 +185,21 @@
     "Recruitment Intern",
     "Accounting Intern"
    ],
-   "unique_ids": 284
+   "unique_ids": 286
   },
   "linkedin": {
-   "at": "2026-12-25T23:20:05.356891+00:00",
+   "at": "2026-12-25T23:30:06.006595+00:00",
    "error": "",
-   "fetched": 6,
+   "fetched": 4,
    "newest_posted": "2026-12-25",
    "oldest_posted": "2026-12-25",
    "sample_titles": [
-    "Quality Assurance Intern",
     "GoTo Financial - Data Scientist Intern - KYC",
-    "Network Engineer Officer",
-    "Data Center Technician",
-    "Product Management Intern"
+    "Quality Assurance Intern",
+    "Front-End Developer",
+    "iOS Developer"
    ],
-   "unique_ids": 6
+   "unique_ids": 4
   }
  }
 }
