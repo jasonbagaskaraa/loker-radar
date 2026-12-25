@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798227450.3390198,
-  "linkedin": 1798226970.499995
+  "kalibrr": 1798227571.151558,
+  "linkedin": 1798227571.151558
  },
  "last_run": {
-  "at": "2026-12-25T19:37:30.339003+00:00",
+  "at": "2026-12-25T19:39:31.151542+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 4,
+  "passed_filter": 6,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -172,34 +173,31 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-25T19:37:30.339003+00:00",
+   "at": "2026-12-25T19:39:31.151542+00:00",
    "error": "",
    "fetched": 291,
    "newest_posted": "2026-12-24T09:46:57.426259+00:00",
    "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
    "sample_titles": [
-    "Purchasing Intern",
     "Finance Intern",
     "HR Intern",
+    "Purchasing Intern",
     "Recruitment Intern",
     "Accounting Intern"
    ],
-   "unique_ids": 286
+   "unique_ids": 284
   },
   "linkedin": {
-   "at": "2026-12-25T19:29:30.499976+00:00",
+   "at": "2026-12-25T19:39:31.151542+00:00",
    "error": "",
-   "fetched": 5,
+   "fetched": 2,
    "newest_posted": "2026-12-25",
    "oldest_posted": "2026-12-25",
    "sample_titles": [
-    "Quality Assurance Intern",
     "GoTo Financial - Data Scientist Intern - KYC",
-    "Data Center Technician",
-    "Product Management Intern",
-    "Internship Program"
+    "Quality Assurance Intern"
    ],
-   "unique_ids": 5
+   "unique_ids": 2
   }
  }
 }
