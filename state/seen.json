@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798191432.2480633,
-  "linkedin": 1798190952.6083245
+  "kalibrr": 1798191552.6176267,
+  "linkedin": 1798191552.6176267
  },
  "last_run": {
-  "at": "2026-12-25T09:37:12.248045+00:00",
+  "at": "2026-12-25T09:39:12.617608+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 4,
+  "passed_filter": 5,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -172,34 +173,31 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-25T09:37:12.248045+00:00",
+   "at": "2026-12-25T09:39:12.617608+00:00",
    "error": "",
    "fetched": 293,
    "newest_posted": "2026-12-24T09:46:57.426259+00:00",
    "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
    "sample_titles": [
-    "Purchasing Intern",
     "Finance Intern",
     "HR Intern",
+    "Purchasing Intern",
     "Recruitment Intern",
     "Accounting Intern"
    ],
-   "unique_ids": 285
+   "unique_ids": 281
   },
   "linkedin": {
-   "at": "2026-12-25T09:29:12.608306+00:00",
+   "at": "2026-12-25T09:39:12.617608+00:00",
    "error": "",
-   "fetched": 8,
+   "fetched": 2,
    "newest_posted": "2026-12-25",
    "oldest_posted": "2026-12-24",
    "sample_titles": [
     "System Analyst Intern",
-    "Quality Assurance Intern",
-    "＜正社員／高松市＞社内SE（基幹システムの運用／社内IT教育マネジメント）募集!!年間休日123日＆土日祝休み◎",
-    "Product Management Intern",
-    "Cybersecurity Junior Consultant"
+    "Quality Assurance Intern"
    ],
-   "unique_ids": 8
+   "unique_ids": 2
   }
  }
 }
