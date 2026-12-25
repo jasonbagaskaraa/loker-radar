@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798229851.0097396,
-  "linkedin": 1798229370.7527654
+  "kalibrr": 1798229970.8673966,
+  "linkedin": 1798229970.8673966
  },
  "last_run": {
-  "at": "2026-12-25T20:17:31.009722+00:00",
+  "at": "2026-12-25T20:19:30.867366+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -172,7 +173,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-25T20:17:31.009722+00:00",
+   "at": "2026-12-25T20:19:30.867366+00:00",
    "error": "",
    "fetched": 291,
    "newest_posted": "2026-12-24T09:46:57.426259+00:00",
@@ -184,20 +185,16 @@
     "Recruitment Intern",
     "Accounting Intern"
    ],
-   "unique_ids": 284
+   "unique_ids": 285
   },
   "linkedin": {
-   "at": "2026-12-25T20:09:30.752743+00:00",
-   "error": "",
-   "fetched": 3,
-   "newest_posted": "2026-12-25",
-   "oldest_posted": "2026-12-25",
-   "sample_titles": [
-    "GoTo Financial - Data Scientist Intern - KYC",
-    "Quality Assurance Intern",
-    "iOS Developer"
-   ],
-   "unique_ids": 3
+   "at": "2026-12-25T20:19:30.867366+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
