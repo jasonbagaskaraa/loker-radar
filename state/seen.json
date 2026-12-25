@@ -15,12 +15,13 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798166792.616545,
-  "linkedin": 1798166312.761332
+  "kalibrr": 1798166912.3569689,
+  "linkedin": 1798166912.3569689
  },
  "last_run": {
-  "at": "2026-12-25T02:46:32.616530+00:00",
+  "at": "2026-12-25T02:48:32.356953+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -170,7 +171,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-25T02:46:32.616530+00:00",
+   "at": "2026-12-25T02:48:32.356953+00:00",
    "error": "",
    "fetched": 293,
    "newest_posted": "2026-12-24T09:46:57.426259+00:00",
@@ -182,18 +183,22 @@
     "Recruitment Intern",
     "Accounting Intern"
    ],
-   "unique_ids": 289
+   "unique_ids": 272
   },
   "linkedin": {
-   "at": "2026-12-25T02:38:32.761308+00:00",
+   "at": "2026-12-25T02:48:32.356953+00:00",
    "error": "",
-   "fetched": 1,
+   "fetched": 10,
    "newest_posted": "2026-12-24",
    "oldest_posted": "2026-12-24",
    "sample_titles": [
-    "System Analyst Intern"
+    "Sampoerna Internship Program - Finance Intern",
+    "System Analyst Intern",
+    "Intern – RA/PV & Commercial",
+    "Commercial - L’Oréal Internship 2027",
+    "Business Development Intern (TikTok Local Services) - 2027 Start"
    ],
-   "unique_ids": 1
+   "unique_ids": 10
   }
  }
 }
