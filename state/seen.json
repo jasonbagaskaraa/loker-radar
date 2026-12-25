@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798187805.1394253,
-  "linkedin": 1798187326.026783
+  "kalibrr": 1798187925.6937096,
+  "linkedin": 1798187925.6937096
  },
  "last_run": {
-  "at": "2026-12-25T08:36:45.139414+00:00",
+  "at": "2026-12-25T08:38:45.693698+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
-  "matched_new": 0,
-  "passed_filter": 4,
+  "matched_new": 1,
+  "passed_filter": 5,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -103,6 +104,7 @@
   "LinkedIn:4504807249": "2026-12-21T13:33:54.446848+00:00",
   "LinkedIn:4504930207": "2026-12-23T20:37:00.194813+00:00",
   "LinkedIn:4504960240": "2026-12-24T02:17:20.680028+00:00",
+  "LinkedIn:4505240504": "2026-12-25T08:38:45.693698+00:00",
   "LinkedIn:4505619353": "2026-12-23T05:05:56.069052+00:00",
   "LinkedIn:4506106002": "2026-12-23T18:57:00.478464+00:00",
   "x:ai administrative intern paid internship|hithink technology indonesia": "2026-12-16T07:59:23.220535+00:00",
@@ -150,6 +152,7 @@
   "x:performance data management internship|bank digital bca bca digital": "2026-12-11T20:44:27.290410+00:00",
   "x:product intern user research data|tuntun sekuritas indonesia": "2026-12-11T08:43:55.264567+00:00",
   "x:quality assurance internship|wahana meditek indonesia": "2026-12-17T04:20:02.476368+00:00",
+  "x:quality assurance intern|dealls jobs mentoring": "2026-12-25T08:38:45.693698+00:00",
   "x:quality assurance qa intern tribun network|kompas gramedia": "2026-12-22T10:34:41.497697+00:00",
   "x:sampoerna internship program data insights analytics intern|hm sampoerna": "2026-12-19T09:42:57.289661+00:00",
   "x:sampoerna internship program information technology intern software development|hm sampoerna": "2026-12-21T17:23:54.671169+00:00",
@@ -170,7 +173,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-25T08:36:45.139414+00:00",
+   "at": "2026-12-25T08:38:45.693698+00:00",
    "error": "",
    "fetched": 293,
    "newest_posted": "2026-12-24T09:46:57.426259+00:00",
@@ -182,22 +185,19 @@
     "Recruitment Intern",
     "Accounting Intern"
    ],
-   "unique_ids": 285
+   "unique_ids": 284
   },
   "linkedin": {
-   "at": "2026-12-25T08:28:46.026773+00:00",
+   "at": "2026-12-25T08:38:45.693698+00:00",
    "error": "",
-   "fetched": 6,
-   "newest_posted": "2026-12-24",
+   "fetched": 2,
+   "newest_posted": "2026-12-25",
    "oldest_posted": "2026-12-24",
    "sample_titles": [
     "System Analyst Intern",
-    "＜正社員／高松市＞社内SE（基幹システムの運用／社内IT教育マネジメント）募集!!年間休日123日＆土日祝休み◎",
-    "Technical Support Engineer",
-    "Cybersecurity Junior Consultant",
-    "System Administrator 1-IT"
+    "Quality Assurance Intern"
    ],
-   "unique_ids": 6
+   "unique_ids": 2
   }
  }
 }
