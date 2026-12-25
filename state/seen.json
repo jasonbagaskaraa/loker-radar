@@ -9,22 +9,23 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 3,
+   "fails": 0,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798206433.946811,
-  "linkedin": 1798205953.7995646
+  "kalibrr": 1798206553.2571204,
+  "linkedin": 1798206553.2571204
  },
  "last_run": {
-  "at": "2026-12-25T13:47:13.946792+00:00",
+  "at": "2026-12-25T13:49:13.257104+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 4,
+  "passed_filter": 5,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -172,28 +173,34 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-25T13:47:13.946792+00:00",
+   "at": "2026-12-25T13:49:13.257104+00:00",
    "error": "",
    "fetched": 293,
    "newest_posted": "2026-12-24T09:46:57.426259+00:00",
    "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
    "sample_titles": [
+    "Purchasing Intern",
     "Finance Intern",
     "HR Intern",
-    "Purchasing Intern",
     "Recruitment Intern",
     "Accounting Intern"
    ],
    "unique_ids": 288
   },
   "linkedin": {
-   "at": "2026-12-25T13:39:13.799551+00:00",
-   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "at": "2026-12-25T13:49:13.257104+00:00",
+   "error": "",
+   "fetched": 5,
+   "newest_posted": "2026-12-25",
+   "oldest_posted": "2026-12-24",
+   "sample_titles": [
+    "GoTo Financial - Data Scientist Intern - KYC",
+    "Business Development Intern (TikTok Local Services) - 2027 Start",
+    "Application Lab Intern",
+    "Associate Data Analyst (New Graduate, Thai Speaking) (Marketing Analytics, Bangkok Based)",
+    "CRM Stockbit"
+   ],
+   "unique_ids": 5
   }
  }
 }
