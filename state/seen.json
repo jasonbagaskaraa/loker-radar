@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798241885.396617,
-  "linkedin": 1798241406.006615
+  "kalibrr": 1798242005.4918008,
+  "linkedin": 1798242005.4918008
  },
  "last_run": {
-  "at": "2026-12-25T23:38:05.396597+00:00",
+  "at": "2026-12-25T23:40:05.491783+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 4,
+  "passed_filter": 5,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -172,33 +173,31 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-25T23:38:05.396597+00:00",
+   "at": "2026-12-25T23:40:05.491783+00:00",
    "error": "",
    "fetched": 291,
    "newest_posted": "2026-12-24T09:46:57.426259+00:00",
    "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
    "sample_titles": [
-    "Purchasing Intern",
     "Finance Intern",
     "HR Intern",
+    "Purchasing Intern",
     "Recruitment Intern",
     "Accounting Intern"
    ],
-   "unique_ids": 284
+   "unique_ids": 286
   },
   "linkedin": {
-   "at": "2026-12-25T23:30:06.006595+00:00",
+   "at": "2026-12-25T23:40:05.491783+00:00",
    "error": "",
-   "fetched": 4,
+   "fetched": 2,
    "newest_posted": "2026-12-25",
    "oldest_posted": "2026-12-25",
    "sample_titles": [
     "GoTo Financial - Data Scientist Intern - KYC",
-    "Quality Assurance Intern",
-    "Front-End Developer",
-    "iOS Developer"
+    "Application Lab Intern"
    ],
-   "unique_ids": 4
+   "unique_ids": 2
   }
  }
 }
