@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798208833.326393,
-  "linkedin": 1798208353.4239285
+  "kalibrr": 1798208954.0687907,
+  "linkedin": 1798208954.0687907
  },
  "last_run": {
-  "at": "2026-12-25T14:27:13.326373+00:00",
+  "at": "2026-12-25T14:29:14.068773+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 4,
+  "passed_filter": 6,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -172,7 +173,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-25T14:27:13.326373+00:00",
+   "at": "2026-12-25T14:29:14.068773+00:00",
    "error": "",
    "fetched": 293,
    "newest_posted": "2026-12-24T09:46:57.426259+00:00",
@@ -187,19 +188,19 @@
    "unique_ids": 288
   },
   "linkedin": {
-   "at": "2026-12-25T14:19:13.423913+00:00",
+   "at": "2026-12-25T14:29:14.068773+00:00",
    "error": "",
-   "fetched": 5,
+   "fetched": 7,
    "newest_posted": "2026-12-25",
    "oldest_posted": "2026-12-24",
    "sample_titles": [
+    "Quality Assurance Intern",
     "GoTo Financial - Data Scientist Intern - KYC",
-    "Business Development Intern (TikTok Local Services) - 2027 Start",
-    "Application Lab Intern",
-    "Associate Data Analyst (New Graduate, Thai Speaking) (Marketing Analytics, Bangkok Based)",
-    "CRM Stockbit"
+    "＜正社員／高松市＞社内SE（基幹システムの運用／社内IT教育マネジメント）募集!!年間休日123日＆土日祝休み◎",
+    "Product Management Intern",
+    "System Administrator 1-IT"
    ],
-   "unique_ids": 5
+   "unique_ids": 7
   }
  }
 }
