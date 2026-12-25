@@ -9,22 +9,23 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 1,
+   "fails": 0,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798230450.672599,
-  "linkedin": 1798229970.8673966
+  "kalibrr": 1798230570.6308599,
+  "linkedin": 1798230570.6308599
  },
  "last_run": {
-  "at": "2026-12-25T20:27:30.672583+00:00",
+  "at": "2026-12-25T20:29:30.630845+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 4,
+  "passed_filter": 6,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -172,7 +173,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-25T20:27:30.672583+00:00",
+   "at": "2026-12-25T20:29:30.630845+00:00",
    "error": "",
    "fetched": 291,
    "newest_posted": "2026-12-24T09:46:57.426259+00:00",
@@ -184,16 +185,22 @@
     "Recruitment Intern",
     "Accounting Intern"
    ],
-   "unique_ids": 285
+   "unique_ids": 287
   },
   "linkedin": {
-   "at": "2026-12-25T20:19:30.867366+00:00",
-   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "at": "2026-12-25T20:29:30.630845+00:00",
+   "error": "",
+   "fetched": 6,
+   "newest_posted": "2026-12-25",
+   "oldest_posted": "2026-12-25",
+   "sample_titles": [
+    "Quality Assurance Intern",
+    "GoTo Financial - Data Scientist Intern - KYC",
+    "Network Engineer Officer",
+    "Data Center Technician",
+    "Product Management Intern"
+   ],
+   "unique_ids": 6
   }
  }
 }
