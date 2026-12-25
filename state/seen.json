@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798223251.140198,
-  "linkedin": 1798222770.2813687
+  "kalibrr": 1798223370.9344008,
+  "linkedin": 1798223370.9344008
  },
  "last_run": {
-  "at": "2026-12-25T18:27:31.140182+00:00",
+  "at": "2026-12-25T18:29:30.934367+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -172,7 +173,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-25T18:27:31.140182+00:00",
+   "at": "2026-12-25T18:29:30.934367+00:00",
    "error": "",
    "fetched": 291,
    "newest_posted": "2026-12-24T09:46:57.426259+00:00",
@@ -187,17 +188,13 @@
    "unique_ids": 287
   },
   "linkedin": {
-   "at": "2026-12-25T18:19:30.281351+00:00",
-   "error": "",
-   "fetched": 3,
-   "newest_posted": "2026-12-25",
-   "oldest_posted": "2026-12-24",
-   "sample_titles": [
-    "GoTo Financial - Data Scientist Intern - KYC",
-    "Application Lab Intern",
-    "Associate Data Analyst (New Graduate, Thai Speaking) (Marketing Analytics, Bangkok Based)"
-   ],
-   "unique_ids": 3
+   "at": "2026-12-25T18:29:30.934367+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
