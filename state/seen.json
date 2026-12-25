@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798233484.4206476,
-  "linkedin": 1798233005.0266836
+  "kalibrr": 1798233604.2919636,
+  "linkedin": 1798233604.2919636
  },
  "last_run": {
-  "at": "2026-12-25T21:18:04.420630+00:00",
+  "at": "2026-12-25T21:20:04.291945+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 4,
+  "passed_filter": 6,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -172,7 +173,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-25T21:18:04.420630+00:00",
+   "at": "2026-12-25T21:20:04.291945+00:00",
    "error": "",
    "fetched": 291,
    "newest_posted": "2026-12-24T09:46:57.426259+00:00",
@@ -184,19 +185,22 @@
     "Recruitment Intern",
     "Accounting Intern"
    ],
-   "unique_ids": 285
+   "unique_ids": 286
   },
   "linkedin": {
-   "at": "2026-12-25T21:10:05.026660+00:00",
+   "at": "2026-12-25T21:20:04.291945+00:00",
    "error": "",
-   "fetched": 2,
+   "fetched": 6,
    "newest_posted": "2026-12-25",
    "oldest_posted": "2026-12-25",
    "sample_titles": [
+    "Quality Assurance Intern",
     "GoTo Financial - Data Scientist Intern - KYC",
-    "Application Lab Intern"
+    "Network Engineer Officer",
+    "Data Center Technician",
+    "Product Management Intern"
    ],
-   "unique_ids": 2
+   "unique_ids": 6
   }
  }
 }
