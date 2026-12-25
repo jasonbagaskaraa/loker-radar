@@ -15,12 +15,13 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798172805.7434497,
-  "linkedin": 1798172325.2690947
+  "kalibrr": 1798172925.724792,
+  "linkedin": 1798172925.724792
  },
  "last_run": {
-  "at": "2026-12-25T04:26:45.743437+00:00",
+  "at": "2026-12-25T04:28:45.724781+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -170,7 +171,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-25T04:26:45.743437+00:00",
+   "at": "2026-12-25T04:28:45.724781+00:00",
    "error": "",
    "fetched": 293,
    "newest_posted": "2026-12-24T09:46:57.426259+00:00",
@@ -182,22 +183,22 @@
     "Recruitment Intern",
     "Accounting Intern"
    ],
-   "unique_ids": 288
+   "unique_ids": 289
   },
   "linkedin": {
-   "at": "2026-12-25T04:18:45.269083+00:00",
+   "at": "2026-12-25T04:28:45.724781+00:00",
    "error": "",
-   "fetched": 10,
+   "fetched": 6,
    "newest_posted": "2026-12-24",
    "oldest_posted": "2026-12-24",
    "sample_titles": [
-    "Sampoerna Internship Program - Finance Intern",
     "System Analyst Intern",
-    "Intern – RA/PV & Commercial",
-    "Commercial - L’Oréal Internship 2027",
-    "Business Development Intern (TikTok Local Services) - 2027 Start"
+    "＜正社員／高松市＞社内SE（基幹システムの運用／社内IT教育マネジメント）募集!!年間休日123日＆土日祝休み◎",
+    "Technical Support Engineer",
+    "Cybersecurity Junior Consultant",
+    "System Administrator 1-IT"
    ],
-   "unique_ids": 10
+   "unique_ids": 6
   }
  }
 }
