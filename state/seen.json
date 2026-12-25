@@ -5,7 +5,7 @@
    "warned": false
   },
   "kalibrr": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   },
   "linkedin": {
@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798198633.7560582,
-  "linkedin": 1798198153.1950853
+  "kalibrr": 1798198753.4695103,
+  "linkedin": 1798198753.4695103
  },
  "last_run": {
-  "at": "2026-12-25T11:37:13.756042+00:00",
+  "at": "2026-12-25T11:39:13.469496+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 4,
+  "passed_filter": 2,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -172,34 +173,25 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-25T11:37:13.756042+00:00",
-   "error": "",
-   "fetched": 293,
-   "newest_posted": "2026-12-24T09:46:57.426259+00:00",
-   "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
-   "sample_titles": [
-    "Finance Intern",
-    "HR Intern",
-    "Purchasing Intern",
-    "Recruitment Intern",
-    "Accounting Intern"
-   ],
-   "unique_ids": 288
+   "at": "2026-12-25T11:39:13.469496+00:00",
+   "error": "HTTP 521 dari https://www.kalibrr.com/kjs/job_board/search?limit=50&offset=0&text=intern&count",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   },
   "linkedin": {
-   "at": "2026-12-25T11:29:13.195068+00:00",
+   "at": "2026-12-25T11:39:13.469496+00:00",
    "error": "",
-   "fetched": 8,
+   "fetched": 2,
    "newest_posted": "2026-12-25",
-   "oldest_posted": "2026-12-24",
+   "oldest_posted": "2026-12-25",
    "sample_titles": [
-    "Quality Assurance Intern",
     "GoTo Financial - Data Scientist Intern - KYC",
-    "＜正社員／高松市＞社内SE（基幹システムの運用／社内IT教育マネジメント）募集!!年間休日123日＆土日祝休み◎",
-    "Product Management Intern",
-    "Cybersecurity Junior Consultant"
+    "Quality Assurance Intern"
    ],
-   "unique_ids": 8
+   "unique_ids": 2
   }
  }
 }
