@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 1,
+   "fails": 0,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798165592.416242,
-  "linkedin": 1798165112.8393118
+  "kalibrr": 1798165712.3329785,
+  "linkedin": 1798165712.3329785
  },
  "last_run": {
-  "at": "2026-12-25T02:26:32.416225+00:00",
+  "at": "2026-12-25T02:28:32.332961+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -170,28 +171,34 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-25T02:26:32.416225+00:00",
+   "at": "2026-12-25T02:28:32.332961+00:00",
    "error": "",
    "fetched": 293,
    "newest_posted": "2026-12-24T09:46:57.426259+00:00",
    "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
    "sample_titles": [
-    "Purchasing Intern",
     "Finance Intern",
     "HR Intern",
+    "Purchasing Intern",
     "Recruitment Intern",
     "Accounting Intern"
    ],
    "unique_ids": 289
   },
   "linkedin": {
-   "at": "2026-12-25T02:18:32.839293+00:00",
-   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "at": "2026-12-25T02:28:32.332961+00:00",
+   "error": "",
+   "fetched": 6,
+   "newest_posted": "2026-12-24",
+   "oldest_posted": "2026-12-24",
+   "sample_titles": [
+    "System Analyst Intern",
+    "＜正社員／高松市＞社内SE（基幹システムの運用／社内IT教育マネジメント）募集!!年間休日123日＆土日祝休み◎",
+    "Technical Support Engineer",
+    "Cybersecurity Junior Consultant",
+    "System Administrator 1-IT"
+   ],
+   "unique_ids": 6
   }
  }
 }
