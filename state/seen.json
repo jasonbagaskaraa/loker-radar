@@ -15,12 +15,13 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798186005.5663185,
-  "linkedin": 1798185525.5688598
+  "kalibrr": 1798186125.8985887,
+  "linkedin": 1798186125.8985887
  },
  "last_run": {
-  "at": "2026-12-25T08:06:45.566298+00:00",
+  "at": "2026-12-25T08:08:45.898577+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -170,7 +171,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-25T08:06:45.566298+00:00",
+   "at": "2026-12-25T08:08:45.898577+00:00",
    "error": "",
    "fetched": 293,
    "newest_posted": "2026-12-24T09:46:57.426259+00:00",
@@ -182,22 +183,18 @@
     "Recruitment Intern",
     "Accounting Intern"
    ],
-   "unique_ids": 286
+   "unique_ids": 288
   },
   "linkedin": {
-   "at": "2026-12-25T07:58:45.568847+00:00",
+   "at": "2026-12-25T08:08:45.898577+00:00",
    "error": "",
-   "fetched": 6,
+   "fetched": 1,
    "newest_posted": "2026-12-24",
    "oldest_posted": "2026-12-24",
    "sample_titles": [
-    "System Analyst Intern",
-    "＜正社員／高松市＞社内SE（基幹システムの運用／社内IT教育マネジメント）募集!!年間休日123日＆土日祝休み◎",
-    "Technical Support Engineer",
-    "Cybersecurity Junior Consultant",
-    "System Administrator 1-IT"
+    "System Analyst Intern"
    ],
-   "unique_ids": 6
+   "unique_ids": 1
   }
  }
 }
