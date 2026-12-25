@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798202233.9675255,
-  "linkedin": 1798201753.6000962
+  "kalibrr": 1798202353.9059892,
+  "linkedin": 1798202353.9059892
  },
  "last_run": {
-  "at": "2026-12-25T12:37:13.967510+00:00",
+  "at": "2026-12-25T12:39:13.905969+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -172,34 +173,28 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-25T12:37:13.967510+00:00",
+   "at": "2026-12-25T12:39:13.905969+00:00",
    "error": "",
    "fetched": 293,
    "newest_posted": "2026-12-24T09:46:57.426259+00:00",
    "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
    "sample_titles": [
-    "Purchasing Intern",
     "Finance Intern",
     "HR Intern",
+    "Purchasing Intern",
     "Recruitment Intern",
     "Accounting Intern"
    ],
-   "unique_ids": 288
+   "unique_ids": 289
   },
   "linkedin": {
-   "at": "2026-12-25T12:29:13.600081+00:00",
-   "error": "",
-   "fetched": 8,
-   "newest_posted": "2026-12-25",
-   "oldest_posted": "2026-12-24",
-   "sample_titles": [
-    "Quality Assurance Intern",
-    "GoTo Financial - Data Scientist Intern - KYC",
-    "＜正社員／高松市＞社内SE（基幹システムの運用／社内IT教育マネジメント）募集!!年間休日123日＆土日祝休み◎",
-    "Product Management Intern",
-    "Cybersecurity Junior Consultant"
-   ],
-   "unique_ids": 8
+   "at": "2026-12-25T12:39:13.905969+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
