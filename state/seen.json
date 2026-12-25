@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798217851.1798232,
-  "linkedin": 1798217370.6196208
+  "kalibrr": 1798217970.517177,
+  "linkedin": 1798217970.517177
  },
  "last_run": {
-  "at": "2026-12-25T16:57:31.179806+00:00",
+  "at": "2026-12-25T16:59:30.517161+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 4,
+  "passed_filter": 6,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -172,7 +173,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-25T16:57:31.179806+00:00",
+   "at": "2026-12-25T16:59:30.517161+00:00",
    "error": "",
    "fetched": 293,
    "newest_posted": "2026-12-24T09:46:57.426259+00:00",
@@ -187,18 +188,19 @@
    "unique_ids": 288
   },
   "linkedin": {
-   "at": "2026-12-25T16:49:30.619605+00:00",
+   "at": "2026-12-25T16:59:30.517161+00:00",
    "error": "",
-   "fetched": 4,
+   "fetched": 7,
    "newest_posted": "2026-12-25",
    "oldest_posted": "2026-12-24",
    "sample_titles": [
+    "Quality Assurance Intern",
     "GoTo Financial - Data Scientist Intern - KYC",
-    "Business Development Intern (TikTok Local Services) - 2027 Start",
-    "Application Lab Intern",
-    "Associate Data Analyst (New Graduate, Thai Speaking) (Marketing Analytics, Bangkok Based)"
+    "Data Center Technician",
+    "Product Management Intern",
+    "Customer Service Officer"
    ],
-   "unique_ids": 4
+   "unique_ids": 7
   }
  }
 }
