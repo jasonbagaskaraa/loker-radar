@@ -15,12 +15,13 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798306147.2183568,
-  "linkedin": 1798305667.9540403
+  "kalibrr": 1798306267.3990295,
+  "linkedin": 1798306267.3990295
  },
  "last_run": {
-  "at": "2026-12-26T17:29:07.218338+00:00",
+  "at": "2026-12-26T17:31:07.399012+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -172,7 +173,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-26T17:29:07.218338+00:00",
+   "at": "2026-12-26T17:31:07.399012+00:00",
    "error": "",
    "fetched": 288,
    "newest_posted": "2026-12-24T09:46:57.426259+00:00",
@@ -184,18 +185,16 @@
     "Recruitment Intern",
     "Accounting Intern"
    ],
-   "unique_ids": 243
+   "unique_ids": 263
   },
   "linkedin": {
-   "at": "2026-12-26T17:21:07.954018+00:00",
+   "at": "2026-12-26T17:31:07.399012+00:00",
    "error": "",
-   "fetched": 1,
-   "newest_posted": "2026-12-26",
-   "oldest_posted": "2026-12-26",
-   "sample_titles": [
-    "Technology Risk - Associate"
-   ],
-   "unique_ids": 1
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
