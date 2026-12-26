@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798282126.5698192,
-  "linkedin": 1798281646.7778823
+  "kalibrr": 1798282246.6200123,
+  "linkedin": 1798282246.6200123
  },
  "last_run": {
-  "at": "2026-12-26T10:48:46.569801+00:00",
+  "at": "2026-12-26T10:50:46.619996+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 4,
+  "passed_filter": 5,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -172,32 +173,31 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-26T10:48:46.569801+00:00",
+   "at": "2026-12-26T10:50:46.619996+00:00",
    "error": "",
    "fetched": 291,
    "newest_posted": "2026-12-24T09:46:57.426259+00:00",
    "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
    "sample_titles": [
+    "Purchasing Intern",
     "Finance Intern",
     "HR Intern",
-    "Purchasing Intern",
     "Recruitment Intern",
     "Accounting Intern"
    ],
-   "unique_ids": 281
+   "unique_ids": 287
   },
   "linkedin": {
-   "at": "2026-12-26T10:40:46.777864+00:00",
+   "at": "2026-12-26T10:50:46.619996+00:00",
    "error": "",
-   "fetched": 3,
-   "newest_posted": "2026-12-26",
+   "fetched": 2,
+   "newest_posted": "2026-12-25",
    "oldest_posted": "2026-12-25",
    "sample_titles": [
     "GoTo Financial - Data Scientist Intern - KYC",
-    "Junior Data Scientist",
-    "Application Lab Intern"
+    "Data Center Technician"
    ],
-   "unique_ids": 3
+   "unique_ids": 2
   }
  }
 }
