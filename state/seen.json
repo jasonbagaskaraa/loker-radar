@@ -15,12 +15,13 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798286927.3396401,
-  "linkedin": 1798286448.1157622
+  "kalibrr": 1798287048.0145907,
+  "linkedin": 1798287048.0145907
  },
  "last_run": {
-  "at": "2026-12-26T12:08:47.339620+00:00",
+  "at": "2026-12-26T12:10:48.014571+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -172,30 +173,31 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-26T12:08:47.339620+00:00",
+   "at": "2026-12-26T12:10:48.014571+00:00",
    "error": "",
    "fetched": 291,
    "newest_posted": "2026-12-24T09:46:57.426259+00:00",
    "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
    "sample_titles": [
-    "Purchasing Intern",
     "Finance Intern",
     "HR Intern",
+    "Purchasing Intern",
     "Recruitment Intern",
     "Accounting Intern"
    ],
-   "unique_ids": 284
+   "unique_ids": 287
   },
   "linkedin": {
-   "at": "2026-12-26T12:00:48.115742+00:00",
+   "at": "2026-12-26T12:10:48.014571+00:00",
    "error": "",
-   "fetched": 1,
-   "newest_posted": "2026-12-25",
-   "oldest_posted": "2026-12-25",
+   "fetched": 2,
+   "newest_posted": "2026-12-26",
+   "oldest_posted": "2026-12-26",
    "sample_titles": [
-    "Front-End Developer"
+    "Junior Data Scientist",
+    "Treasury Internship"
    ],
-   "unique_ids": 1
+   "unique_ids": 2
   }
  }
 }
