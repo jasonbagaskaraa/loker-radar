@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798296544.7093472,
-  "linkedin": 1798296064.4018714
+  "kalibrr": 1798296664.9282737,
+  "linkedin": 1798296664.9282737
  },
  "last_run": {
-  "at": "2026-12-26T14:49:04.709333+00:00",
+  "at": "2026-12-26T14:51:04.928259+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -172,7 +173,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-26T14:49:04.709333+00:00",
+   "at": "2026-12-26T14:51:04.928259+00:00",
    "error": "",
    "fetched": 291,
    "newest_posted": "2026-12-24T09:46:57.426259+00:00",
@@ -187,16 +188,13 @@
    "unique_ids": 287
   },
   "linkedin": {
-   "at": "2026-12-26T14:41:04.401851+00:00",
-   "error": "",
-   "fetched": 2,
-   "newest_posted": "2026-12-26",
-   "oldest_posted": "2026-12-26",
-   "sample_titles": [
-    "Junior Data Scientist",
-    "Treasury Internship"
-   ],
-   "unique_ids": 2
+   "at": "2026-12-26T14:51:04.928259+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
