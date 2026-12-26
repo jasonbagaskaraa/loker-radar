@@ -15,12 +15,13 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798303147.4064384,
-  "linkedin": 1798302667.6741228
+  "kalibrr": 1798303268.0477912,
+  "linkedin": 1798303268.0477912
  },
  "last_run": {
-  "at": "2026-12-26T16:39:07.406417+00:00",
+  "at": "2026-12-26T16:41:08.047767+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -172,7 +173,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-26T16:39:07.406417+00:00",
+   "at": "2026-12-26T16:41:08.047767+00:00",
    "error": "",
    "fetched": 291,
    "newest_posted": "2026-12-24T09:46:57.426259+00:00",
@@ -184,16 +185,19 @@
     "Recruitment Intern",
     "Accounting Intern"
    ],
-   "unique_ids": 266
+   "unique_ids": 267
   },
   "linkedin": {
-   "at": "2026-12-26T16:31:07.674102+00:00",
+   "at": "2026-12-26T16:41:08.047767+00:00",
    "error": "",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "fetched": 2,
+   "newest_posted": "2026-12-26",
+   "oldest_posted": "2026-12-26",
+   "sample_titles": [
+    "Junior Data Scientist",
+    "Treasury Internship"
+   ],
+   "unique_ids": 2
   }
  }
 }
