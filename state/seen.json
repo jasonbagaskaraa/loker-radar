@@ -9,22 +9,23 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 1,
+   "fails": 0,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798281526.4660656,
-  "linkedin": 1798281046.8203938
+  "kalibrr": 1798281646.7778823,
+  "linkedin": 1798281646.7778823
  },
  "last_run": {
-  "at": "2026-12-26T10:38:46.466049+00:00",
+  "at": "2026-12-26T10:40:46.777864+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 4,
+  "passed_filter": 5,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -172,28 +173,32 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-26T10:38:46.466049+00:00",
+   "at": "2026-12-26T10:40:46.777864+00:00",
    "error": "",
    "fetched": 291,
    "newest_posted": "2026-12-24T09:46:57.426259+00:00",
    "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
    "sample_titles": [
-    "Purchasing Intern",
     "Finance Intern",
     "HR Intern",
+    "Purchasing Intern",
     "Recruitment Intern",
     "Accounting Intern"
    ],
-   "unique_ids": 285
+   "unique_ids": 286
   },
   "linkedin": {
-   "at": "2026-12-26T10:30:46.820375+00:00",
-   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "at": "2026-12-26T10:40:46.777864+00:00",
+   "error": "",
+   "fetched": 3,
+   "newest_posted": "2026-12-26",
+   "oldest_posted": "2026-12-25",
+   "sample_titles": [
+    "GoTo Financial - Data Scientist Intern - KYC",
+    "Junior Data Scientist",
+    "Application Lab Intern"
+   ],
+   "unique_ids": 3
   }
  }
 }
