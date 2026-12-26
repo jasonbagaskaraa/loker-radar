@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 1,
+   "fails": 2,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798278526.5147045,
-  "linkedin": 1798278046.8809648
+  "kalibrr": 1798278646.870912,
+  "linkedin": 1798278646.870912
  },
  "last_run": {
-  "at": "2026-12-26T09:48:46.514686+00:00",
+  "at": "2026-12-26T09:50:46.870894+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -172,22 +173,22 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-26T09:48:46.514686+00:00",
+   "at": "2026-12-26T09:50:46.870894+00:00",
    "error": "",
    "fetched": 291,
    "newest_posted": "2026-12-24T09:46:57.426259+00:00",
    "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
    "sample_titles": [
-    "Purchasing Intern",
     "Finance Intern",
     "HR Intern",
+    "Purchasing Intern",
     "Recruitment Intern",
     "Accounting Intern"
    ],
    "unique_ids": 286
   },
   "linkedin": {
-   "at": "2026-12-26T09:40:46.880946+00:00",
+   "at": "2026-12-26T09:50:46.870894+00:00",
    "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
    "fetched": 0,
    "newest_posted": "",
