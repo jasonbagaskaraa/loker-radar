@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798319971.6083748,
-  "linkedin": 1798319491.2827737
+  "kalibrr": 1798320091.880328,
+  "linkedin": 1798320091.880328
  },
  "last_run": {
-  "at": "2026-12-26T21:19:31.608357+00:00",
+  "at": "2026-12-26T21:21:31.880311+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -172,11 +173,11 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-26T21:19:31.608357+00:00",
+   "at": "2026-12-26T21:21:31.880311+00:00",
    "error": "",
    "fetched": 288,
    "newest_posted": "2026-12-24T09:46:57.426259+00:00",
-   "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
+   "oldest_posted": "2026-02-20T02:33:25.418814+00:00",
    "sample_titles": [
     "Finance Intern",
     "Purchasing Intern",
@@ -184,19 +185,16 @@
     "Recruitment Intern",
     "Accounting Intern"
    ],
-   "unique_ids": 284
+   "unique_ids": 245
   },
   "linkedin": {
-   "at": "2026-12-26T21:11:31.282758+00:00",
-   "error": "",
-   "fetched": 2,
-   "newest_posted": "2026-12-26",
-   "oldest_posted": "2026-12-26",
-   "sample_titles": [
-    "Junior Data Scientist",
-    "Treasury Internship"
-   ],
-   "unique_ids": 2
+   "at": "2026-12-26T21:21:31.880311+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
