@@ -15,12 +15,13 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798307347.942404,
-  "linkedin": 1798306868.0943737
+  "kalibrr": 1798307468.0291736,
+  "linkedin": 1798307468.0291736
  },
  "last_run": {
-  "at": "2026-12-26T17:49:07.942380+00:00",
+  "at": "2026-12-26T17:51:08.029149+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -172,31 +173,30 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-26T17:49:07.942380+00:00",
+   "at": "2026-12-26T17:51:08.029149+00:00",
    "error": "",
    "fetched": 288,
    "newest_posted": "2026-12-24T09:46:57.426259+00:00",
    "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
    "sample_titles": [
+    "Purchasing Intern",
     "Finance Intern",
     "HR Intern",
-    "Purchasing Intern",
     "Recruitment Intern",
     "Accounting Intern"
    ],
-   "unique_ids": 284
+   "unique_ids": 264
   },
   "linkedin": {
-   "at": "2026-12-26T17:41:08.094354+00:00",
+   "at": "2026-12-26T17:51:08.029149+00:00",
    "error": "",
-   "fetched": 2,
+   "fetched": 1,
    "newest_posted": "2026-12-26",
    "oldest_posted": "2026-12-26",
    "sample_titles": [
-    "Junior Data Scientist",
-    "Treasury Internship"
+    "Technology Risk - Associate"
    ],
-   "unique_ids": 2
+   "unique_ids": 1
   }
  }
 }
