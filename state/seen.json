@@ -15,12 +15,13 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798316971.864922,
-  "linkedin": 1798316491.3549278
+  "kalibrr": 1798317091.1850903,
+  "linkedin": 1798317091.1850903
  },
  "last_run": {
-  "at": "2026-12-26T20:29:31.864906+00:00",
+  "at": "2026-12-26T20:31:31.185076+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -172,30 +173,28 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-26T20:29:31.864906+00:00",
+   "at": "2026-12-26T20:31:31.185076+00:00",
    "error": "",
    "fetched": 288,
    "newest_posted": "2026-12-24T09:46:57.426259+00:00",
    "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
    "sample_titles": [
-    "Finance Intern",
     "Purchasing Intern",
+    "Finance Intern",
     "HR Intern",
     "Recruitment Intern",
     "Accounting Intern"
    ],
-   "unique_ids": 264
+   "unique_ids": 284
   },
   "linkedin": {
-   "at": "2026-12-26T20:21:31.354912+00:00",
+   "at": "2026-12-26T20:31:31.185076+00:00",
    "error": "",
-   "fetched": 1,
-   "newest_posted": "2026-12-26",
-   "oldest_posted": "2026-12-26",
-   "sample_titles": [
-    "Technology Risk - Associate"
-   ],
-   "unique_ids": 1
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
