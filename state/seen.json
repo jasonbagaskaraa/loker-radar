@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798273726.7651587,
-  "linkedin": 1798273227.002593
+  "kalibrr": 1798273847.1481547,
+  "linkedin": 1798273847.1481547
  },
  "last_run": {
-  "at": "2026-12-26T08:28:46.765137+00:00",
+  "at": "2026-12-26T08:30:47.148136+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 4,
+  "passed_filter": 5,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -172,7 +173,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-26T08:28:46.765137+00:00",
+   "at": "2026-12-26T08:30:47.148136+00:00",
    "error": "",
    "fetched": 291,
    "newest_posted": "2026-12-24T09:46:57.426259+00:00",
@@ -187,14 +188,14 @@
    "unique_ids": 284
   },
   "linkedin": {
-   "at": "2026-12-26T08:20:27.002571+00:00",
+   "at": "2026-12-26T08:30:47.148136+00:00",
    "error": "",
    "fetched": 2,
    "newest_posted": "2026-12-25",
    "oldest_posted": "2026-12-25",
    "sample_titles": [
     "GoTo Financial - Data Scientist Intern - KYC",
-    "Data Center Technician"
+    "Front-End Developer"
    ],
    "unique_ids": 2
   }
