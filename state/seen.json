@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 1,
+   "fails": 0,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798289927.2597299,
-  "linkedin": 1798289447.7862709
+  "kalibrr": 1798290048.1761937,
+  "linkedin": 1798290048.1761937
  },
  "last_run": {
-  "at": "2026-12-26T12:58:47.259712+00:00",
+  "at": "2026-12-26T13:00:48.176174+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -172,28 +173,30 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-26T12:58:47.259712+00:00",
+   "at": "2026-12-26T13:00:48.176174+00:00",
    "error": "",
    "fetched": 291,
    "newest_posted": "2026-12-24T09:46:57.426259+00:00",
    "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
    "sample_titles": [
+    "Purchasing Intern",
     "Finance Intern",
     "HR Intern",
-    "Purchasing Intern",
     "Recruitment Intern",
     "Accounting Intern"
    ],
-   "unique_ids": 279
+   "unique_ids": 286
   },
   "linkedin": {
-   "at": "2026-12-26T12:50:47.786253+00:00",
-   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "at": "2026-12-26T13:00:48.176174+00:00",
+   "error": "",
+   "fetched": 1,
+   "newest_posted": "2026-12-25",
+   "oldest_posted": "2026-12-25",
+   "sample_titles": [
+    "Front-End Developer"
+   ],
+   "unique_ids": 1
   }
  }
 }
