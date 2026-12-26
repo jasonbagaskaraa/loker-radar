@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 1,
+   "fails": 0,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798316371.742768,
-  "linkedin": 1798315891.872837
+  "kalibrr": 1798316491.3549278,
+  "linkedin": 1798316491.3549278
  },
  "last_run": {
-  "at": "2026-12-26T20:19:31.742750+00:00",
+  "at": "2026-12-26T20:21:31.354912+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -172,7 +173,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-26T20:19:31.742750+00:00",
+   "at": "2026-12-26T20:21:31.354912+00:00",
    "error": "",
    "fetched": 288,
    "newest_posted": "2026-12-24T09:46:57.426259+00:00",
@@ -187,13 +188,15 @@
    "unique_ids": 243
   },
   "linkedin": {
-   "at": "2026-12-26T20:11:31.872819+00:00",
-   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "at": "2026-12-26T20:21:31.354912+00:00",
+   "error": "",
+   "fetched": 1,
+   "newest_posted": "2026-12-26",
+   "oldest_posted": "2026-12-26",
+   "sample_titles": [
+    "Technology Risk - Associate"
+   ],
+   "unique_ids": 1
   }
  }
 }
