@@ -15,12 +15,13 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798286327.8848927,
-  "linkedin": 1798285847.318302
+  "kalibrr": 1798286448.1157622,
+  "linkedin": 1798286448.1157622
  },
  "last_run": {
-  "at": "2026-12-26T11:58:47.884874+00:00",
+  "at": "2026-12-26T12:00:48.115742+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -172,7 +173,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-26T11:58:47.884874+00:00",
+   "at": "2026-12-26T12:00:48.115742+00:00",
    "error": "",
    "fetched": 291,
    "newest_posted": "2026-12-24T09:46:57.426259+00:00",
@@ -184,16 +185,16 @@
     "Recruitment Intern",
     "Accounting Intern"
    ],
-   "unique_ids": 286
+   "unique_ids": 274
   },
   "linkedin": {
-   "at": "2026-12-26T11:50:47.318283+00:00",
+   "at": "2026-12-26T12:00:48.115742+00:00",
    "error": "",
    "fetched": 1,
    "newest_posted": "2026-12-25",
    "oldest_posted": "2026-12-25",
    "sample_titles": [
-    "Data Center Technician"
+    "Front-End Developer"
    ],
    "unique_ids": 1
   }
