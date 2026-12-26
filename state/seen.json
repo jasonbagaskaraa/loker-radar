@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798290528.4814076,
-  "linkedin": 1798290048.1761937
+  "kalibrr": 1798290648.861637,
+  "linkedin": 1798290648.861637
  },
  "last_run": {
-  "at": "2026-12-26T13:08:48.481390+00:00",
+  "at": "2026-12-26T13:10:48.861618+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -172,7 +173,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-26T13:08:48.481390+00:00",
+   "at": "2026-12-26T13:10:48.861618+00:00",
    "error": "",
    "fetched": 291,
    "newest_posted": "2026-12-24T09:46:57.426259+00:00",
@@ -184,18 +185,16 @@
     "Recruitment Intern",
     "Accounting Intern"
    ],
-   "unique_ids": 286
+   "unique_ids": 272
   },
   "linkedin": {
-   "at": "2026-12-26T13:00:48.176174+00:00",
-   "error": "",
-   "fetched": 1,
-   "newest_posted": "2026-12-25",
-   "oldest_posted": "2026-12-25",
-   "sample_titles": [
-    "Front-End Developer"
-   ],
-   "unique_ids": 1
+   "at": "2026-12-26T13:10:48.861618+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
