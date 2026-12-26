@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798313347.3674974,
-  "linkedin": 1798312867.442195
+  "kalibrr": 1798313467.8841734,
+  "linkedin": 1798313467.8841734
  },
  "last_run": {
-  "at": "2026-12-26T19:29:07.367471+00:00",
+  "at": "2026-12-26T19:31:07.884148+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -172,30 +173,28 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-26T19:29:07.367471+00:00",
+   "at": "2026-12-26T19:31:07.884148+00:00",
    "error": "",
    "fetched": 288,
    "newest_posted": "2026-12-24T09:46:57.426259+00:00",
    "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
    "sample_titles": [
-    "Finance Intern",
     "Purchasing Intern",
+    "Finance Intern",
     "HR Intern",
     "Recruitment Intern",
     "Accounting Intern"
    ],
-   "unique_ids": 264
+   "unique_ids": 244
   },
   "linkedin": {
-   "at": "2026-12-26T19:21:07.442173+00:00",
-   "error": "",
-   "fetched": 1,
-   "newest_posted": "2026-12-26",
-   "oldest_posted": "2026-12-26",
-   "sample_titles": [
-    "Technology Risk - Associate"
-   ],
-   "unique_ids": 1
+   "at": "2026-12-26T19:31:07.884148+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
