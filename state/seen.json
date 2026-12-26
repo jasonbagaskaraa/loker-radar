@@ -15,12 +15,13 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798294128.7864542,
-  "linkedin": 1798293648.7129962
+  "kalibrr": 1798294248.7632043,
+  "linkedin": 1798294248.7632043
  },
  "last_run": {
-  "at": "2026-12-26T14:08:48.786435+00:00",
+  "at": "2026-12-26T14:10:48.763186+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -172,7 +173,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-26T14:08:48.786435+00:00",
+   "at": "2026-12-26T14:10:48.763186+00:00",
    "error": "",
    "fetched": 291,
    "newest_posted": "2026-12-24T09:46:57.426259+00:00",
@@ -184,18 +185,19 @@
     "Recruitment Intern",
     "Accounting Intern"
    ],
-   "unique_ids": 254
+   "unique_ids": 265
   },
   "linkedin": {
-   "at": "2026-12-26T14:00:48.712976+00:00",
+   "at": "2026-12-26T14:10:48.763186+00:00",
    "error": "",
-   "fetched": 1,
-   "newest_posted": "2026-12-25",
-   "oldest_posted": "2026-12-25",
+   "fetched": 2,
+   "newest_posted": "2026-12-26",
+   "oldest_posted": "2026-12-26",
    "sample_titles": [
-    "Front-End Developer"
+    "Junior Data Scientist",
+    "Treasury Internship"
    ],
-   "unique_ids": 1
+   "unique_ids": 2
   }
  }
 }
