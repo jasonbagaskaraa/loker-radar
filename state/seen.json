@@ -15,11 +15,11 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798383921.2045543,
+  "kalibrr": 1798384041.1542659,
   "linkedin": 1798383801.6966252
  },
  "last_run": {
-  "at": "2026-12-27T15:05:21.204531+00:00",
+  "at": "2026-12-27T15:07:21.154243+00:00",
   "checked": [
    "kalibrr"
   ],
@@ -176,19 +176,19 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-27T15:05:21.204531+00:00",
+   "at": "2026-12-27T15:07:21.154243+00:00",
    "error": "",
    "fetched": 285,
    "newest_posted": "2026-12-24T09:46:57.426259+00:00",
    "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
    "sample_titles": [
-    "Purchasing Intern",
     "Finance Intern",
     "HR Intern",
+    "Purchasing Intern",
     "Recruitment Intern",
     "Accounting Intern"
    ],
-   "unique_ids": 277
+   "unique_ids": 278
   },
   "linkedin": {
    "at": "2026-12-27T15:03:21.696604+00:00",
