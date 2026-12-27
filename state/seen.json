@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798411299.975442,
-  "linkedin": 1798410819.6257992
+  "kalibrr": 1798411419.8943665,
+  "linkedin": 1798411419.8943665
  },
  "last_run": {
-  "at": "2026-12-27T22:41:39.975428+00:00",
+  "at": "2026-12-27T22:43:39.894353+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 3,
+  "passed_filter": 4,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -176,7 +177,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-27T22:41:39.975428+00:00",
+   "at": "2026-12-27T22:43:39.894353+00:00",
    "error": "",
    "fetched": 282,
    "newest_posted": "2026-12-24T09:46:57.426259+00:00",
@@ -188,19 +189,18 @@
     "Recruitment Intern",
     "Accounting Intern"
    ],
-   "unique_ids": 261
+   "unique_ids": 264
   },
   "linkedin": {
-   "at": "2026-12-27T22:33:39.625785+00:00",
+   "at": "2026-12-27T22:43:39.894353+00:00",
    "error": "",
-   "fetched": 2,
+   "fetched": 1,
    "newest_posted": "2026-12-27",
    "oldest_posted": "2026-12-27",
    "sample_titles": [
-    "Full Stack Developer Intern",
-    "RPG Programmer"
+    "Full Stack Developer Intern"
    ],
-   "unique_ids": 2
+   "unique_ids": 1
   }
  }
 }
