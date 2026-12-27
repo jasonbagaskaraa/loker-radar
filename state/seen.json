@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798372864.551307,
-  "linkedin": 1798372384.3100677
+  "kalibrr": 1798372984.3387067,
+  "linkedin": 1798372984.3387067
  },
  "last_run": {
-  "at": "2026-12-27T12:01:04.551290+00:00",
+  "at": "2026-12-27T12:03:04.338689+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 4,
+  "passed_filter": 5,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -176,7 +177,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-27T12:01:04.551290+00:00",
+   "at": "2026-12-27T12:03:04.338689+00:00",
    "error": "",
    "fetched": 285,
    "newest_posted": "2026-12-24T09:46:57.426259+00:00",
@@ -188,22 +189,18 @@
     "Recruitment Intern",
     "Accounting Intern"
    ],
-   "unique_ids": 267
+   "unique_ids": 281
   },
   "linkedin": {
-   "at": "2026-12-27T11:53:04.310050+00:00",
+   "at": "2026-12-27T12:03:04.338689+00:00",
    "error": "",
-   "fetched": 5,
+   "fetched": 1,
    "newest_posted": "2026-12-27",
-   "oldest_posted": "2026-12-26",
+   "oldest_posted": "2026-12-27",
    "sample_titles": [
-    "IT Internship - Jakarta",
-    "Full Stack Developer Intern",
-    "Fullstack Developer",
-    "lT Governance (Junior)",
-    "Technology Risk - Associate"
+    "Full Stack Developer Intern"
    ],
-   "unique_ids": 5
+   "unique_ids": 1
   }
  }
 }
