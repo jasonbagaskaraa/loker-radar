@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798357865.096109,
-  "linkedin": 1798357384.5859015
+  "kalibrr": 1798357984.6045227,
+  "linkedin": 1798357984.6045227
  },
  "last_run": {
-  "at": "2026-12-27T07:51:05.096090+00:00",
+  "at": "2026-12-27T07:53:04.604503+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
-  "matched_new": 0,
-  "passed_filter": 4,
+  "matched_new": 1,
+  "passed_filter": 5,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -104,6 +105,7 @@
   "LinkedIn:4504930207": "2026-12-23T20:37:00.194813+00:00",
   "LinkedIn:4504960240": "2026-12-24T02:17:20.680028+00:00",
   "LinkedIn:4505240504": "2026-12-25T08:38:45.693698+00:00",
+  "LinkedIn:4505516371": "2026-12-27T07:53:04.604503+00:00",
   "LinkedIn:4505619353": "2026-12-23T05:05:56.069052+00:00",
   "LinkedIn:4506106002": "2026-12-23T18:57:00.478464+00:00",
   "x:ai administrative intern paid internship|hithink technology indonesia": "2026-12-16T07:59:23.220535+00:00",
@@ -123,6 +125,7 @@
   "x:digital partnership intern tribun network|kompas gramedia": "2026-12-16T09:33:23.945650+00:00",
   "x:frontend angular developer intern|accord innovations": "2026-12-23T06:26:22.279043+00:00",
   "x:frontend engineer intern|dealls jobs mentoring": "2026-12-23T20:37:00.194813+00:00",
+  "x:full stack developer intern|kaspa space": "2026-12-27T07:53:04.604503+00:00",
   "x:full stack engineer intern|wolftagon": "2026-12-08T14:31:32.928421+00:00",
   "x:fullstack developer intern|wolftagon": "2026-12-24T02:17:20.680028+00:00",
   "x:ga it admin intern|dekoruma": "2026-12-18T11:11:50.807053+00:00",
@@ -172,7 +175,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-27T07:51:05.096090+00:00",
+   "at": "2026-12-27T07:53:04.604503+00:00",
    "error": "",
    "fetched": 288,
    "newest_posted": "2026-12-24T09:46:57.426259+00:00",
@@ -187,15 +190,17 @@
    "unique_ids": 283
   },
   "linkedin": {
-   "at": "2026-12-27T07:43:04.585883+00:00",
+   "at": "2026-12-27T07:53:04.604503+00:00",
    "error": "",
-   "fetched": 1,
-   "newest_posted": "2026-12-26",
+   "fetched": 3,
+   "newest_posted": "2026-12-27",
    "oldest_posted": "2026-12-26",
    "sample_titles": [
-    "Treasury Internship"
+    "Full Stack Developer Intern",
+    "lT Governance (Junior)",
+    "Technology Risk - Associate"
    ],
-   "unique_ids": 1
+   "unique_ids": 3
   }
  }
 }
