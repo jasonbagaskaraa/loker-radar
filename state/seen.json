@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798370464.2450929,
-  "linkedin": 1798369985.0695305
+  "kalibrr": 1798370584.2015743,
+  "linkedin": 1798370584.2015743
  },
  "last_run": {
-  "at": "2026-12-27T11:21:04.245077+00:00",
+  "at": "2026-12-27T11:23:04.201559+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 4,
+  "passed_filter": 6,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -176,7 +177,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-27T11:21:04.245077+00:00",
+   "at": "2026-12-27T11:23:04.201559+00:00",
    "error": "",
    "fetched": 285,
    "newest_posted": "2026-12-24T09:46:57.426259+00:00",
@@ -188,19 +189,21 @@
     "Recruitment Intern",
     "Accounting Intern"
    ],
-   "unique_ids": 250
+   "unique_ids": 276
   },
   "linkedin": {
-   "at": "2026-12-27T11:13:05.069512+00:00",
+   "at": "2026-12-27T11:23:04.201559+00:00",
    "error": "",
-   "fetched": 2,
+   "fetched": 4,
    "newest_posted": "2026-12-27",
    "oldest_posted": "2026-12-26",
    "sample_titles": [
+    "IT Internship - Jakarta",
     "Full Stack Developer Intern",
-    "Treasury Internship"
+    "lT Governance (Junior)",
+    "Technology Risk - Associate"
    ],
-   "unique_ids": 2
+   "unique_ids": 4
   }
  }
 }
