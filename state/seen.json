@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798407098.8401062,
-  "linkedin": 1798406619.0457346
+  "kalibrr": 1798407218.3385148,
+  "linkedin": 1798407218.3385148
  },
  "last_run": {
-  "at": "2026-12-27T21:31:38.840090+00:00",
+  "at": "2026-12-27T21:33:38.338497+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 3,
+  "passed_filter": 4,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -176,32 +177,31 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-27T21:31:38.840090+00:00",
+   "at": "2026-12-27T21:33:38.338497+00:00",
    "error": "",
    "fetched": 282,
    "newest_posted": "2026-12-24T09:46:57.426259+00:00",
    "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
    "sample_titles": [
-    "Purchasing Intern",
     "Finance Intern",
     "HR Intern",
+    "Purchasing Intern",
     "Recruitment Intern",
     "Accounting Intern"
    ],
-   "unique_ids": 261
+   "unique_ids": 263
   },
   "linkedin": {
-   "at": "2026-12-27T21:23:39.045717+00:00",
+   "at": "2026-12-27T21:33:38.338497+00:00",
    "error": "",
-   "fetched": 3,
+   "fetched": 2,
    "newest_posted": "2026-12-27",
    "oldest_posted": "2026-12-27",
    "sample_titles": [
-    "IT Internship - Jakarta",
     "Full Stack Developer Intern",
-    "Fullstack Developer"
+    "RPG Programmer"
    ],
-   "unique_ids": 3
+   "unique_ids": 2
   }
  }
 }
