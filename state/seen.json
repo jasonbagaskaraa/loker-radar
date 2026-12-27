@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798359664.787163,
-  "linkedin": 1798359185.0024455
+  "kalibrr": 1798359784.4109235,
+  "linkedin": 1798359784.4109235
  },
  "last_run": {
-  "at": "2026-12-27T08:21:04.787142+00:00",
+  "at": "2026-12-27T08:23:04.410907+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
-  "matched_new": 0,
-  "passed_filter": 4,
+  "matched_new": 1,
+  "passed_filter": 6,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -105,6 +106,7 @@
   "LinkedIn:4504960240": "2026-12-24T02:17:20.680028+00:00",
   "LinkedIn:4505240504": "2026-12-25T08:38:45.693698+00:00",
   "LinkedIn:4505516371": "2026-12-27T07:53:04.604503+00:00",
+  "LinkedIn:4505519239": "2026-12-27T08:23:04.410907+00:00",
   "LinkedIn:4505619353": "2026-12-23T05:05:56.069052+00:00",
   "LinkedIn:4506106002": "2026-12-23T18:57:00.478464+00:00",
   "x:ai administrative intern paid internship|hithink technology indonesia": "2026-12-16T07:59:23.220535+00:00",
@@ -140,6 +142,7 @@
   "x:it helpdesk intern a176753|ai rudder": "2026-12-07T05:50:08.462758+00:00",
   "x:it infrastructure intern|ntt data": "2026-12-17T11:50:30.031106+00:00",
   "x:it intern period january 2027|surya semesta internusa": "2026-12-09T12:02:15.179117+00:00",
+  "x:it internship jakarta|kalventis sinergi farma": "2026-12-27T08:23:04.410907+00:00",
   "x:it intern|app group": "2026-12-14T10:37:23.198842+00:00",
   "x:it intern|laku6 com": "2026-12-17T12:50:30.046005+00:00",
   "x:it security internship|mnc financial services mnc kapital indonesia": "2026-12-21T04:23:14.281183+00:00",
@@ -174,31 +177,33 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-27T08:21:04.787142+00:00",
+   "at": "2026-12-27T08:23:04.410907+00:00",
    "error": "",
    "fetched": 285,
    "newest_posted": "2026-12-24T09:46:57.426259+00:00",
    "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
    "sample_titles": [
-    "Purchasing Intern",
     "Finance Intern",
     "HR Intern",
+    "Purchasing Intern",
     "Recruitment Intern",
     "Accounting Intern"
    ],
-   "unique_ids": 281
+   "unique_ids": 280
   },
   "linkedin": {
-   "at": "2026-12-27T08:13:05.002421+00:00",
+   "at": "2026-12-27T08:23:04.410907+00:00",
    "error": "",
-   "fetched": 2,
+   "fetched": 4,
    "newest_posted": "2026-12-27",
    "oldest_posted": "2026-12-26",
    "sample_titles": [
+    "IT Internship - Jakarta",
     "Full Stack Developer Intern",
-    "Treasury Internship"
+    "lT Governance (Junior)",
+    "Technology Risk - Associate"
    ],
-   "unique_ids": 2
+   "unique_ids": 4
   }
  }
 }
