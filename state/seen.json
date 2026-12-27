@@ -15,12 +15,13 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798354847.2121525,
-  "linkedin": 1798354366.2682908
+  "kalibrr": 1798354967.374778,
+  "linkedin": 1798354967.374778
  },
  "last_run": {
-  "at": "2026-12-27T07:00:47.212129+00:00",
+  "at": "2026-12-27T07:02:47.374758+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -172,31 +173,28 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-27T07:00:47.212129+00:00",
+   "at": "2026-12-27T07:02:47.374758+00:00",
    "error": "",
    "fetched": 288,
    "newest_posted": "2026-12-24T09:46:57.426259+00:00",
    "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
    "sample_titles": [
+    "Purchasing Intern",
     "Finance Intern",
     "HR Intern",
-    "Purchasing Intern",
     "Recruitment Intern",
     "Accounting Intern"
    ],
-   "unique_ids": 284
+   "unique_ids": 283
   },
   "linkedin": {
-   "at": "2026-12-27T06:52:46.268272+00:00",
+   "at": "2026-12-27T07:02:47.374758+00:00",
    "error": "",
-   "fetched": 2,
-   "newest_posted": "2026-12-27",
-   "oldest_posted": "2026-12-26",
-   "sample_titles": [
-    "lT Governance (Junior)",
-    "Technology Risk - Associate"
-   ],
-   "unique_ids": 2
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
