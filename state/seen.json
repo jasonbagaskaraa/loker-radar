@@ -5,26 +5,27 @@
    "warned": false
   },
   "kalibrr": {
-   "fails": 1,
+   "fails": 0,
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798353646.9492514,
-  "linkedin": 1798353166.7377787
+  "kalibrr": 1798353766.8924994,
+  "linkedin": 1798353766.8924994
  },
  "last_run": {
-  "at": "2026-12-27T06:40:46.949236+00:00",
+  "at": "2026-12-27T06:42:46.892485+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 0,
+  "passed_filter": 4,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -172,17 +173,23 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-27T06:40:46.949236+00:00",
-   "error": "HTTP 522 dari https://www.kalibrr.com/kjs/job_board/search?limit=50&offset=0&text=intern&count",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "at": "2026-12-27T06:42:46.892485+00:00",
+   "error": "",
+   "fetched": 288,
+   "newest_posted": "2026-12-24T09:46:57.426259+00:00",
+   "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
+   "sample_titles": [
+    "Finance Intern",
+    "HR Intern",
+    "Purchasing Intern",
+    "Recruitment Intern",
+    "Accounting Intern"
+   ],
+   "unique_ids": 269
   },
   "linkedin": {
-   "at": "2026-12-27T06:32:46.737757+00:00",
-   "error": "",
+   "at": "2026-12-27T06:42:46.892485+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
    "fetched": 0,
    "newest_posted": "",
    "oldest_posted": "",
