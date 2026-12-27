@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 1,
+   "fails": 2,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798383681.9707172,
-  "linkedin": 1798383201.9012723
+  "kalibrr": 1798383801.6966252,
+  "linkedin": 1798383801.6966252
  },
  "last_run": {
-  "at": "2026-12-27T15:01:21.970699+00:00",
+  "at": "2026-12-27T15:03:21.696604+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -176,7 +177,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-27T15:01:21.970699+00:00",
+   "at": "2026-12-27T15:03:21.696604+00:00",
    "error": "",
    "fetched": 285,
    "newest_posted": "2026-12-24T09:46:57.426259+00:00",
@@ -188,10 +189,10 @@
     "Recruitment Intern",
     "Accounting Intern"
    ],
-   "unique_ids": 273
+   "unique_ids": 280
   },
   "linkedin": {
-   "at": "2026-12-27T14:53:21.901253+00:00",
+   "at": "2026-12-27T15:03:21.696604+00:00",
    "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
    "fetched": 0,
    "newest_posted": "",
