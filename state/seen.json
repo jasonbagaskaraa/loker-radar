@@ -9,22 +9,23 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 1,
+   "fails": 0,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798363264.2923057,
-  "linkedin": 1798362784.8190818
+  "kalibrr": 1798363384.3243775,
+  "linkedin": 1798363384.3243775
  },
  "last_run": {
-  "at": "2026-12-27T09:21:04.292290+00:00",
+  "at": "2026-12-27T09:23:04.324361+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 4,
+  "passed_filter": 6,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -176,28 +177,33 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-27T09:21:04.292290+00:00",
+   "at": "2026-12-27T09:23:04.324361+00:00",
    "error": "",
    "fetched": 285,
    "newest_posted": "2026-12-24T09:46:57.426259+00:00",
    "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
    "sample_titles": [
-    "Purchasing Intern",
     "Finance Intern",
     "HR Intern",
+    "Purchasing Intern",
     "Recruitment Intern",
     "Accounting Intern"
    ],
-   "unique_ids": 273
+   "unique_ids": 280
   },
   "linkedin": {
-   "at": "2026-12-27T09:13:04.819063+00:00",
-   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "at": "2026-12-27T09:23:04.324361+00:00",
+   "error": "",
+   "fetched": 4,
+   "newest_posted": "2026-12-27",
+   "oldest_posted": "2026-12-26",
+   "sample_titles": [
+    "IT Internship - Jakarta",
+    "Full Stack Developer Intern",
+    "lT Governance (Junior)",
+    "Technology Risk - Associate"
+   ],
+   "unique_ids": 4
   }
  }
 }
