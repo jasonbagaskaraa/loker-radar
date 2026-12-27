@@ -15,12 +15,13 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798344647.0181086,
-  "linkedin": 1798344166.6013045
+  "kalibrr": 1798344766.5643415,
+  "linkedin": 1798344766.5643415
  },
  "last_run": {
-  "at": "2026-12-27T04:10:47.018088+00:00",
+  "at": "2026-12-27T04:12:46.564319+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -172,28 +173,30 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-27T04:10:47.018088+00:00",
+   "at": "2026-12-27T04:12:46.564319+00:00",
    "error": "",
    "fetched": 288,
    "newest_posted": "2026-12-24T09:46:57.426259+00:00",
    "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
    "sample_titles": [
-    "Purchasing Intern",
     "Finance Intern",
+    "Purchasing Intern",
     "HR Intern",
     "Recruitment Intern",
     "Accounting Intern"
    ],
-   "unique_ids": 246
+   "unique_ids": 266
   },
   "linkedin": {
-   "at": "2026-12-27T04:02:46.601283+00:00",
+   "at": "2026-12-27T04:12:46.564319+00:00",
    "error": "",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "fetched": 1,
+   "newest_posted": "2026-12-26",
+   "oldest_posted": "2026-12-26",
+   "sample_titles": [
+    "Treasury Internship"
+   ],
+   "unique_ids": 1
   }
  }
 }
