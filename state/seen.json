@@ -15,12 +15,13 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798339246.9247253,
-  "linkedin": 1798338766.2854471
+  "kalibrr": 1798339366.5356624,
+  "linkedin": 1798339366.5356624
  },
  "last_run": {
-  "at": "2026-12-27T02:40:46.924701+00:00",
+  "at": "2026-12-27T02:42:46.535644+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -172,7 +173,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-27T02:40:46.924701+00:00",
+   "at": "2026-12-27T02:42:46.535644+00:00",
    "error": "",
    "fetched": 288,
    "newest_posted": "2026-12-24T09:46:57.426259+00:00",
@@ -184,16 +185,18 @@
     "Recruitment Intern",
     "Accounting Intern"
    ],
-   "unique_ids": 243
+   "unique_ids": 262
   },
   "linkedin": {
-   "at": "2026-12-27T02:32:46.285426+00:00",
+   "at": "2026-12-27T02:42:46.535644+00:00",
    "error": "",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "fetched": 1,
+   "newest_posted": "2026-12-26",
+   "oldest_posted": "2026-12-26",
+   "sample_titles": [
+    "Treasury Internship"
+   ],
+   "unique_ids": 1
   }
  }
 }
