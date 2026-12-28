@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798421519.3704152,
-  "linkedin": 1798421039.4783823
+  "kalibrr": 1798421640.116398,
+  "linkedin": 1798421640.116398
  },
  "last_run": {
-  "at": "2026-12-28T01:31:59.370390+00:00",
+  "at": "2026-12-28T01:34:00.116378+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
-  "matched_new": 0,
-  "passed_filter": 3,
+  "matched_new": 1,
+  "passed_filter": 6,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -107,6 +108,7 @@
   "LinkedIn:4505516371": "2026-12-27T07:53:04.604503+00:00",
   "LinkedIn:4505519239": "2026-12-27T08:23:04.410907+00:00",
   "LinkedIn:4505533593": "2026-12-28T01:23:59.478359+00:00",
+  "LinkedIn:4505535524": "2026-12-28T01:34:00.116378+00:00",
   "LinkedIn:4505619353": "2026-12-23T05:05:56.069052+00:00",
   "LinkedIn:4506106002": "2026-12-23T18:57:00.478464+00:00",
   "x:ai administrative intern paid internship|hithink technology indonesia": "2026-12-16T07:59:23.220535+00:00",
@@ -141,6 +143,7 @@
   "x:it governance strategy intern|kawasan industri indonesia": "2026-12-09T03:42:01.194319+00:00",
   "x:it helpdesk intern a176753|ai rudder": "2026-12-07T05:50:08.462758+00:00",
   "x:it infrastructure intern|ntt data": "2026-12-17T11:50:30.031106+00:00",
+  "x:it intern jatim madura|siswaku indonesia pintar": "2026-12-28T01:34:00.116378+00:00",
   "x:it intern period january 2027|surya semesta internusa": "2026-12-09T12:02:15.179117+00:00",
   "x:it internship jakarta|kalventis sinergi farma": "2026-12-27T08:23:04.410907+00:00",
   "x:it intern|app group": "2026-12-14T10:37:23.198842+00:00",
@@ -178,11 +181,11 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-28T01:31:59.370390+00:00",
+   "at": "2026-12-28T01:34:00.116378+00:00",
    "error": "",
    "fetched": 282,
    "newest_posted": "2026-12-24T09:46:57.426259+00:00",
-   "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
+   "oldest_posted": "2026-02-20T02:33:25.418814+00:00",
    "sample_titles": [
     "Finance Intern",
     "HR Intern",
@@ -190,18 +193,18 @@
     "Recruitment Intern",
     "Accounting Intern"
    ],
-   "unique_ids": 263
+   "unique_ids": 254
   },
   "linkedin": {
-   "at": "2026-12-28T01:23:59.478359+00:00",
+   "at": "2026-12-28T01:34:00.116378+00:00",
    "error": "",
    "fetched": 3,
    "newest_posted": "2026-12-28",
    "oldest_posted": "2026-12-27",
    "sample_titles": [
     "Full Stack Developer Intern",
-    "Quality Assurance - QA Engineer (Internship)",
-    "Fullstack Developer"
+    "IT Intern (Jatim & Madura)",
+    "Quality Assurance - QA Engineer (Internship)"
    ],
    "unique_ids": 3
   }
