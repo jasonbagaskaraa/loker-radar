@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 1,
+   "fails": 2,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798458139.423576,
-  "linkedin": 1798457659.7199645
+  "kalibrr": 1798458259.7230048,
+  "linkedin": 1798458259.7230048
  },
  "last_run": {
-  "at": "2026-12-28T11:42:19.423561+00:00",
+  "at": "2026-12-28T11:44:19.722986+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -182,7 +183,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-28T11:42:19.423561+00:00",
+   "at": "2026-12-28T11:44:19.722986+00:00",
    "error": "",
    "fetched": 285,
    "newest_posted": "2026-12-28T10:25:57.847370+00:00",
@@ -194,10 +195,10 @@
     "Accounting Intern",
     "Brand Communication Intern"
    ],
-   "unique_ids": 281
+   "unique_ids": 279
   },
   "linkedin": {
-   "at": "2026-12-28T11:34:19.719950+00:00",
+   "at": "2026-12-28T11:44:19.722986+00:00",
    "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
    "fetched": 0,
    "newest_posted": "",
