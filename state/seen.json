@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798436521.2784126,
-  "linkedin": 1798436040.9839861
+  "kalibrr": 1798436641.6615794,
+  "linkedin": 1798436641.6615794
  },
  "last_run": {
-  "at": "2026-12-28T05:42:01.278393+00:00",
+  "at": "2026-12-28T05:44:01.661558+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 3,
+  "passed_filter": 4,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -32,7 +33,7 @@
   "kalibrr:intern": {
    "count": 257,
    "n": 257,
-   "newest": "2026-12-28T04:31:19.049551+00:00",
+   "newest": "2026-12-28T03:23:10.903777+00:00",
    "pages": 6
   },
   "kalibrr:magang": {
@@ -180,31 +181,32 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-28T05:42:01.278393+00:00",
+   "at": "2026-12-28T05:44:01.661558+00:00",
    "error": "",
    "fetched": 282,
-   "newest_posted": "2026-12-28T04:31:19.049551+00:00",
+   "newest_posted": "2026-12-28T03:23:10.903777+00:00",
    "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
    "sample_titles": [
+    "Purchasing Intern",
     "Finance Intern",
     "HR Intern",
-    "Purchasing Intern",
     "Recruitment Intern",
     "Accounting Intern"
    ],
-   "unique_ids": 277
+   "unique_ids": 230
   },
   "linkedin": {
-   "at": "2026-12-28T05:34:00.983964+00:00",
+   "at": "2026-12-28T05:44:01.661558+00:00",
    "error": "",
-   "fetched": 2,
+   "fetched": 3,
    "newest_posted": "2026-12-28",
    "oldest_posted": "2026-12-28",
    "sample_titles": [
     "IT Intern (Jatim & Madura)",
-    "Quality Assurance - QA Engineer (Internship)"
+    "Production Intern",
+    "Data Analyst (BI & Reporting)"
    ],
-   "unique_ids": 2
+   "unique_ids": 3
   }
  }
 }
