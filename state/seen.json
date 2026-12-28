@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798443138.2498157,
-  "linkedin": 1798442658.4364908
+  "kalibrr": 1798443259.123744,
+  "linkedin": 1798443259.123744
  },
  "last_run": {
-  "at": "2026-12-28T07:32:18.249800+00:00",
+  "at": "2026-12-28T07:34:19.123711+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 3,
+  "passed_filter": 5,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -180,7 +181,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-28T07:32:18.249800+00:00",
+   "at": "2026-12-28T07:34:19.123711+00:00",
    "error": "",
    "fetched": 282,
    "newest_posted": "2026-12-28T06:14:37.445563+00:00",
@@ -192,22 +193,21 @@
     "Accounting Intern",
     "Brand Communication Intern"
    ],
-   "unique_ids": 271
+   "unique_ids": 270
   },
   "linkedin": {
-   "at": "2026-12-28T07:24:18.436476+00:00",
+   "at": "2026-12-28T07:34:19.123711+00:00",
    "error": "",
-   "fetched": 7,
+   "fetched": 4,
    "newest_posted": "2026-12-28",
-   "oldest_posted": "2026-12-27",
+   "oldest_posted": "2026-12-28",
    "sample_titles": [
     "IT Intern (Jatim & Madura)",
-    "L1 Support Engineer Intern",
+    "Junior Developer",
     "Quality Assurance - QA Engineer (Internship)",
-    "Fullstack Developer",
-    "Information Technology Network Support"
+    "L1 Support Engineer Intern"
    ],
-   "unique_ids": 7
+   "unique_ids": 4
   }
  }
 }
