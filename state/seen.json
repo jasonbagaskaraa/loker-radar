@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798439522.0507169,
-  "linkedin": 1798439041.2177052
+  "kalibrr": 1798439641.2811923,
+  "linkedin": 1798439641.2811923
  },
  "last_run": {
-  "at": "2026-12-28T06:32:02.050695+00:00",
+  "at": "2026-12-28T06:34:01.281154+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 3,
+  "passed_filter": 5,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -180,7 +181,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-28T06:32:02.050695+00:00",
+   "at": "2026-12-28T06:34:01.281154+00:00",
    "error": "",
    "fetched": 283,
    "newest_posted": "2026-12-28T06:14:37.445563+00:00",
@@ -195,19 +196,17 @@
    "unique_ids": 278
   },
   "linkedin": {
-   "at": "2026-12-28T06:24:01.217685+00:00",
+   "at": "2026-12-28T06:34:01.281154+00:00",
    "error": "",
-   "fetched": 5,
+   "fetched": 3,
    "newest_posted": "2026-12-28",
-   "oldest_posted": "2026-12-27",
+   "oldest_posted": "2026-12-28",
    "sample_titles": [
     "IT Intern (Jatim & Madura)",
-    "Quality Assurance - QA Engineer (Internship)",
-    "Fullstack Developer",
-    "Information Technology Network Support",
-    "Junior Business Analyst (Jakarta, ID)"
+    "Junior Developer",
+    "Quality Assurance - QA Engineer (Internship)"
    ],
-   "unique_ids": 5
+   "unique_ids": 3
   }
  }
 }
