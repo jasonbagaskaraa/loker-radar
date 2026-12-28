@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798482772.0133054,
-  "linkedin": 1798482291.2300105
+  "kalibrr": 1798482892.1618865,
+  "linkedin": 1798482892.1618865
  },
  "last_run": {
-  "at": "2026-12-28T18:32:52.013286+00:00",
+  "at": "2026-12-28T18:34:52.161862+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 3,
+  "passed_filter": 6,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -182,7 +183,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-28T18:32:52.013286+00:00",
+   "at": "2026-12-28T18:34:52.161862+00:00",
    "error": "",
    "fetched": 284,
    "newest_posted": "2026-12-28T10:25:57.847370+00:00",
@@ -194,22 +195,22 @@
     "Accounting Intern",
     "Brand Communication Intern"
    ],
-   "unique_ids": 278
+   "unique_ids": 279
   },
   "linkedin": {
-   "at": "2026-12-28T18:24:51.229986+00:00",
+   "at": "2026-12-28T18:34:52.161862+00:00",
    "error": "",
-   "fetched": 10,
+   "fetched": 6,
    "newest_posted": "2026-12-28",
    "oldest_posted": "2026-12-28",
    "sample_titles": [
-    "IT Intern (Jatim & Madura)",
-    "L1 Support Engineer Intern",
     "Accommodation Connectivity Intern",
-    "Quality Assurance - QA Engineer (Internship)",
-    "Tencent Cloud Business Development Intern (Indonesia Market)"
+    "IT Intern (Jatim & Madura)",
+    "Junior Developer",
+    "Tencent Cloud Business Development Intern (Indonesia Market)",
+    "Quality Assurance - QA Engineer (Internship)"
    ],
-   "unique_ids": 10
+   "unique_ids": 6
   }
  }
 }
