@@ -9,22 +9,23 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 2,
+   "fails": 0,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798458739.5687506,
-  "linkedin": 1798458259.7230048
+  "kalibrr": 1798458860.0012712,
+  "linkedin": 1798458860.0012712
  },
  "last_run": {
-  "at": "2026-12-28T11:52:19.568721+00:00",
+  "at": "2026-12-28T11:54:20.001255+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 3,
+  "passed_filter": 6,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -182,7 +183,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-28T11:52:19.568721+00:00",
+   "at": "2026-12-28T11:54:20.001255+00:00",
    "error": "",
    "fetched": 285,
    "newest_posted": "2026-12-28T10:25:57.847370+00:00",
@@ -194,16 +195,22 @@
     "Accounting Intern",
     "Brand Communication Intern"
    ],
-   "unique_ids": 277
+   "unique_ids": 279
   },
   "linkedin": {
-   "at": "2026-12-28T11:44:19.722986+00:00",
-   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "at": "2026-12-28T11:54:20.001255+00:00",
+   "error": "",
+   "fetched": 10,
+   "newest_posted": "2026-12-28",
+   "oldest_posted": "2026-12-28",
+   "sample_titles": [
+    "IT Intern (Jatim & Madura)",
+    "L1 Support Engineer Intern",
+    "Accommodation Connectivity Intern",
+    "Quality Assurance - QA Engineer (Internship)",
+    "Tencent Cloud Business Development Intern (Indonesia Market)"
+   ],
+   "unique_ids": 10
   }
  }
 }
