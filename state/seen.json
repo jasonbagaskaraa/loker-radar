@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798416100.3200727,
-  "linkedin": 1798415620.2909617
+  "kalibrr": 1798416220.9325879,
+  "linkedin": 1798416220.9325879
  },
  "last_run": {
-  "at": "2026-12-28T00:01:40.320058+00:00",
+  "at": "2026-12-28T00:03:40.932559+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 3,
+  "passed_filter": 4,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -176,7 +177,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-28T00:01:40.320058+00:00",
+   "at": "2026-12-28T00:03:40.932559+00:00",
    "error": "",
    "fetched": 282,
    "newest_posted": "2026-12-24T09:46:57.426259+00:00",
@@ -188,20 +189,18 @@
     "Recruitment Intern",
     "Accounting Intern"
    ],
-   "unique_ids": 259
+   "unique_ids": 275
   },
   "linkedin": {
-   "at": "2026-12-27T23:53:40.290948+00:00",
+   "at": "2026-12-28T00:03:40.932559+00:00",
    "error": "",
-   "fetched": 3,
+   "fetched": 1,
    "newest_posted": "2026-12-27",
    "oldest_posted": "2026-12-27",
    "sample_titles": [
-    "IT Internship - Jakarta",
-    "Full Stack Developer Intern",
-    "Fullstack Developer"
+    "Full Stack Developer Intern"
    ],
-   "unique_ids": 3
+   "unique_ids": 1
   }
  }
 }
