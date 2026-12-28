@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798435320.832829,
-  "linkedin": 1798434840.3030324
+  "kalibrr": 1798435441.0594041,
+  "linkedin": 1798435441.0594041
  },
  "last_run": {
-  "at": "2026-12-28T05:22:00.832805+00:00",
+  "at": "2026-12-28T05:24:01.059383+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 3,
+  "passed_filter": 5,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -180,7 +181,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-28T05:22:00.832805+00:00",
+   "at": "2026-12-28T05:24:01.059383+00:00",
    "error": "",
    "fetched": 282,
    "newest_posted": "2026-12-28T04:31:19.049551+00:00",
@@ -192,20 +193,22 @@
     "Recruitment Intern",
     "Accounting Intern"
    ],
-   "unique_ids": 275
+   "unique_ids": 277
   },
   "linkedin": {
-   "at": "2026-12-28T05:14:00.303007+00:00",
+   "at": "2026-12-28T05:24:01.059383+00:00",
    "error": "",
-   "fetched": 3,
+   "fetched": 5,
    "newest_posted": "2026-12-28",
-   "oldest_posted": "2026-12-28",
+   "oldest_posted": "2026-12-27",
    "sample_titles": [
     "IT Intern (Jatim & Madura)",
-    "Production Intern",
-    "Data Analyst (BI & Reporting)"
+    "Quality Assurance - QA Engineer (Internship)",
+    "Fullstack Developer",
+    "Information Technology Network Support",
+    "Junior Business Analyst (Jakarta, ID)"
    ],
-   "unique_ids": 3
+   "unique_ids": 5
   }
  }
 }
