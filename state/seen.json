@@ -5,7 +5,7 @@
    "warned": false
   },
   "kalibrr": {
-   "fails": 1,
+   "fails": 0,
    "warned": false
   },
   "linkedin": {
@@ -15,16 +15,16 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798453579.9752965,
+  "kalibrr": 1798453699.8096254,
   "linkedin": 1798453459.6252863
  },
  "last_run": {
-  "at": "2026-12-28T10:26:19.975281+00:00",
+  "at": "2026-12-28T10:28:19.809606+00:00",
   "checked": [
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 0,
+  "passed_filter": 3,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -32,7 +32,7 @@
   "kalibrr:intern": {
    "count": 260,
    "n": 260,
-   "newest": "2026-12-28T10:23:03.289711+00:00",
+   "newest": "2026-12-28T10:25:57.847370+00:00",
    "pages": 6
   },
   "kalibrr:magang": {
@@ -182,13 +182,19 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-28T10:26:19.975281+00:00",
-   "error": "HTTP 521 dari https://www.kalibrr.com/kjs/job_board/search?limit=50&offset=0&text=intern&count",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "at": "2026-12-28T10:28:19.809606+00:00",
+   "error": "",
+   "fetched": 285,
+   "newest_posted": "2026-12-28T10:25:57.847370+00:00",
+   "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
+   "sample_titles": [
+    "Finance Intern",
+    "HR Intern",
+    "Recruitment Intern",
+    "Accounting Intern",
+    "Brand Communication Intern"
+   ],
+   "unique_ids": 280
   },
   "linkedin": {
    "at": "2026-12-28T10:24:19.625268+00:00",
