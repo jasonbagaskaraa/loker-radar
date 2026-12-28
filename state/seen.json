@@ -15,11 +15,11 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798470995.170525,
+  "kalibrr": 1798471115.8344636,
   "linkedin": 1798470875.792382
  },
  "last_run": {
-  "at": "2026-12-28T15:16:35.170506+00:00",
+  "at": "2026-12-28T15:18:35.834437+00:00",
   "checked": [
    "kalibrr"
   ],
@@ -32,7 +32,7 @@
   "kalibrr:intern": {
    "count": 260,
    "n": 260,
-   "newest": "2026-12-28T09:25:07.688799+00:00",
+   "newest": "2026-12-28T10:25:57.847370+00:00",
    "pages": 6
   },
   "kalibrr:magang": {
@@ -182,10 +182,10 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-28T15:16:35.170506+00:00",
+   "at": "2026-12-28T15:18:35.834437+00:00",
    "error": "",
    "fetched": 285,
-   "newest_posted": "2026-12-28T09:25:07.688799+00:00",
+   "newest_posted": "2026-12-28T10:25:57.847370+00:00",
    "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
    "sample_titles": [
     "Finance Intern",
@@ -194,7 +194,7 @@
     "Accounting Intern",
     "Brand Communication Intern"
    ],
-   "unique_ids": 244
+   "unique_ids": 238
   },
   "linkedin": {
    "at": "2026-12-28T15:14:35.792364+00:00",
