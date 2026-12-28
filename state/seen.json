@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798451538.2238321,
-  "linkedin": 1798451059.0017703
+  "kalibrr": 1798451659.1218183,
+  "linkedin": 1798451659.1218183
  },
  "last_run": {
-  "at": "2026-12-28T09:52:18.223814+00:00",
+  "at": "2026-12-28T09:54:19.121802+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 3,
+  "passed_filter": 6,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -182,7 +183,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-28T09:52:18.223814+00:00",
+   "at": "2026-12-28T09:54:19.121802+00:00",
    "error": "",
    "fetched": 285,
    "newest_posted": "2026-12-28T09:25:07.688799+00:00",
@@ -194,22 +195,22 @@
     "Accounting Intern",
     "Brand Communication Intern"
    ],
-   "unique_ids": 280
+   "unique_ids": 269
   },
   "linkedin": {
-   "at": "2026-12-28T09:44:19.001752+00:00",
+   "at": "2026-12-28T09:54:19.121802+00:00",
    "error": "",
-   "fetched": 7,
+   "fetched": 10,
    "newest_posted": "2026-12-28",
-   "oldest_posted": "2026-12-28",
+   "oldest_posted": "2026-12-27",
    "sample_titles": [
-    "CRM Internship",
-    "Operations Excellence Intern",
-    "Campaign Operations Intern",
     "IT Intern (Jatim & Madura)",
-    "Finance & Accounting Intern"
+    "L1 Support Engineer Intern",
+    "Quality Assurance - QA Engineer (Internship)",
+    "Fullstack Developer",
+    "Tencent Cloud Business Development Intern (Indonesia Market)"
    ],
-   "unique_ids": 7
+   "unique_ids": 10
   }
  }
 }
