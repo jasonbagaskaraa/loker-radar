@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798417901.0477855,
-  "linkedin": 1798417420.2903419
+  "kalibrr": 1798418021.1306314,
+  "linkedin": 1798418021.1306314
  },
  "last_run": {
-  "at": "2026-12-28T00:31:41.047767+00:00",
+  "at": "2026-12-28T00:33:41.130614+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 3,
+  "passed_filter": 4,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -176,7 +177,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-28T00:31:41.047767+00:00",
+   "at": "2026-12-28T00:33:41.130614+00:00",
    "error": "",
    "fetched": 282,
    "newest_posted": "2026-12-24T09:46:57.426259+00:00",
@@ -191,16 +192,15 @@
    "unique_ids": 264
   },
   "linkedin": {
-   "at": "2026-12-28T00:23:40.290323+00:00",
+   "at": "2026-12-28T00:33:41.130614+00:00",
    "error": "",
-   "fetched": 2,
+   "fetched": 1,
    "newest_posted": "2026-12-27",
    "oldest_posted": "2026-12-27",
    "sample_titles": [
-    "Full Stack Developer Intern",
-    "Fullstack Developer"
+    "Full Stack Developer Intern"
    ],
-   "unique_ids": 2
+   "unique_ids": 1
   }
  }
 }
