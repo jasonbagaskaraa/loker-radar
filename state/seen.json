@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798434120.2938364,
-  "linkedin": 1798433641.10893
+  "kalibrr": 1798434240.3542745,
+  "linkedin": 1798434240.3542745
  },
  "last_run": {
-  "at": "2026-12-28T05:02:00.293812+00:00",
+  "at": "2026-12-28T05:04:00.354253+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 3,
+  "passed_filter": 5,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -180,7 +181,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-28T05:02:00.293812+00:00",
+   "at": "2026-12-28T05:04:00.354253+00:00",
    "error": "",
    "fetched": 282,
    "newest_posted": "2026-12-28T04:31:19.049551+00:00",
@@ -192,22 +193,19 @@
     "Recruitment Intern",
     "Accounting Intern"
    ],
-   "unique_ids": 277
+   "unique_ids": 276
   },
   "linkedin": {
-   "at": "2026-12-28T04:54:01.108906+00:00",
+   "at": "2026-12-28T05:04:00.354253+00:00",
    "error": "",
-   "fetched": 5,
+   "fetched": 2,
    "newest_posted": "2026-12-28",
-   "oldest_posted": "2026-12-27",
+   "oldest_posted": "2026-12-28",
    "sample_titles": [
     "IT Intern (Jatim & Madura)",
-    "Quality Assurance - QA Engineer (Internship)",
-    "Fullstack Developer",
-    "Information Technology Network Support",
-    "Junior Business Analyst (Jakarta, ID)"
+    "Quality Assurance - QA Engineer (Internship)"
    ],
-   "unique_ids": 5
+   "unique_ids": 2
   }
  }
 }
