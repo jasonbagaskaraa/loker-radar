@@ -15,11 +15,11 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798442299.1375594,
+  "kalibrr": 1798442418.3488955,
   "linkedin": 1798442058.2181346
  },
  "last_run": {
-  "at": "2026-12-28T07:18:19.137541+00:00",
+  "at": "2026-12-28T07:20:18.348878+00:00",
   "checked": [
    "kalibrr"
   ],
@@ -180,7 +180,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-28T07:18:19.137541+00:00",
+   "at": "2026-12-28T07:20:18.348878+00:00",
    "error": "",
    "fetched": 282,
    "newest_posted": "2026-12-28T06:14:37.445563+00:00",
@@ -190,9 +190,9 @@
     "HR Intern",
     "Recruitment Intern",
     "Accounting Intern",
-    "Brand Communication Intern"
+    "Employer Branding Intern"
    ],
-   "unique_ids": 226
+   "unique_ids": 235
   },
   "linkedin": {
    "at": "2026-12-28T07:14:18.218117+00:00",
