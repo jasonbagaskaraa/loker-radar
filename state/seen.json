@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798425720.5424101,
-  "linkedin": 1798425241.1633162
+  "kalibrr": 1798425840.6163948,
+  "linkedin": 1798425840.6163948
  },
  "last_run": {
-  "at": "2026-12-28T02:42:00.542388+00:00",
+  "at": "2026-12-28T02:44:00.616370+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 3,
+  "passed_filter": 5,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -180,32 +181,31 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-28T02:42:00.542388+00:00",
+   "at": "2026-12-28T02:44:00.616370+00:00",
    "error": "",
    "fetched": 282,
    "newest_posted": "2026-12-24T09:46:57.426259+00:00",
    "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
    "sample_titles": [
-    "Purchasing Intern",
     "Finance Intern",
     "HR Intern",
+    "Purchasing Intern",
     "Recruitment Intern",
     "Accounting Intern"
    ],
-   "unique_ids": 276
+   "unique_ids": 275
   },
   "linkedin": {
-   "at": "2026-12-28T02:34:01.163294+00:00",
+   "at": "2026-12-28T02:44:00.616370+00:00",
    "error": "",
-   "fetched": 3,
+   "fetched": 2,
    "newest_posted": "2026-12-28",
    "oldest_posted": "2026-12-27",
    "sample_titles": [
-    "Full Stack Developer Intern",
     "IT Intern (Jatim & Madura)",
-    "Quality Assurance - QA Engineer (Internship)"
+    "Full Stack Developer Intern"
    ],
-   "unique_ids": 3
+   "unique_ids": 2
   }
  }
 }
