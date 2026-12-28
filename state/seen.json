@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798442539.1489556,
-  "linkedin": 1798442058.2181346
+  "kalibrr": 1798442658.4364908,
+  "linkedin": 1798442658.4364908
  },
  "last_run": {
-  "at": "2026-12-28T07:22:19.148939+00:00",
+  "at": "2026-12-28T07:24:18.436476+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 3,
+  "passed_filter": 5,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -180,7 +181,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-28T07:22:19.148939+00:00",
+   "at": "2026-12-28T07:24:18.436476+00:00",
    "error": "",
    "fetched": 282,
    "newest_posted": "2026-12-28T06:14:37.445563+00:00",
@@ -192,20 +193,22 @@
     "Accounting Intern",
     "Brand Communication Intern"
    ],
-   "unique_ids": 278
+   "unique_ids": 226
   },
   "linkedin": {
-   "at": "2026-12-28T07:14:18.218117+00:00",
+   "at": "2026-12-28T07:24:18.436476+00:00",
    "error": "",
-   "fetched": 3,
+   "fetched": 7,
    "newest_posted": "2026-12-28",
-   "oldest_posted": "2026-12-28",
+   "oldest_posted": "2026-12-27",
    "sample_titles": [
     "IT Intern (Jatim & Madura)",
-    "Production Intern",
-    "Accountant Tax Intern"
+    "L1 Support Engineer Intern",
+    "Quality Assurance - QA Engineer (Internship)",
+    "Fullstack Developer",
+    "Information Technology Network Support"
    ],
-   "unique_ids": 3
+   "unique_ids": 7
   }
  }
 }
