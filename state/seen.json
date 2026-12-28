@@ -15,17 +15,16 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798443858.7496972,
+  "kalibrr": 1798443978.4229834,
   "linkedin": 1798443858.7496972
  },
  "last_run": {
-  "at": "2026-12-28T07:44:18.749678+00:00",
+  "at": "2026-12-28T07:46:18.422968+00:00",
   "checked": [
-   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 4,
+  "passed_filter": 3,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -181,7 +180,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-28T07:44:18.749678+00:00",
+   "at": "2026-12-28T07:46:18.422968+00:00",
    "error": "",
    "fetched": 282,
    "newest_posted": "2026-12-28T06:14:37.445563+00:00",
@@ -193,7 +192,7 @@
     "Accounting Intern",
     "Brand Communication Intern"
    ],
-   "unique_ids": 274
+   "unique_ids": 276
   },
   "linkedin": {
    "at": "2026-12-28T07:44:18.749678+00:00",
