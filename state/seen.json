@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798443738.8441243,
-  "linkedin": 1798443259.123744
+  "kalibrr": 1798443858.7496972,
+  "linkedin": 1798443858.7496972
  },
  "last_run": {
-  "at": "2026-12-28T07:42:18.844110+00:00",
+  "at": "2026-12-28T07:44:18.749678+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 3,
+  "passed_filter": 4,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -180,7 +181,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-28T07:42:18.844110+00:00",
+   "at": "2026-12-28T07:44:18.749678+00:00",
    "error": "",
    "fetched": 282,
    "newest_posted": "2026-12-28T06:14:37.445563+00:00",
@@ -192,21 +193,20 @@
     "Accounting Intern",
     "Brand Communication Intern"
    ],
-   "unique_ids": 277
+   "unique_ids": 274
   },
   "linkedin": {
-   "at": "2026-12-28T07:34:19.123711+00:00",
+   "at": "2026-12-28T07:44:18.749678+00:00",
    "error": "",
-   "fetched": 4,
+   "fetched": 3,
    "newest_posted": "2026-12-28",
    "oldest_posted": "2026-12-28",
    "sample_titles": [
     "IT Intern (Jatim & Madura)",
-    "Junior Developer",
-    "Quality Assurance - QA Engineer (Internship)",
-    "L1 Support Engineer Intern"
+    "Production Intern",
+    "Accountant Tax Intern"
    ],
-   "unique_ids": 4
+   "unique_ids": 3
   }
  }
 }
