@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798469555.7153685,
-  "linkedin": 1798469074.6083448
+  "kalibrr": 1798469675.2870986,
+  "linkedin": 1798469675.2870986
  },
  "last_run": {
-  "at": "2026-12-28T14:52:35.715346+00:00",
+  "at": "2026-12-28T14:54:35.287082+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 3,
+  "passed_filter": 6,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -32,7 +33,7 @@
   "kalibrr:intern": {
    "count": 260,
    "n": 260,
-   "newest": "2026-12-28T10:25:57.847370+00:00",
+   "newest": "2026-12-28T09:25:07.688799+00:00",
    "pages": 6
   },
   "kalibrr:magang": {
@@ -182,10 +183,10 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-28T14:52:35.715346+00:00",
+   "at": "2026-12-28T14:54:35.287082+00:00",
    "error": "",
    "fetched": 285,
-   "newest_posted": "2026-12-28T10:25:57.847370+00:00",
+   "newest_posted": "2026-12-28T09:25:07.688799+00:00",
    "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
    "sample_titles": [
     "Finance Intern",
@@ -194,20 +195,20 @@
     "Accounting Intern",
     "Brand Communication Intern"
    ],
-   "unique_ids": 243
+   "unique_ids": 270
   },
   "linkedin": {
-   "at": "2026-12-28T14:44:34.608326+00:00",
+   "at": "2026-12-28T14:54:35.287082+00:00",
    "error": "",
    "fetched": 10,
    "newest_posted": "2026-12-28",
    "oldest_posted": "2026-12-28",
    "sample_titles": [
-    "Global Chain Intern",
-    "Project Management Support Ethical Intern - KFA",
-    "Operations Excellence Intern",
+    "IT Intern (Jatim & Madura)",
+    "L1 Support Engineer Intern",
     "Accommodation Connectivity Intern",
-    "Intern"
+    "Quality Assurance - QA Engineer (Internship)",
+    "Tencent Cloud Business Development Intern (Indonesia Market)"
    ],
    "unique_ids": 10
   }
