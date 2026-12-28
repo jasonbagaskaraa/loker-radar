@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798448538.3350654,
-  "linkedin": 1798448059.1563463
+  "kalibrr": 1798448658.4576697,
+  "linkedin": 1798448658.4576697
  },
  "last_run": {
-  "at": "2026-12-28T09:02:18.335050+00:00",
+  "at": "2026-12-28T09:04:18.457655+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
-  "matched_new": 0,
-  "passed_filter": 3,
+  "matched_new": 1,
+  "passed_filter": 6,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -110,6 +111,7 @@
   "LinkedIn:4505535524": "2026-12-28T01:34:00.116378+00:00",
   "LinkedIn:4505619353": "2026-12-23T05:05:56.069052+00:00",
   "LinkedIn:4506106002": "2026-12-23T18:57:00.478464+00:00",
+  "LinkedIn:4506688494": "2026-12-28T09:04:18.457655+00:00",
   "x:ai administrative intern paid internship|hithink technology indonesia": "2026-12-16T07:59:23.220535+00:00",
   "x:ai application engineering intern|cloudmile": "2026-12-10T07:13:02.282117+00:00",
   "x:ai content creator paid intern|asa indonesia": "2026-12-08T10:51:20.234040+00:00",
@@ -173,6 +175,7 @@
   "x:tencent cloud 2028 bright star program product solution architect intern edge networking|tencent": "2026-12-21T13:23:54.313315+00:00",
   "x:tencent cloud 2028 bright star program product solution architect intern mpaas|tencent": "2026-12-21T13:33:54.446848+00:00",
   "x:tencent cloud ai native solution architecture intern 6 months indonesia|tencent": "2026-12-04T13:43:45.595516+00:00",
+  "x:tencent cloud business development intern indonesia market|tencent": "2026-12-28T09:04:18.457655+00:00",
   "x:tencent cloud solution architecture intern gen ai cloud indoensia|tencent": "2026-12-21T15:53:55.103776+00:00",
   "x:test engineer intern|flip": "2026-12-22T02:54:25.445454+00:00",
   "x:test engineer intern|qwiik": "2026-12-05T16:28:49.377148+00:00",
@@ -180,7 +183,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-28T09:02:18.335050+00:00",
+   "at": "2026-12-28T09:04:18.457655+00:00",
    "error": "",
    "fetched": 284,
    "newest_posted": "2026-12-28T09:00:52.787632+00:00",
@@ -195,19 +198,19 @@
    "unique_ids": 279
   },
   "linkedin": {
-   "at": "2026-12-28T08:54:19.156330+00:00",
+   "at": "2026-12-28T09:04:18.457655+00:00",
    "error": "",
-   "fetched": 10,
+   "fetched": 5,
    "newest_posted": "2026-12-28",
-   "oldest_posted": "2026-12-27",
+   "oldest_posted": "2026-12-28",
    "sample_titles": [
     "IT Intern (Jatim & Madura)",
-    "L1 Support Engineer Intern",
+    "Junior Developer",
+    "Tencent Cloud Business Development Intern (Indonesia Market)",
     "Quality Assurance - QA Engineer (Internship)",
-    "Fullstack Developer",
-    "CRM Internship"
+    "L1 Support Engineer Intern"
    ],
-   "unique_ids": 10
+   "unique_ids": 5
   }
  }
 }
