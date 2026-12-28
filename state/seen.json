@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798492972.7095456,
-  "linkedin": 1798492493.1071064
+  "kalibrr": 1798493092.664238,
+  "linkedin": 1798493092.664238
  },
  "last_run": {
-  "at": "2026-12-28T21:22:52.709527+00:00",
+  "at": "2026-12-28T21:24:52.664218+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -182,7 +183,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-28T21:22:52.709527+00:00",
+   "at": "2026-12-28T21:24:52.664218+00:00",
    "error": "",
    "fetched": 284,
    "newest_posted": "2026-12-28T10:25:57.847370+00:00",
@@ -194,22 +195,16 @@
     "Accounting Intern",
     "Brand Communication Intern"
    ],
-   "unique_ids": 277
+   "unique_ids": 267
   },
   "linkedin": {
-   "at": "2026-12-28T21:14:53.107081+00:00",
-   "error": "",
-   "fetched": 10,
-   "newest_posted": "2026-12-28",
-   "oldest_posted": "2026-12-28",
-   "sample_titles": [
-    "Global Chain Intern",
-    "Project Management Support Ethical Intern - KFA",
-    "Operations Excellence Intern",
-    "Accommodation Connectivity Intern",
-    "Intern"
-   ],
-   "unique_ids": 10
+   "at": "2026-12-28T21:24:52.664218+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
