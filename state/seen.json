@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798440138.8693175,
-  "linkedin": 1798439641.2811923
+  "kalibrr": 1798440259.0765324,
+  "linkedin": 1798440259.0765324
  },
  "last_run": {
-  "at": "2026-12-28T06:42:18.869296+00:00",
+  "at": "2026-12-28T06:44:19.076516+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 3,
+  "passed_filter": 4,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -180,7 +181,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-28T06:42:18.869296+00:00",
+   "at": "2026-12-28T06:44:19.076516+00:00",
    "error": "",
    "fetched": 283,
    "newest_posted": "2026-12-28T06:14:37.445563+00:00",
@@ -192,18 +193,18 @@
     "Recruitment Intern",
     "Accounting Intern"
    ],
-   "unique_ids": 278
+   "unique_ids": 264
   },
   "linkedin": {
-   "at": "2026-12-28T06:34:01.281154+00:00",
+   "at": "2026-12-28T06:44:19.076516+00:00",
    "error": "",
    "fetched": 3,
    "newest_posted": "2026-12-28",
    "oldest_posted": "2026-12-28",
    "sample_titles": [
     "IT Intern (Jatim & Madura)",
-    "Junior Developer",
-    "Quality Assurance - QA Engineer (Internship)"
+    "Production Intern",
+    "Accountant Tax Intern"
    ],
    "unique_ids": 3
   }
