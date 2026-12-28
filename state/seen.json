@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798422719.5433266,
-  "linkedin": 1798422239.9931242
+  "kalibrr": 1798422839.9218824,
+  "linkedin": 1798422839.9218824
  },
  "last_run": {
-  "at": "2026-12-28T01:51:59.543305+00:00",
+  "at": "2026-12-28T01:53:59.921859+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -180,31 +181,28 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-28T01:51:59.543305+00:00",
+   "at": "2026-12-28T01:53:59.921859+00:00",
    "error": "",
    "fetched": 282,
    "newest_posted": "2026-12-24T09:46:57.426259+00:00",
-   "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
+   "oldest_posted": "2026-02-20T02:33:25.418814+00:00",
    "sample_titles": [
-    "Purchasing Intern",
     "Finance Intern",
     "HR Intern",
+    "Purchasing Intern",
     "Recruitment Intern",
     "Accounting Intern"
    ],
-   "unique_ids": 256
+   "unique_ids": 255
   },
   "linkedin": {
-   "at": "2026-12-28T01:43:59.993103+00:00",
-   "error": "",
-   "fetched": 2,
-   "newest_posted": "2026-12-28",
-   "oldest_posted": "2026-12-27",
-   "sample_titles": [
-    "IT Intern (Jatim & Madura)",
-    "Full Stack Developer Intern"
-   ],
-   "unique_ids": 2
+   "at": "2026-12-28T01:53:59.921859+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
