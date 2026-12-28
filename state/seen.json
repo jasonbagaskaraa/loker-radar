@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798450339.1360092,
-  "linkedin": 1798449858.553418
+  "kalibrr": 1798450459.1582901,
+  "linkedin": 1798450459.1582901
  },
  "last_run": {
-  "at": "2026-12-28T09:32:19.135991+00:00",
+  "at": "2026-12-28T09:34:19.158271+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 3,
+  "passed_filter": 6,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -32,7 +33,7 @@
   "kalibrr:intern": {
    "count": 260,
    "n": 260,
-   "newest": "2026-12-28T09:25:07.688799+00:00",
+   "newest": "2026-12-28T09:00:52.787632+00:00",
    "pages": 6
   },
   "kalibrr:magang": {
@@ -182,10 +183,10 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-28T09:32:19.135991+00:00",
+   "at": "2026-12-28T09:34:19.158271+00:00",
    "error": "",
    "fetched": 285,
-   "newest_posted": "2026-12-28T09:25:07.688799+00:00",
+   "newest_posted": "2026-12-28T09:00:52.787632+00:00",
    "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
    "sample_titles": [
     "Finance Intern",
@@ -194,22 +195,22 @@
     "Accounting Intern",
     "Brand Communication Intern"
    ],
-   "unique_ids": 278
+   "unique_ids": 236
   },
   "linkedin": {
-   "at": "2026-12-28T09:24:18.553401+00:00",
+   "at": "2026-12-28T09:34:19.158271+00:00",
    "error": "",
-   "fetched": 10,
+   "fetched": 5,
    "newest_posted": "2026-12-28",
-   "oldest_posted": "2026-12-27",
+   "oldest_posted": "2026-12-28",
    "sample_titles": [
     "IT Intern (Jatim & Madura)",
-    "L1 Support Engineer Intern",
+    "Junior Developer",
+    "Tencent Cloud Business Development Intern (Indonesia Market)",
     "Quality Assurance - QA Engineer (Internship)",
-    "Fullstack Developer",
-    "Tencent Cloud Business Development Intern (Indonesia Market)"
+    "L1 Support Engineer Intern"
    ],
-   "unique_ids": 10
+   "unique_ids": 5
   }
  }
 }
