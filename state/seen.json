@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798440738.6000996,
-  "linkedin": 1798440259.0765324
+  "kalibrr": 1798440858.6422844,
+  "linkedin": 1798440858.6422844
  },
  "last_run": {
-  "at": "2026-12-28T06:52:18.600085+00:00",
+  "at": "2026-12-28T06:54:18.642270+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 3,
+  "passed_filter": 5,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -180,32 +181,34 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-28T06:52:18.600085+00:00",
+   "at": "2026-12-28T06:54:18.642270+00:00",
    "error": "",
    "fetched": 283,
    "newest_posted": "2026-12-28T06:14:37.445563+00:00",
    "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
    "sample_titles": [
-    "Purchasing Intern",
-    "Finance Intern",
     "HR Intern",
+    "Finance Intern",
+    "Purchasing Intern",
     "Recruitment Intern",
     "Accounting Intern"
    ],
-   "unique_ids": 277
+   "unique_ids": 278
   },
   "linkedin": {
-   "at": "2026-12-28T06:44:19.076516+00:00",
+   "at": "2026-12-28T06:54:18.642270+00:00",
    "error": "",
-   "fetched": 3,
+   "fetched": 5,
    "newest_posted": "2026-12-28",
-   "oldest_posted": "2026-12-28",
+   "oldest_posted": "2026-12-27",
    "sample_titles": [
     "IT Intern (Jatim & Madura)",
-    "Production Intern",
-    "Accountant Tax Intern"
+    "Quality Assurance - QA Engineer (Internship)",
+    "Fullstack Developer",
+    "Information Technology Network Support",
+    "Junior Business Analyst (Jakarta, ID)"
    ],
-   "unique_ids": 3
+   "unique_ids": 5
   }
  }
 }
