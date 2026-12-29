@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798542809.606136,
-  "linkedin": 1798542329.2589753
+  "kalibrr": 1798542929.661817,
+  "linkedin": 1798542929.661817
  },
  "last_run": {
-  "at": "2026-12-29T11:13:29.606124+00:00",
+  "at": "2026-12-29T11:15:29.661804+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -184,7 +185,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-29T11:13:29.606124+00:00",
+   "at": "2026-12-29T11:15:29.661804+00:00",
    "error": "",
    "fetched": 292,
    "newest_posted": "2026-12-29T10:29:52.885115+00:00",
@@ -199,19 +200,13 @@
    "unique_ids": 286
   },
   "linkedin": {
-   "at": "2026-12-29T11:05:29.258962+00:00",
-   "error": "",
-   "fetched": 7,
-   "newest_posted": "2026-12-29",
-   "oldest_posted": "2026-12-28",
-   "sample_titles": [
-    "Accommodation Connectivity Intern",
-    "Product Architecture Intern(A134893)",
-    "WE'RE HIRING! JOIN OUR TEAM IN YOGYAKARTA",
-    "UX Designer Intern, Agentic Design and Development",
-    "Solutions Consultant Intern(A02279)"
-   ],
-   "unique_ids": 7
+   "at": "2026-12-29T11:15:29.661804+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
