@@ -15,12 +15,13 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798539209.5200732,
-  "linkedin": 1798538729.663474
+  "kalibrr": 1798539330.0631247,
+  "linkedin": 1798539330.0631247
  },
  "last_run": {
-  "at": "2026-12-29T10:13:29.520061+00:00",
+  "at": "2026-12-29T10:15:30.063108+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -184,7 +185,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-29T10:13:29.520061+00:00",
+   "at": "2026-12-29T10:15:30.063108+00:00",
    "error": "",
    "fetched": 290,
    "newest_posted": "2026-12-29T09:18:03.011458+00:00",
@@ -196,22 +197,22 @@
     "Accounting Intern",
     "Influencer Marketing Intern"
    ],
-   "unique_ids": 285
+   "unique_ids": 284
   },
   "linkedin": {
-   "at": "2026-12-29T10:05:29.663459+00:00",
+   "at": "2026-12-29T10:15:30.063108+00:00",
    "error": "",
-   "fetched": 7,
+   "fetched": 10,
    "newest_posted": "2026-12-29",
    "oldest_posted": "2026-12-28",
    "sample_titles": [
-    "Accommodation Connectivity Intern",
     "Product Architecture Intern(A134893)",
-    "WE'RE HIRING! JOIN OUR TEAM IN YOGYAKARTA",
-    "UX Designer Intern, Agentic Design and Development",
-    "Solutions Consultant Intern(A02279)"
+    "Global Chain Intern",
+    "Project Management Support Ethical Intern - KFA",
+    "Solutions Consultant Intern(A02279)",
+    "Data Analytics Executive"
    ],
-   "unique_ids": 7
+   "unique_ids": 10
   }
  }
 }
