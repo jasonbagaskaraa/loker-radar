@@ -15,11 +15,11 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798522272.245018,
+  "kalibrr": 1798522392.2395744,
   "linkedin": 1798521913.104669
  },
  "last_run": {
-  "at": "2026-12-29T05:31:12.244999+00:00",
+  "at": "2026-12-29T05:33:12.239556+00:00",
   "checked": [
    "kalibrr"
   ],
@@ -184,7 +184,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-29T05:31:12.244999+00:00",
+   "at": "2026-12-29T05:33:12.239556+00:00",
    "error": "",
    "fetched": 290,
    "newest_posted": "2026-12-29T04:26:41.461441+00:00",
@@ -194,9 +194,9 @@
     "HR Intern",
     "Recruitment Intern",
     "Accounting Intern",
-    "Influencer Marketing Intern"
+    "Employer Branding Intern"
    ],
-   "unique_ids": 286
+   "unique_ids": 242
   },
   "linkedin": {
    "at": "2026-12-29T05:25:13.104648+00:00",
