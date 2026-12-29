@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798527808.220442,
-  "linkedin": 1798527328.370491
+  "kalibrr": 1798527928.2674458,
+  "linkedin": 1798527928.2674458
  },
  "last_run": {
-  "at": "2026-12-29T07:03:28.220426+00:00",
+  "at": "2026-12-29T07:05:28.267425+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 3,
+  "passed_filter": 5,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -32,7 +33,7 @@
   "kalibrr:intern": {
    "count": 266,
    "n": 266,
-   "newest": "2026-12-29T04:26:41.461441+00:00",
+   "newest": "2026-12-29T07:03:29.226073+00:00",
    "pages": 6
   },
   "kalibrr:magang": {
@@ -184,34 +185,34 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-29T07:03:28.220426+00:00",
+   "at": "2026-12-29T07:05:28.267425+00:00",
    "error": "",
    "fetched": 291,
-   "newest_posted": "2026-12-29T04:26:41.461441+00:00",
+   "newest_posted": "2026-12-29T07:03:29.226073+00:00",
    "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
    "sample_titles": [
     "Finance Intern",
     "HR Intern",
     "Recruitment Intern",
     "Accounting Intern",
-    "Employer Branding Intern"
+    "Influencer Marketing Intern"
    ],
    "unique_ids": 285
   },
   "linkedin": {
-   "at": "2026-12-29T06:55:28.370470+00:00",
+   "at": "2026-12-29T07:05:28.267425+00:00",
    "error": "",
-   "fetched": 10,
+   "fetched": 7,
    "newest_posted": "2026-12-29",
    "oldest_posted": "2026-12-28",
    "sample_titles": [
-    "IT Helpdesk Intern(A176753)",
     "Accommodation Connectivity Intern",
+    "Product Architecture Intern(A134893)",
+    "UX Designer Intern, Agentic Design and Development",
     "Solutions Consultant Intern(A02279)",
-    "QA Tester & Technical Writer Intern",
-    "UX Designer Intern, Agentic Design and Development"
+    "QA Tester & Technical Writer Intern"
    ],
-   "unique_ids": 10
+   "unique_ids": 7
   }
  }
 }
