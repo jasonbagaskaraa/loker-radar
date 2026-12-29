@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798545227.842387,
-  "linkedin": 1798544747.8831434
+  "kalibrr": 1798545347.4941921,
+  "linkedin": 1798545347.4941921
  },
  "last_run": {
-  "at": "2026-12-29T11:53:47.842371+00:00",
+  "at": "2026-12-29T11:55:47.494177+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 4,
+  "passed_filter": 6,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -184,7 +185,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-29T11:53:47.842371+00:00",
+   "at": "2026-12-29T11:55:47.494177+00:00",
    "error": "",
    "fetched": 292,
    "newest_posted": "2026-12-29T10:29:52.885115+00:00",
@@ -196,20 +197,20 @@
     "Accounting Intern",
     "Influencer Marketing Intern"
    ],
-   "unique_ids": 283
+   "unique_ids": 284
   },
   "linkedin": {
-   "at": "2026-12-29T11:45:47.883128+00:00",
+   "at": "2026-12-29T11:55:47.494177+00:00",
    "error": "",
    "fetched": 10,
    "newest_posted": "2026-12-29",
-   "oldest_posted": "2026-12-28",
+   "oldest_posted": "2026-12-29",
    "sample_titles": [
-    "Product Architecture Intern(A134893)",
-    "Procurement Analyst Intern",
-    "Actuarial Modelling Intern",
-    "Project Management Support Ethical Intern - KFA",
-    "Solutions Consultant Intern(A02279)"
+    "IT Helpdesk Intern(A176753)",
+    "Solutions Consultant Intern(A02279)",
+    "QA Tester & Technical Writer Intern",
+    "Website Optimization Internship",
+    "UX Designer Intern, Agentic Design and Development"
    ],
    "unique_ids": 10
   }
