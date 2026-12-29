@@ -15,11 +15,11 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798511952.9031382,
+  "kalibrr": 1798512072.752098,
   "linkedin": 1798511712.8870509
  },
  "last_run": {
-  "at": "2026-12-29T02:39:12.903118+00:00",
+  "at": "2026-12-29T02:41:12.752079+00:00",
   "checked": [
    "kalibrr"
   ],
@@ -30,9 +30,9 @@
  },
  "query_diag": {
   "kalibrr:intern": {
-   "count": 261,
-   "n": 261,
-   "newest": "2026-12-29T02:29:56.771182+00:00",
+   "count": 262,
+   "n": 262,
+   "newest": "2026-12-29T02:40:38.023378+00:00",
    "pages": 6
   },
   "kalibrr:magang": {
@@ -182,10 +182,10 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-29T02:39:12.903118+00:00",
+   "at": "2026-12-29T02:41:12.752079+00:00",
    "error": "",
-   "fetched": 286,
-   "newest_posted": "2026-12-29T02:29:56.771182+00:00",
+   "fetched": 287,
+   "newest_posted": "2026-12-29T02:40:38.023378+00:00",
    "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
    "sample_titles": [
     "Finance Intern",
@@ -194,7 +194,7 @@
     "Accounting Intern",
     "Influencer Marketing Intern"
    ],
-   "unique_ids": 279
+   "unique_ids": 283
   },
   "linkedin": {
    "at": "2026-12-29T02:35:12.887029+00:00",
