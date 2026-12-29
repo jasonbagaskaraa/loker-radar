@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798563827.6301203,
-  "linkedin": 1798563347.4565797
+  "kalibrr": 1798563947.6060135,
+  "linkedin": 1798563947.6060135
  },
  "last_run": {
-  "at": "2026-12-29T17:03:47.630104+00:00",
+  "at": "2026-12-29T17:05:47.605997+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -184,7 +185,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-29T17:03:47.630104+00:00",
+   "at": "2026-12-29T17:05:47.605997+00:00",
    "error": "",
    "fetched": 292,
    "newest_posted": "2026-12-29T10:29:52.885115+00:00",
@@ -196,22 +197,16 @@
     "Accounting Intern",
     "Influencer Marketing Intern"
    ],
-   "unique_ids": 287
+   "unique_ids": 270
   },
   "linkedin": {
-   "at": "2026-12-29T16:55:47.456563+00:00",
-   "error": "",
-   "fetched": 10,
-   "newest_posted": "2026-12-29",
-   "oldest_posted": "2026-12-29",
-   "sample_titles": [
-    "IT Helpdesk Intern(A176753)",
-    "Solutions Consultant Intern(A02279)",
-    "QA Tester & Technical Writer Intern",
-    "Website Optimization Internship",
-    "UX Designer Intern, Agentic Design and Development"
-   ],
-   "unique_ids": 10
+   "at": "2026-12-29T17:05:47.605997+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
