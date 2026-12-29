@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 1,
+   "fails": 2,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798569247.1444626,
-  "linkedin": 1798568766.707126
+  "kalibrr": 1798569366.5652912,
+  "linkedin": 1798569366.5652912
  },
  "last_run": {
-  "at": "2026-12-29T18:34:07.144441+00:00",
+  "at": "2026-12-29T18:36:06.565269+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -184,7 +185,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-29T18:34:07.144441+00:00",
+   "at": "2026-12-29T18:36:06.565269+00:00",
    "error": "",
    "fetched": 269,
    "newest_posted": "2026-12-29T10:29:52.885115+00:00",
@@ -196,10 +197,10 @@
     "Influencer Marketing Intern",
     "Brand Communication Intern"
    ],
-   "unique_ids": 219
+   "unique_ids": 264
   },
   "linkedin": {
-   "at": "2026-12-29T18:26:06.707105+00:00",
+   "at": "2026-12-29T18:36:06.565269+00:00",
    "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
    "fetched": 0,
    "newest_posted": "",
