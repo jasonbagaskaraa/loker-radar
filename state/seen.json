@@ -5,7 +5,7 @@
    "warned": false
   },
   "kalibrr": {
-   "fails": 1,
+   "fails": 0,
    "warned": false
   },
   "linkedin": {
@@ -15,16 +15,16 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798549067.3538558,
+  "kalibrr": 1798549187.2116241,
   "linkedin": 1798548947.7897084
  },
  "last_run": {
-  "at": "2026-12-29T12:57:47.353839+00:00",
+  "at": "2026-12-29T12:59:47.211609+00:00",
   "checked": [
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 0,
+  "passed_filter": 4,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -184,13 +184,19 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-29T12:57:47.353839+00:00",
-   "error": "HTTP 521 dari https://www.kalibrr.com/kjs/job_board/search?limit=50&offset=0&text=intern&count",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "at": "2026-12-29T12:59:47.211609+00:00",
+   "error": "",
+   "fetched": 292,
+   "newest_posted": "2026-12-29T10:29:52.885115+00:00",
+   "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
+   "sample_titles": [
+    "Finance Intern",
+    "HR Intern",
+    "Recruitment Intern",
+    "Accounting Intern",
+    "Influencer Marketing Intern"
+   ],
+   "unique_ids": 248
   },
   "linkedin": {
    "at": "2026-12-29T12:55:47.789693+00:00",
