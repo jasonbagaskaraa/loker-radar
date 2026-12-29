@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798528409.100643,
-  "linkedin": 1798527928.2674458
+  "kalibrr": 1798528528.42444,
+  "linkedin": 1798528528.42444
  },
  "last_run": {
-  "at": "2026-12-29T07:13:29.100626+00:00",
+  "at": "2026-12-29T07:15:28.424422+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -184,7 +185,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-29T07:13:29.100626+00:00",
+   "at": "2026-12-29T07:15:28.424422+00:00",
    "error": "",
    "fetched": 291,
    "newest_posted": "2026-12-29T07:03:29.226073+00:00",
@@ -194,24 +195,18 @@
     "Finance Intern",
     "Recruitment Intern",
     "Accounting Intern",
-    "Employer Branding Intern"
+    "Influencer Marketing Intern"
    ],
-   "unique_ids": 285
+   "unique_ids": 287
   },
   "linkedin": {
-   "at": "2026-12-29T07:05:28.267425+00:00",
-   "error": "",
-   "fetched": 7,
-   "newest_posted": "2026-12-29",
-   "oldest_posted": "2026-12-28",
-   "sample_titles": [
-    "Accommodation Connectivity Intern",
-    "Product Architecture Intern(A134893)",
-    "UX Designer Intern, Agentic Design and Development",
-    "Solutions Consultant Intern(A02279)",
-    "QA Tester & Technical Writer Intern"
-   ],
-   "unique_ids": 7
+   "at": "2026-12-29T07:15:28.424422+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
