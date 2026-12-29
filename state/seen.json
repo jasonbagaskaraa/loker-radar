@@ -15,12 +15,13 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798559028.0058217,
-  "linkedin": 1798558547.6761334
+  "kalibrr": 1798559147.4946887,
+  "linkedin": 1798559147.4946887
  },
  "last_run": {
-  "at": "2026-12-29T15:43:48.005790+00:00",
+  "at": "2026-12-29T15:45:47.494670+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -184,7 +185,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-29T15:43:48.005790+00:00",
+   "at": "2026-12-29T15:45:47.494670+00:00",
    "error": "",
    "fetched": 292,
    "newest_posted": "2026-12-29T10:29:52.885115+00:00",
@@ -196,22 +197,22 @@
     "Accounting Intern",
     "Influencer Marketing Intern"
    ],
-   "unique_ids": 238
+   "unique_ids": 249
   },
   "linkedin": {
-   "at": "2026-12-29T15:35:47.676118+00:00",
+   "at": "2026-12-29T15:45:47.494670+00:00",
    "error": "",
-   "fetched": 7,
+   "fetched": 10,
    "newest_posted": "2026-12-29",
    "oldest_posted": "2026-12-29",
    "sample_titles": [
     "Product Architecture Intern(A134893)",
-    "WE'RE HIRING! JOIN OUR TEAM IN YOGYAKARTA",
-    "UX Designer Intern, Agentic Design and Development",
+    "Procurement Analyst Intern",
+    "Actuarial Modelling Intern",
     "Solutions Consultant Intern(A02279)",
-    "Software Engineer"
+    "Data Analytics Executive"
    ],
-   "unique_ids": 7
+   "unique_ids": 10
   }
  }
 }
