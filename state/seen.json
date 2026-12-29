@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798512792.5975683,
-  "linkedin": 1798512312.5726564
+  "kalibrr": 1798512912.7947063,
+  "linkedin": 1798512912.7947063
  },
  "last_run": {
-  "at": "2026-12-29T02:53:12.597549+00:00",
+  "at": "2026-12-29T02:55:12.794687+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 3,
+  "passed_filter": 4,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -182,7 +183,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-29T02:53:12.597549+00:00",
+   "at": "2026-12-29T02:55:12.794687+00:00",
    "error": "",
    "fetched": 288,
    "newest_posted": "2026-12-29T02:44:00.930307+00:00",
@@ -194,20 +195,20 @@
     "Accounting Intern",
     "Influencer Marketing Intern"
    ],
-   "unique_ids": 268
+   "unique_ids": 282
   },
   "linkedin": {
-   "at": "2026-12-29T02:45:12.572637+00:00",
+   "at": "2026-12-29T02:55:12.794687+00:00",
    "error": "",
    "fetched": 10,
    "newest_posted": "2026-12-29",
    "oldest_posted": "2026-12-28",
    "sample_titles": [
-    "Global Chain Intern",
-    "Project Management Support Ethical Intern - KFA",
-    "Operations Excellence Intern",
     "Accommodation Connectivity Intern",
-    "Intern"
+    "Information Technology Operations Engineer",
+    "Tencent Cloud Business Development Intern (Indonesia Market)",
+    "Global Chain Intern",
+    "Apprenticeship - Digital Marketing"
    ],
    "unique_ids": 10
   }
