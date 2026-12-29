@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798513393.114169,
-  "linkedin": 1798512912.7947063
+  "kalibrr": 1798513512.7627075,
+  "linkedin": 1798513512.7627075
  },
  "last_run": {
-  "at": "2026-12-29T03:03:13.114148+00:00",
+  "at": "2026-12-29T03:05:12.762688+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -182,7 +183,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-29T03:03:13.114148+00:00",
+   "at": "2026-12-29T03:05:12.762688+00:00",
    "error": "",
    "fetched": 288,
    "newest_posted": "2026-12-29T02:44:00.930307+00:00",
@@ -194,22 +195,16 @@
     "Accounting Intern",
     "Influencer Marketing Intern"
    ],
-   "unique_ids": 283
+   "unique_ids": 268
   },
   "linkedin": {
-   "at": "2026-12-29T02:55:12.794687+00:00",
-   "error": "",
-   "fetched": 10,
-   "newest_posted": "2026-12-29",
-   "oldest_posted": "2026-12-28",
-   "sample_titles": [
-    "Accommodation Connectivity Intern",
-    "Information Technology Operations Engineer",
-    "Tencent Cloud Business Development Intern (Indonesia Market)",
-    "Global Chain Intern",
-    "Apprenticeship - Digital Marketing"
-   ],
-   "unique_ids": 10
+   "at": "2026-12-29T03:05:12.762688+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
