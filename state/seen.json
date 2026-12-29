@@ -15,24 +15,23 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798534530.058193,
+  "kalibrr": 1798534649.2258308,
   "linkedin": 1798534530.058193
  },
  "last_run": {
-  "at": "2026-12-29T08:55:30.058169+00:00",
+  "at": "2026-12-29T08:57:29.225810+00:00",
   "checked": [
-   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 6,
+  "passed_filter": 3,
   "profile_loaded": true,
   "skipped_old": 0
  },
  "query_diag": {
   "kalibrr:intern": {
-   "count": 266,
-   "n": 266,
+   "count": 264,
+   "n": 264,
    "newest": "2026-12-29T08:39:09.962697+00:00",
    "pages": 6
   },
@@ -185,9 +184,9 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-29T08:55:30.058169+00:00",
+   "at": "2026-12-29T08:57:29.225810+00:00",
    "error": "",
-   "fetched": 291,
+   "fetched": 289,
    "newest_posted": "2026-12-29T08:39:09.962697+00:00",
    "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
    "sample_titles": [
@@ -197,7 +196,7 @@
     "Accounting Intern",
     "Influencer Marketing Intern"
    ],
-   "unique_ids": 287
+   "unique_ids": 284
   },
   "linkedin": {
    "at": "2026-12-29T08:55:30.058169+00:00",
