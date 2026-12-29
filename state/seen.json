@@ -9,22 +9,23 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 1,
+   "fails": 0,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798562027.9101737,
-  "linkedin": 1798561547.5834303
+  "kalibrr": 1798562147.2267952,
+  "linkedin": 1798562147.2267952
  },
  "last_run": {
-  "at": "2026-12-29T16:33:47.910155+00:00",
+  "at": "2026-12-29T16:35:47.226778+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 4,
+  "passed_filter": 5,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -184,7 +185,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-29T16:33:47.910155+00:00",
+   "at": "2026-12-29T16:35:47.226778+00:00",
    "error": "",
    "fetched": 292,
    "newest_posted": "2026-12-29T10:29:52.885115+00:00",
@@ -196,16 +197,22 @@
     "Accounting Intern",
     "Influencer Marketing Intern"
    ],
-   "unique_ids": 239
+   "unique_ids": 272
   },
   "linkedin": {
-   "at": "2026-12-29T16:25:47.583415+00:00",
-   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "at": "2026-12-29T16:35:47.226778+00:00",
+   "error": "",
+   "fetched": 6,
+   "newest_posted": "2026-12-29",
+   "oldest_posted": "2026-12-29",
+   "sample_titles": [
+    "Product Architecture Intern(A134893)",
+    "UX Designer Intern, Agentic Design and Development",
+    "Solutions Consultant Intern(A02279)",
+    "Software Engineer",
+    "QA Tester & Technical Writer Intern"
+   ],
+   "unique_ids": 6
   }
  }
 }
