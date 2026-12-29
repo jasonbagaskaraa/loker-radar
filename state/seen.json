@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798507992.7023923,
-  "linkedin": 1798507512.9380255
+  "kalibrr": 1798508112.3302958,
+  "linkedin": 1798508112.3302958
  },
  "last_run": {
-  "at": "2026-12-29T01:33:12.702373+00:00",
+  "at": "2026-12-29T01:35:12.330277+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -182,7 +183,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-29T01:33:12.702373+00:00",
+   "at": "2026-12-29T01:35:12.330277+00:00",
    "error": "",
    "fetched": 284,
    "newest_posted": "2026-12-28T10:25:57.847370+00:00",
@@ -194,22 +195,16 @@
     "Accounting Intern",
     "Brand Communication Intern"
    ],
-   "unique_ids": 280
+   "unique_ids": 279
   },
   "linkedin": {
-   "at": "2026-12-29T01:25:12.938003+00:00",
-   "error": "",
-   "fetched": 10,
-   "newest_posted": "2026-12-28",
-   "oldest_posted": "2026-12-28",
-   "sample_titles": [
-    "Accommodation Connectivity Intern",
-    "Tencent Cloud Business Development Intern (Indonesia Market)",
-    "Global Chain Intern",
-    "Technical Support Engineer (L1)",
-    "Information Technology Network Support"
-   ],
-   "unique_ids": 10
+   "at": "2026-12-29T01:35:12.330277+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
