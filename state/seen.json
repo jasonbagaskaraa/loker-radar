@@ -15,12 +15,13 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798546427.2715788,
-  "linkedin": 1798545948.135938
+  "kalibrr": 1798546547.346324,
+  "linkedin": 1798546547.346324
  },
  "last_run": {
-  "at": "2026-12-29T12:13:47.271563+00:00",
+  "at": "2026-12-29T12:15:47.346307+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -184,7 +185,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-29T12:13:47.271563+00:00",
+   "at": "2026-12-29T12:15:47.346307+00:00",
    "error": "",
    "fetched": 292,
    "newest_posted": "2026-12-29T10:29:52.885115+00:00",
@@ -196,22 +197,22 @@
     "Accounting Intern",
     "Influencer Marketing Intern"
    ],
-   "unique_ids": 287
+   "unique_ids": 273
   },
   "linkedin": {
-   "at": "2026-12-29T12:05:48.135921+00:00",
+   "at": "2026-12-29T12:15:47.346307+00:00",
    "error": "",
-   "fetched": 8,
+   "fetched": 10,
    "newest_posted": "2026-12-29",
-   "oldest_posted": "2026-12-28",
+   "oldest_posted": "2026-12-29",
    "sample_titles": [
-    "Accommodation Connectivity Intern",
     "Product Architecture Intern(A134893)",
-    "WE'RE HIRING! JOIN OUR TEAM IN YOGYAKARTA",
-    "UX Designer Intern, Agentic Design and Development",
-    "Solutions Consultant Intern(A02279)"
+    "Procurement Analyst Intern",
+    "Actuarial Modelling Intern",
+    "Solutions Consultant Intern(A02279)",
+    "Data Analytics Executive"
    ],
-   "unique_ids": 8
+   "unique_ids": 10
   }
  }
 }
