@@ -9,22 +9,23 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 1,
+   "fails": 0,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798520593.1010747,
-  "linkedin": 1798520112.7728753
+  "kalibrr": 1798520713.0850556,
+  "linkedin": 1798520713.0850556
  },
  "last_run": {
-  "at": "2026-12-29T05:03:13.101056+00:00",
+  "at": "2026-12-29T05:05:13.085034+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
-  "matched_new": 0,
-  "passed_filter": 3,
+  "matched_new": 1,
+  "passed_filter": 5,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -109,6 +110,7 @@
   "LinkedIn:4505533593": "2026-12-28T01:23:59.478359+00:00",
   "LinkedIn:4505535524": "2026-12-28T01:34:00.116378+00:00",
   "LinkedIn:4505619353": "2026-12-23T05:05:56.069052+00:00",
+  "LinkedIn:4505837450": "2026-12-29T05:05:13.085034+00:00",
   "LinkedIn:4506106002": "2026-12-23T18:57:00.478464+00:00",
   "LinkedIn:4506688494": "2026-12-28T09:04:18.457655+00:00",
   "x:ai administrative intern paid internship|hithink technology indonesia": "2026-12-16T07:59:23.220535+00:00",
@@ -158,6 +160,7 @@
   "x:operations intern virtual training data preparation|hm sampoerna": "2026-12-15T10:38:13.974724+00:00",
   "x:performance data management internship|bank digital bca bca digital": "2026-12-11T20:44:27.290410+00:00",
   "x:product intern user research data|tuntun sekuritas indonesia": "2026-12-11T08:43:55.264567+00:00",
+  "x:qa tester technical writer intern|nusantech": "2026-12-29T05:05:13.085034+00:00",
   "x:quality assurance internship|wahana meditek indonesia": "2026-12-17T04:20:02.476368+00:00",
   "x:quality assurance intern|dealls jobs mentoring": "2026-12-25T08:38:45.693698+00:00",
   "x:quality assurance qa engineer internship|gercepin hyper local services app": "2026-12-28T01:23:59.478359+00:00",
@@ -182,7 +185,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-29T05:03:13.101056+00:00",
+   "at": "2026-12-29T05:05:13.085034+00:00",
    "error": "",
    "fetched": 290,
    "newest_posted": "2026-12-29T04:26:41.461441+00:00",
@@ -191,19 +194,25 @@
     "Finance Intern",
     "HR Intern",
     "Recruitment Intern",
-    "Accounting Intern",
-    "Influencer Marketing Intern"
+    "Influencer Marketing Intern",
+    "Accounting Intern"
    ],
-   "unique_ids": 274
+   "unique_ids": 243
   },
   "linkedin": {
-   "at": "2026-12-29T04:55:12.772857+00:00",
-   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "at": "2026-12-29T05:05:13.085034+00:00",
+   "error": "",
+   "fetched": 8,
+   "newest_posted": "2026-12-29",
+   "oldest_posted": "2026-12-28",
+   "sample_titles": [
+    "Accommodation Connectivity Intern",
+    "Product Architecture Intern(A134893)",
+    "UX Designer Intern, Agentic Design and Development",
+    "Solutions Consultant Intern(A02279)",
+    "QA Tester & Technical Writer Intern"
+   ],
+   "unique_ids": 8
   }
  }
 }
