@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798556627.4361622,
-  "linkedin": 1798556147.6975806
+  "kalibrr": 1798556747.7997293,
+  "linkedin": 1798556747.7997293
  },
  "last_run": {
-  "at": "2026-12-29T15:03:47.436145+00:00",
+  "at": "2026-12-29T15:05:47.799707+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 4,
+  "passed_filter": 5,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -184,7 +185,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-29T15:03:47.436145+00:00",
+   "at": "2026-12-29T15:05:47.799707+00:00",
    "error": "",
    "fetched": 292,
    "newest_posted": "2026-12-29T10:29:52.885115+00:00",
@@ -196,22 +197,22 @@
     "Accounting Intern",
     "Influencer Marketing Intern"
    ],
-   "unique_ids": 240
+   "unique_ids": 254
   },
   "linkedin": {
-   "at": "2026-12-29T14:55:47.697557+00:00",
+   "at": "2026-12-29T15:05:47.799707+00:00",
    "error": "",
-   "fetched": 10,
+   "fetched": 7,
    "newest_posted": "2026-12-29",
    "oldest_posted": "2026-12-29",
    "sample_titles": [
-    "IT Helpdesk Intern(A176753)",
+    "Product Architecture Intern(A134893)",
+    "WE'RE HIRING! JOIN OUR TEAM IN YOGYAKARTA",
+    "UX Designer Intern, Agentic Design and Development",
     "Solutions Consultant Intern(A02279)",
-    "QA Tester & Technical Writer Intern",
-    "Website Optimization Internship",
-    "UX Designer Intern, Agentic Design and Development"
+    "Software Engineer"
    ],
-   "unique_ids": 10
+   "unique_ids": 7
   }
  }
 }
