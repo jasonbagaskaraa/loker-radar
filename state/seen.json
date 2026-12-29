@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798530808.6497667,
-  "linkedin": 1798530329.0356328
+  "kalibrr": 1798530928.7378724,
+  "linkedin": 1798530928.7378724
  },
  "last_run": {
-  "at": "2026-12-29T07:53:28.649746+00:00",
+  "at": "2026-12-29T07:55:28.737859+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -184,7 +185,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-29T07:53:28.649746+00:00",
+   "at": "2026-12-29T07:55:28.737859+00:00",
    "error": "",
    "fetched": 291,
    "newest_posted": "2026-12-29T07:03:29.226073+00:00",
@@ -196,22 +197,16 @@
     "Accounting Intern",
     "Influencer Marketing Intern"
    ],
-   "unique_ids": 270
+   "unique_ids": 250
   },
   "linkedin": {
-   "at": "2026-12-29T07:45:29.035618+00:00",
-   "error": "",
-   "fetched": 10,
-   "newest_posted": "2026-12-29",
-   "oldest_posted": "2026-12-28",
-   "sample_titles": [
-    "Product Architecture Intern(A134893)",
-    "Global Chain Intern",
-    "Project Management Support Ethical Intern - KFA",
-    "Solutions Consultant Intern(A02279)",
-    "Operations Excellence Intern"
-   ],
-   "unique_ids": 10
+   "at": "2026-12-29T07:55:28.737859+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
