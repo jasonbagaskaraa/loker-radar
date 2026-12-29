@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798522392.2395744,
-  "linkedin": 1798521913.104669
+  "kalibrr": 1798522512.5636446,
+  "linkedin": 1798522512.5636446
  },
  "last_run": {
-  "at": "2026-12-29T05:33:12.239556+00:00",
+  "at": "2026-12-29T05:35:12.563622+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 3,
+  "passed_filter": 5,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -184,7 +185,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-29T05:33:12.239556+00:00",
+   "at": "2026-12-29T05:35:12.563622+00:00",
    "error": "",
    "fetched": 290,
    "newest_posted": "2026-12-29T04:26:41.461441+00:00",
@@ -194,24 +195,24 @@
     "HR Intern",
     "Recruitment Intern",
     "Accounting Intern",
-    "Employer Branding Intern"
+    "Influencer Marketing Intern"
    ],
-   "unique_ids": 242
+   "unique_ids": 272
   },
   "linkedin": {
-   "at": "2026-12-29T05:25:13.104648+00:00",
+   "at": "2026-12-29T05:35:12.563622+00:00",
    "error": "",
-   "fetched": 10,
+   "fetched": 8,
    "newest_posted": "2026-12-29",
    "oldest_posted": "2026-12-28",
    "sample_titles": [
-    "IT Helpdesk Intern(A176753)",
     "Accommodation Connectivity Intern",
-    "Solutions Consultant Intern(A02279)",
+    "Product Architecture Intern(A134893)",
     "UX Designer Intern, Agentic Design and Development",
-    "Information Technology Operations Engineer"
+    "Solutions Consultant Intern(A02279)",
+    "QA Tester & Technical Writer Intern"
    ],
-   "unique_ids": 10
+   "unique_ids": 8
   }
  }
 }
