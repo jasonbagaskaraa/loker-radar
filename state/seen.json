@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798518192.539433,
-  "linkedin": 1798517713.1453824
+  "kalibrr": 1798518312.9738984,
+  "linkedin": 1798518312.9738984
  },
  "last_run": {
-  "at": "2026-12-29T04:23:12.539414+00:00",
+  "at": "2026-12-29T04:25:12.973878+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 3,
+  "passed_filter": 5,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -32,7 +33,7 @@
   "kalibrr:intern": {
    "count": 265,
    "n": 265,
-   "newest": "2026-12-29T03:41:02.342980+00:00",
+   "newest": "2026-12-29T03:36:51.720578+00:00",
    "pages": 6
   },
   "kalibrr:magang": {
@@ -182,10 +183,10 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-29T04:23:12.539414+00:00",
+   "at": "2026-12-29T04:25:12.973878+00:00",
    "error": "",
    "fetched": 290,
-   "newest_posted": "2026-12-29T03:41:02.342980+00:00",
+   "newest_posted": "2026-12-29T03:36:51.720578+00:00",
    "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
    "sample_titles": [
     "Finance Intern",
@@ -194,20 +195,20 @@
     "Accounting Intern",
     "Influencer Marketing Intern"
    ],
-   "unique_ids": 270
+   "unique_ids": 235
   },
   "linkedin": {
-   "at": "2026-12-29T04:15:13.145363+00:00",
+   "at": "2026-12-29T04:25:12.973878+00:00",
    "error": "",
    "fetched": 10,
    "newest_posted": "2026-12-29",
    "oldest_posted": "2026-12-28",
    "sample_titles": [
-    "Product Architecture Intern(A134893)",
-    "Global Chain Intern",
-    "Project Management Support Ethical Intern - KFA",
+    "IT Helpdesk Intern(A176753)",
+    "Accommodation Connectivity Intern",
     "Solutions Consultant Intern(A02279)",
-    "Operations Excellence Intern"
+    "UX Designer Intern, Agentic Design and Development",
+    "Information Technology Operations Engineer"
    ],
    "unique_ids": 10
   }
