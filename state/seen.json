@@ -15,13 +15,12 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798523128.7259042,
+  "kalibrr": 1798523248.9375503,
   "linkedin": 1798523128.7259042
  },
  "last_run": {
-  "at": "2026-12-29T05:45:28.725885+00:00",
+  "at": "2026-12-29T05:47:28.937538+00:00",
   "checked": [
-   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -185,7 +184,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-29T05:45:28.725885+00:00",
+   "at": "2026-12-29T05:47:28.937538+00:00",
    "error": "",
    "fetched": 290,
    "newest_posted": "2026-12-29T04:26:41.461441+00:00",
@@ -197,7 +196,7 @@
     "Accounting Intern",
     "Employer Branding Intern"
    ],
-   "unique_ids": 283
+   "unique_ids": 273
   },
   "linkedin": {
    "at": "2026-12-29T05:45:28.725885+00:00",
