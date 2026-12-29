@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798547027.7349894,
-  "linkedin": 1798546547.346324
+  "kalibrr": 1798547147.6905594,
+  "linkedin": 1798547147.6905594
  },
  "last_run": {
-  "at": "2026-12-29T12:23:47.734963+00:00",
+  "at": "2026-12-29T12:25:47.690542+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 4,
+  "passed_filter": 6,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -184,7 +185,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-29T12:23:47.734963+00:00",
+   "at": "2026-12-29T12:25:47.690542+00:00",
    "error": "",
    "fetched": 292,
    "newest_posted": "2026-12-29T10:29:52.885115+00:00",
@@ -196,20 +197,20 @@
     "Accounting Intern",
     "Influencer Marketing Intern"
    ],
-   "unique_ids": 288
+   "unique_ids": 237
   },
   "linkedin": {
-   "at": "2026-12-29T12:15:47.346307+00:00",
+   "at": "2026-12-29T12:25:47.690542+00:00",
    "error": "",
    "fetched": 10,
    "newest_posted": "2026-12-29",
    "oldest_posted": "2026-12-29",
    "sample_titles": [
-    "Product Architecture Intern(A134893)",
-    "Procurement Analyst Intern",
-    "Actuarial Modelling Intern",
+    "IT Helpdesk Intern(A176753)",
     "Solutions Consultant Intern(A02279)",
-    "Data Analytics Executive"
+    "QA Tester & Technical Writer Intern",
+    "Website Optimization Internship",
+    "UX Designer Intern, Agentic Design and Development"
    ],
    "unique_ids": 10
   }
