@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798527209.087204,
-  "linkedin": 1798526728.378839
+  "kalibrr": 1798527328.370491,
+  "linkedin": 1798527328.370491
  },
  "last_run": {
-  "at": "2026-12-29T06:53:29.087187+00:00",
+  "at": "2026-12-29T06:55:28.370470+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 3,
+  "passed_filter": 6,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -184,7 +185,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-29T06:53:29.087187+00:00",
+   "at": "2026-12-29T06:55:28.370470+00:00",
    "error": "",
    "fetched": 290,
    "newest_posted": "2026-12-29T04:26:41.461441+00:00",
@@ -194,22 +195,22 @@
     "HR Intern",
     "Recruitment Intern",
     "Accounting Intern",
-    "Employer Branding Intern"
+    "Influencer Marketing Intern"
    ],
-   "unique_ids": 285
+   "unique_ids": 235
   },
   "linkedin": {
-   "at": "2026-12-29T06:45:28.378825+00:00",
+   "at": "2026-12-29T06:55:28.370470+00:00",
    "error": "",
    "fetched": 10,
    "newest_posted": "2026-12-29",
    "oldest_posted": "2026-12-28",
    "sample_titles": [
-    "Product Architecture Intern(A134893)",
-    "Global Chain Intern",
-    "Project Management Support Ethical Intern - KFA",
+    "IT Helpdesk Intern(A176753)",
+    "Accommodation Connectivity Intern",
     "Solutions Consultant Intern(A02279)",
-    "Operations Excellence Intern"
+    "QA Tester & Technical Writer Intern",
+    "UX Designer Intern, Agentic Design and Development"
    ],
    "unique_ids": 10
   }
