@@ -9,22 +9,23 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 1,
+   "fails": 0,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798529008.3827026,
-  "linkedin": 1798528528.42444
+  "kalibrr": 1798529128.4814894,
+  "linkedin": 1798529128.4814894
  },
  "last_run": {
-  "at": "2026-12-29T07:23:28.382690+00:00",
+  "at": "2026-12-29T07:25:28.481470+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 3,
+  "passed_filter": 6,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -184,28 +185,34 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-29T07:23:28.382690+00:00",
+   "at": "2026-12-29T07:25:28.481470+00:00",
    "error": "",
    "fetched": 291,
    "newest_posted": "2026-12-29T07:03:29.226073+00:00",
    "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
    "sample_titles": [
-    "HR Intern",
     "Finance Intern",
+    "HR Intern",
     "Recruitment Intern",
     "Accounting Intern",
     "Influencer Marketing Intern"
    ],
-   "unique_ids": 284
+   "unique_ids": 248
   },
   "linkedin": {
-   "at": "2026-12-29T07:15:28.424422+00:00",
-   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "at": "2026-12-29T07:25:28.481470+00:00",
+   "error": "",
+   "fetched": 10,
+   "newest_posted": "2026-12-29",
+   "oldest_posted": "2026-12-28",
+   "sample_titles": [
+    "IT Helpdesk Intern(A176753)",
+    "Accommodation Connectivity Intern",
+    "Solutions Consultant Intern(A02279)",
+    "QA Tester & Technical Writer Intern",
+    "UX Designer Intern, Agentic Design and Development"
+   ],
+   "unique_ids": 10
   }
  }
 }
