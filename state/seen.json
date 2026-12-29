@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798568647.0753403,
-  "linkedin": 1798568167.0219545
+  "kalibrr": 1798568766.707126,
+  "linkedin": 1798568766.707126
  },
  "last_run": {
-  "at": "2026-12-29T18:24:07.075305+00:00",
+  "at": "2026-12-29T18:26:06.707105+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -184,7 +185,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-29T18:24:07.075305+00:00",
+   "at": "2026-12-29T18:26:06.707105+00:00",
    "error": "",
    "fetched": 269,
    "newest_posted": "2026-12-29T10:29:52.885115+00:00",
@@ -196,22 +197,16 @@
     "Influencer Marketing Intern",
     "Brand Communication Intern"
    ],
-   "unique_ids": 259
+   "unique_ids": 235
   },
   "linkedin": {
-   "at": "2026-12-29T18:16:07.021935+00:00",
-   "error": "",
-   "fetched": 10,
-   "newest_posted": "2026-12-29",
-   "oldest_posted": "2026-12-29",
-   "sample_titles": [
-    "Product Architecture Intern(A134893)",
-    "Procurement Analyst Intern",
-    "Actuarial Modelling Intern",
-    "Solutions Consultant Intern(A02279)",
-    "Data Analytics Executive"
-   ],
-   "unique_ids": 10
+   "at": "2026-12-29T18:26:06.707105+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
