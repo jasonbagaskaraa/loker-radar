@@ -15,12 +15,13 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798544627.4915211,
-  "linkedin": 1798544148.0376883
+  "kalibrr": 1798544747.8831434,
+  "linkedin": 1798544747.8831434
  },
  "last_run": {
-  "at": "2026-12-29T11:43:47.491505+00:00",
+  "at": "2026-12-29T11:45:47.883128+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -184,7 +185,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-29T11:43:47.491505+00:00",
+   "at": "2026-12-29T11:45:47.883128+00:00",
    "error": "",
    "fetched": 292,
    "newest_posted": "2026-12-29T10:29:52.885115+00:00",
@@ -196,22 +197,22 @@
     "Accounting Intern",
     "Influencer Marketing Intern"
    ],
-   "unique_ids": 286
+   "unique_ids": 272
   },
   "linkedin": {
-   "at": "2026-12-29T11:35:48.037669+00:00",
+   "at": "2026-12-29T11:45:47.883128+00:00",
    "error": "",
-   "fetched": 8,
+   "fetched": 10,
    "newest_posted": "2026-12-29",
    "oldest_posted": "2026-12-28",
    "sample_titles": [
-    "Accommodation Connectivity Intern",
     "Product Architecture Intern(A134893)",
-    "WE'RE HIRING! JOIN OUR TEAM IN YOGYAKARTA",
-    "UX Designer Intern, Agentic Design and Development",
+    "Procurement Analyst Intern",
+    "Actuarial Modelling Intern",
+    "Project Management Support Ethical Intern - KFA",
     "Solutions Consultant Intern(A02279)"
    ],
-   "unique_ids": 8
+   "unique_ids": 10
   }
  }
 }
