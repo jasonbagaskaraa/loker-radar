@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798578246.9381886,
-  "linkedin": 1798577766.4180105
+  "kalibrr": 1798578367.085853,
+  "linkedin": 1798578367.085853
  },
  "last_run": {
-  "at": "2026-12-29T21:04:06.938169+00:00",
+  "at": "2026-12-29T21:06:07.085835+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 4,
+  "passed_filter": 5,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -184,7 +185,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-29T21:04:06.938169+00:00",
+   "at": "2026-12-29T21:06:07.085835+00:00",
    "error": "",
    "fetched": 269,
    "newest_posted": "2026-12-29T10:29:52.885115+00:00",
@@ -199,19 +200,19 @@
    "unique_ids": 263
   },
   "linkedin": {
-   "at": "2026-12-29T20:56:06.417987+00:00",
+   "at": "2026-12-29T21:06:07.085835+00:00",
    "error": "",
-   "fetched": 10,
+   "fetched": 6,
    "newest_posted": "2026-12-29",
    "oldest_posted": "2026-12-29",
    "sample_titles": [
-    "IT Helpdesk Intern(A176753)",
+    "Product Architecture Intern(A134893)",
+    "UX Designer Intern, Agentic Design and Development",
     "Solutions Consultant Intern(A02279)",
-    "QA Tester & Technical Writer Intern",
-    "Website Optimization Internship",
-    "UX Designer Intern, Agentic Design and Development"
+    "Software Engineer",
+    "QA Tester & Technical Writer Intern"
    ],
-   "unique_ids": 10
+   "unique_ids": 6
   }
  }
 }
