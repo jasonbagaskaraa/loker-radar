@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 3,
+   "fails": 0,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798584246.5428622,
-  "linkedin": 1798583766.9038527
+  "kalibrr": 1798584366.2197962,
+  "linkedin": 1798584366.2197962
  },
  "last_run": {
-  "at": "2026-12-29T22:44:06.542841+00:00",
+  "at": "2026-12-29T22:46:06.219779+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -184,7 +185,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-29T22:44:06.542841+00:00",
+   "at": "2026-12-29T22:46:06.219779+00:00",
    "error": "",
    "fetched": 269,
    "newest_posted": "2026-12-29T10:29:52.885115+00:00",
@@ -199,13 +200,19 @@
    "unique_ids": 265
   },
   "linkedin": {
-   "at": "2026-12-29T22:36:06.903832+00:00",
-   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "at": "2026-12-29T22:46:06.219779+00:00",
+   "error": "",
+   "fetched": 10,
+   "newest_posted": "2026-12-29",
+   "oldest_posted": "2026-12-29",
+   "sample_titles": [
+    "Product Architecture Intern(A134893)",
+    "Procurement Analyst Intern",
+    "Actuarial Modelling Intern",
+    "Solutions Consultant Intern(A02279)",
+    "Data Analytics Executive"
+   ],
+   "unique_ids": 10
   }
  }
 }
