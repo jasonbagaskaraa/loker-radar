@@ -15,12 +15,13 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798631101.2569563,
-  "linkedin": 1798630621.9976013
+  "kalibrr": 1798631221.2692327,
+  "linkedin": 1798631221.2692327
  },
  "last_run": {
-  "at": "2026-12-30T11:45:01.256934+00:00",
+  "at": "2026-12-30T11:47:01.269212+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -184,7 +185,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-30T11:45:01.256934+00:00",
+   "at": "2026-12-30T11:47:01.269212+00:00",
    "error": "",
    "fetched": 275,
    "newest_posted": "2026-12-30T09:59:16.357829+00:00",
@@ -199,15 +200,19 @@
    "unique_ids": 270
   },
   "linkedin": {
-   "at": "2026-12-30T11:37:01.997581+00:00",
+   "at": "2026-12-30T11:47:01.269212+00:00",
    "error": "",
-   "fetched": 1,
+   "fetched": 7,
    "newest_posted": "2026-12-30",
-   "oldest_posted": "2026-12-30",
+   "oldest_posted": "2026-12-29",
    "sample_titles": [
-    "Operations Intern - OPS Training"
+    "Operations Intern - Work Process Improvement",
+    "Operations Intern - OPS Training",
+    "Building Management Intern",
+    "Customer Relationship Management Intern",
+    "Performance Marketing Intern"
    ],
-   "unique_ids": 1
+   "unique_ids": 7
   }
  }
 }
