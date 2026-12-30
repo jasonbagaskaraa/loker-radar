@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798647301.8596473,
-  "linkedin": 1798646822.1605856
+  "kalibrr": 1798647421.451328,
+  "linkedin": 1798647421.451328
  },
  "last_run": {
-  "at": "2026-12-30T16:15:01.859626+00:00",
+  "at": "2026-12-30T16:17:01.451308+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -184,7 +185,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-30T16:15:01.859626+00:00",
+   "at": "2026-12-30T16:17:01.451308+00:00",
    "error": "",
    "fetched": 275,
    "newest_posted": "2026-12-30T09:59:16.357829+00:00",
@@ -199,16 +200,13 @@
    "unique_ids": 271
   },
   "linkedin": {
-   "at": "2026-12-30T16:07:02.160565+00:00",
-   "error": "",
-   "fetched": 2,
-   "newest_posted": "2026-12-30",
-   "oldest_posted": "2026-12-30",
-   "sample_titles": [
-    "Web Development",
-    "Operations Intern - OPS Training"
-   ],
-   "unique_ids": 2
+   "at": "2026-12-30T16:17:01.451308+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
