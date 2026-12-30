@@ -15,12 +15,13 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798595063.645017,
-  "linkedin": 1798594583.7225215
+  "kalibrr": 1798595183.4934442,
+  "linkedin": 1798595183.4934442
  },
  "last_run": {
-  "at": "2026-12-30T01:44:23.644982+00:00",
+  "at": "2026-12-30T01:46:23.493425+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -184,7 +185,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-30T01:44:23.644982+00:00",
+   "at": "2026-12-30T01:46:23.493425+00:00",
    "error": "",
    "fetched": 269,
    "newest_posted": "2026-12-29T10:29:52.885115+00:00",
@@ -199,19 +200,19 @@
    "unique_ids": 265
   },
   "linkedin": {
-   "at": "2026-12-30T01:36:23.722503+00:00",
+   "at": "2026-12-30T01:46:23.493425+00:00",
    "error": "",
-   "fetched": 6,
+   "fetched": 10,
    "newest_posted": "2026-12-29",
    "oldest_posted": "2026-12-29",
    "sample_titles": [
     "Product Architecture Intern(A134893)",
-    "UX Designer Intern, Agentic Design and Development",
+    "Procurement Analyst Intern",
+    "Actuarial Modelling Intern",
     "Solutions Consultant Intern(A02279)",
-    "Software Engineer",
-    "QA Tester & Technical Writer Intern"
+    "Sustainability Trainee"
    ],
-   "unique_ids": 6
+   "unique_ids": 10
   }
  }
 }
