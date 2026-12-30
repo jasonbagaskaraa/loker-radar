@@ -15,12 +15,13 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798611882.7205558,
-  "linkedin": 1798611402.448413
+  "kalibrr": 1798612003.1045845,
+  "linkedin": 1798612003.1045845
  },
  "last_run": {
-  "at": "2026-12-30T06:24:42.720536+00:00",
+  "at": "2026-12-30T06:26:43.104564+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -184,7 +185,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-30T06:24:42.720536+00:00",
+   "at": "2026-12-30T06:26:43.104564+00:00",
    "error": "",
    "fetched": 273,
    "newest_posted": "2026-12-30T04:27:42.081010+00:00",
@@ -199,19 +200,19 @@
    "unique_ids": 249
   },
   "linkedin": {
-   "at": "2026-12-30T06:16:42.448394+00:00",
+   "at": "2026-12-30T06:26:43.104564+00:00",
    "error": "",
-   "fetched": 10,
+   "fetched": 7,
    "newest_posted": "2026-12-30",
    "oldest_posted": "2026-12-29",
    "sample_titles": [
-    "Procurement Analyst Intern",
-    "Actuarial Modelling Intern",
-    "Sustainability Trainee",
+    "IT Specialist - BFLP Specialist 2027",
     "Customer Relationship Management Intern",
-    "Sales Operation Intern (Next Level Internship)"
+    "IT JAVA Staff Entry",
+    "Security Operations Center Analyst",
+    "Procurement Analyst Intern"
    ],
-   "unique_ids": 10
+   "unique_ids": 7
   }
  }
 }
