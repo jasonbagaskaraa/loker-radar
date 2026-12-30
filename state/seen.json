@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 1,
+   "fails": 0,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798613082.336741,
-  "linkedin": 1798612602.7505827
+  "kalibrr": 1798613202.9749372,
+  "linkedin": 1798613202.9749372
  },
  "last_run": {
-  "at": "2026-12-30T06:44:42.336720+00:00",
+  "at": "2026-12-30T06:46:42.974920+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -30,9 +31,9 @@
  },
  "query_diag": {
   "kalibrr:intern": {
-   "count": 248,
-   "n": 248,
-   "newest": "2026-12-30T04:27:42.081010+00:00",
+   "count": 249,
+   "n": 249,
+   "newest": "2026-12-30T06:46:41.223235+00:00",
    "pages": 5
   },
   "kalibrr:magang": {
@@ -184,10 +185,10 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-30T06:44:42.336720+00:00",
+   "at": "2026-12-30T06:46:42.974920+00:00",
    "error": "",
-   "fetched": 273,
-   "newest_posted": "2026-12-30T04:27:42.081010+00:00",
+   "fetched": 274,
+   "newest_posted": "2026-12-30T06:46:41.223235+00:00",
    "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
    "sample_titles": [
     "HR Intern",
@@ -196,16 +197,22 @@
     "Influencer Marketing Intern",
     "Brand Communication Intern"
    ],
-   "unique_ids": 208
+   "unique_ids": 202
   },
   "linkedin": {
-   "at": "2026-12-30T06:36:42.750564+00:00",
-   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "at": "2026-12-30T06:46:42.974920+00:00",
+   "error": "",
+   "fetched": 10,
+   "newest_posted": "2026-12-30",
+   "oldest_posted": "2026-12-29",
+   "sample_titles": [
+    "Procurement Analyst Intern",
+    "Actuarial Modelling Intern",
+    "Building Management Intern",
+    "Sustainability Trainee",
+    "Customer Relationship Management Intern"
+   ],
+   "unique_ids": 10
   }
  }
 }
