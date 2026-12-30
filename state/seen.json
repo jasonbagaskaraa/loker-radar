@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798593263.7867265,
-  "linkedin": 1798592783.477655
+  "kalibrr": 1798593383.6630597,
+  "linkedin": 1798593383.6630597
  },
  "last_run": {
-  "at": "2026-12-30T01:14:23.786707+00:00",
+  "at": "2026-12-30T01:16:23.663039+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -184,7 +185,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-30T01:14:23.786707+00:00",
+   "at": "2026-12-30T01:16:23.663039+00:00",
    "error": "",
    "fetched": 269,
    "newest_posted": "2026-12-29T10:29:52.885115+00:00",
@@ -199,19 +200,13 @@
    "unique_ids": 265
   },
   "linkedin": {
-   "at": "2026-12-30T01:06:23.477637+00:00",
-   "error": "",
-   "fetched": 6,
-   "newest_posted": "2026-12-29",
-   "oldest_posted": "2026-12-29",
-   "sample_titles": [
-    "Product Architecture Intern(A134893)",
-    "UX Designer Intern, Agentic Design and Development",
-    "Solutions Consultant Intern(A02279)",
-    "Software Engineer",
-    "QA Tester & Technical Writer Intern"
-   ],
-   "unique_ids": 6
+   "at": "2026-12-30T01:16:23.663039+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
