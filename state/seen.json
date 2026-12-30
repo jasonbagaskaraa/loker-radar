@@ -15,12 +15,13 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798669687.589649,
-  "linkedin": 1798669207.2401655
+  "kalibrr": 1798669808.0987747,
+  "linkedin": 1798669808.0987747
  },
  "last_run": {
-  "at": "2026-12-30T22:28:07.589632+00:00",
+  "at": "2026-12-30T22:30:08.098756+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -184,7 +185,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-30T22:28:07.589632+00:00",
+   "at": "2026-12-30T22:30:08.098756+00:00",
    "error": "",
    "fetched": 225,
    "newest_posted": "2026-12-30T09:59:16.357829+00:00",
@@ -199,19 +200,16 @@
    "unique_ids": 223
   },
   "linkedin": {
-   "at": "2026-12-30T22:20:07.240147+00:00",
+   "at": "2026-12-30T22:30:08.098756+00:00",
    "error": "",
-   "fetched": 10,
+   "fetched": 2,
    "newest_posted": "2026-12-30",
    "oldest_posted": "2026-12-30",
    "sample_titles": [
     "Web Development",
-    "Operations Intern - OPS Training",
-    "TS Implementation Engineer (L1)",
-    "Database Administrator",
-    "Building Management Intern"
+    "Operations Intern - OPS Training"
    ],
-   "unique_ids": 10
+   "unique_ids": 2
   }
  }
 }
