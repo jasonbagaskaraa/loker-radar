@@ -15,11 +15,11 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798615242.51495,
+  "kalibrr": 1798615362.510006,
   "linkedin": 1798615002.6497324
  },
  "last_run": {
-  "at": "2026-12-30T07:20:42.514930+00:00",
+  "at": "2026-12-30T07:22:42.509984+00:00",
   "checked": [
    "kalibrr"
   ],
@@ -184,7 +184,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-30T07:20:42.514930+00:00",
+   "at": "2026-12-30T07:22:42.509984+00:00",
    "error": "",
    "fetched": 275,
    "newest_posted": "2026-12-30T07:13:28.172564+00:00",
@@ -196,7 +196,7 @@
     "Visual Designer Intern",
     "Influencer Marketing Intern"
    ],
-   "unique_ids": 269
+   "unique_ids": 268
   },
   "linkedin": {
    "at": "2026-12-30T07:16:42.649712+00:00",
