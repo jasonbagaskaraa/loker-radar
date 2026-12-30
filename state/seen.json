@@ -15,13 +15,12 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798612003.1045845,
+  "kalibrr": 1798612122.4109695,
   "linkedin": 1798612003.1045845
  },
  "last_run": {
-  "at": "2026-12-30T06:26:43.104564+00:00",
+  "at": "2026-12-30T06:28:42.410949+00:00",
   "checked": [
-   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -185,7 +184,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-30T06:26:43.104564+00:00",
+   "at": "2026-12-30T06:28:42.410949+00:00",
    "error": "",
    "fetched": 273,
    "newest_posted": "2026-12-30T04:27:42.081010+00:00",
@@ -197,7 +196,7 @@
     "Influencer Marketing Intern",
     "Brand Communication Intern"
    ],
-   "unique_ids": 249
+   "unique_ids": 258
   },
   "linkedin": {
    "at": "2026-12-30T06:26:43.104564+00:00",
