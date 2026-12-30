@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 1,
+   "fails": 0,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798646101.891222,
-  "linkedin": 1798645621.725298
+  "kalibrr": 1798646221.466134,
+  "linkedin": 1798646221.466134
  },
  "last_run": {
-  "at": "2026-12-30T15:55:01.891201+00:00",
+  "at": "2026-12-30T15:57:01.466113+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -184,7 +185,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-30T15:55:01.891201+00:00",
+   "at": "2026-12-30T15:57:01.466113+00:00",
    "error": "",
    "fetched": 275,
    "newest_posted": "2026-12-30T09:59:16.357829+00:00",
@@ -199,13 +200,19 @@
    "unique_ids": 271
   },
   "linkedin": {
-   "at": "2026-12-30T15:47:01.725278+00:00",
-   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "at": "2026-12-30T15:57:01.466113+00:00",
+   "error": "",
+   "fetched": 10,
+   "newest_posted": "2026-12-30",
+   "oldest_posted": "2026-12-30",
+   "sample_titles": [
+    "Web Development",
+    "Operations Intern - OPS Training",
+    "TS Implementation Engineer (L1)",
+    "Database Administrator",
+    "Building Management Intern"
+   ],
+   "unique_ids": 10
   }
  }
 }
