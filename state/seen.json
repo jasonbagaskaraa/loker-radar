@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798601663.3006132,
-  "linkedin": 1798601184.114511
+  "kalibrr": 1798601783.5046902,
+  "linkedin": 1798601783.5046902
  },
  "last_run": {
-  "at": "2026-12-30T03:34:23.300597+00:00",
+  "at": "2026-12-30T03:36:23.504671+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 4,
+  "passed_filter": 5,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -184,7 +185,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-30T03:34:23.300597+00:00",
+   "at": "2026-12-30T03:36:23.504671+00:00",
    "error": "",
    "fetched": 269,
    "newest_posted": "2026-12-29T10:29:52.885115+00:00",
@@ -196,22 +197,20 @@
     "Influencer Marketing Intern",
     "Brand Communication Intern"
    ],
-   "unique_ids": 264
+   "unique_ids": 217
   },
   "linkedin": {
-   "at": "2026-12-30T03:26:24.114494+00:00",
+   "at": "2026-12-30T03:36:23.504671+00:00",
    "error": "",
-   "fetched": 10,
-   "newest_posted": "2026-12-30",
+   "fetched": 3,
+   "newest_posted": "2026-12-29",
    "oldest_posted": "2026-12-29",
    "sample_titles": [
-    "QA Tester & Technical Writer Intern",
     "Product Architecture Intern(A134893)",
-    "IT Specialist - BFLP Specialist 2027",
-    "Junior Project Consultant",
-    "L1 Technical Operations Support (Contract Based)"
+    "Software Engineer",
+    "QA Tester & Technical Writer Intern"
    ],
-   "unique_ids": 10
+   "unique_ids": 3
   }
  }
 }
