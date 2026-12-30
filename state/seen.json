@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 1,
+   "fails": 2,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798608882.2522318,
-  "linkedin": 1798608402.6977506
+  "kalibrr": 1798609002.5879662,
+  "linkedin": 1798609002.5879662
  },
  "last_run": {
-  "at": "2026-12-30T05:34:42.252210+00:00",
+  "at": "2026-12-30T05:36:42.587947+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -32,7 +33,7 @@
   "kalibrr:intern": {
    "count": 248,
    "n": 248,
-   "newest": "2026-12-30T03:58:26.771584+00:00",
+   "newest": "2026-12-30T04:27:42.081010+00:00",
    "pages": 5
   },
   "kalibrr:magang": {
@@ -184,22 +185,22 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-30T05:34:42.252210+00:00",
+   "at": "2026-12-30T05:36:42.587947+00:00",
    "error": "",
    "fetched": 273,
-   "newest_posted": "2026-12-30T03:58:26.771584+00:00",
+   "newest_posted": "2026-12-30T04:27:42.081010+00:00",
    "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
    "sample_titles": [
-    "HR Intern",
     "Finance Intern",
+    "HR Intern",
     "Recruitment Intern",
     "Influencer Marketing Intern",
     "Brand Communication Intern"
    ],
-   "unique_ids": 220
+   "unique_ids": 221
   },
   "linkedin": {
-   "at": "2026-12-30T05:26:42.697729+00:00",
+   "at": "2026-12-30T05:36:42.587947+00:00",
    "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
    "fetched": 0,
    "newest_posted": "",
