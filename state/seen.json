@@ -15,25 +15,24 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798604783.4545338,
+  "kalibrr": 1798604903.787488,
   "linkedin": 1798604783.4545338
  },
  "last_run": {
-  "at": "2026-12-30T04:26:23.454517+00:00",
+  "at": "2026-12-30T04:28:23.787470+00:00",
   "checked": [
-   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 5,
+  "passed_filter": 4,
   "profile_loaded": true,
   "skipped_old": 0
  },
  "query_diag": {
   "kalibrr:intern": {
-   "count": 247,
-   "n": 247,
-   "newest": "2026-12-30T03:58:26.771584+00:00",
+   "count": 248,
+   "n": 248,
+   "newest": "2026-12-30T04:27:42.081010+00:00",
    "pages": 5
   },
   "kalibrr:magang": {
@@ -185,10 +184,10 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-30T04:26:23.454517+00:00",
+   "at": "2026-12-30T04:28:23.787470+00:00",
    "error": "",
-   "fetched": 272,
-   "newest_posted": "2026-12-30T03:58:26.771584+00:00",
+   "fetched": 273,
+   "newest_posted": "2026-12-30T04:27:42.081010+00:00",
    "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
    "sample_titles": [
     "HR Intern",
@@ -197,7 +196,7 @@
     "Influencer Marketing Intern",
     "Brand Communication Intern"
    ],
-   "unique_ids": 266
+   "unique_ids": 267
   },
   "linkedin": {
    "at": "2026-12-30T04:26:23.454517+00:00",
