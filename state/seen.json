@@ -15,12 +15,13 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798611282.9101338,
-  "linkedin": 1798610802.256513
+  "kalibrr": 1798611402.448413,
+  "linkedin": 1798611402.448413
  },
  "last_run": {
-  "at": "2026-12-30T06:14:42.910116+00:00",
+  "at": "2026-12-30T06:16:42.448394+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -184,30 +185,34 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-30T06:14:42.910116+00:00",
+   "at": "2026-12-30T06:16:42.448394+00:00",
    "error": "",
    "fetched": 273,
    "newest_posted": "2026-12-30T04:27:42.081010+00:00",
    "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
    "sample_titles": [
-    "Finance Intern",
     "HR Intern",
+    "Finance Intern",
     "Recruitment Intern",
     "Influencer Marketing Intern",
     "Brand Communication Intern"
    ],
-   "unique_ids": 221
+   "unique_ids": 268
   },
   "linkedin": {
-   "at": "2026-12-30T06:06:42.256494+00:00",
+   "at": "2026-12-30T06:16:42.448394+00:00",
    "error": "",
-   "fetched": 1,
-   "newest_posted": "2026-12-29",
+   "fetched": 10,
+   "newest_posted": "2026-12-30",
    "oldest_posted": "2026-12-29",
    "sample_titles": [
-    "Software Engineer"
+    "Procurement Analyst Intern",
+    "Actuarial Modelling Intern",
+    "Sustainability Trainee",
+    "Customer Relationship Management Intern",
+    "Sales Operation Intern (Next Level Internship)"
    ],
-   "unique_ids": 1
+   "unique_ids": 10
   }
  }
 }
