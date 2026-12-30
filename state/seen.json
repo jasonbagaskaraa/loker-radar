@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798599263.451968,
-  "linkedin": 1798598783.2803938
+  "kalibrr": 1798599383.7266684,
+  "linkedin": 1798599383.7266684
  },
  "last_run": {
-  "at": "2026-12-30T02:54:23.451952+00:00",
+  "at": "2026-12-30T02:56:23.726652+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -184,34 +185,28 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-30T02:54:23.451952+00:00",
+   "at": "2026-12-30T02:56:23.726652+00:00",
    "error": "",
    "fetched": 269,
    "newest_posted": "2026-12-29T10:29:52.885115+00:00",
    "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
    "sample_titles": [
-    "Finance Intern",
     "HR Intern",
+    "Finance Intern",
     "Recruitment Intern",
     "Influencer Marketing Intern",
     "Brand Communication Intern"
    ],
-   "unique_ids": 260
+   "unique_ids": 227
   },
   "linkedin": {
-   "at": "2026-12-30T02:46:23.280378+00:00",
-   "error": "",
-   "fetched": 10,
-   "newest_posted": "2026-12-29",
-   "oldest_posted": "2026-12-29",
-   "sample_titles": [
-    "Product Architecture Intern(A134893)",
-    "Procurement Analyst Intern",
-    "Actuarial Modelling Intern",
-    "Solutions Consultant Intern(A02279)",
-    "Sustainability Trainee"
-   ],
-   "unique_ids": 10
+   "at": "2026-12-30T02:56:23.726652+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
