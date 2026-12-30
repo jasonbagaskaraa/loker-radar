@@ -15,12 +15,13 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798638301.7155123,
-  "linkedin": 1798637821.324181
+  "kalibrr": 1798638421.9619474,
+  "linkedin": 1798638421.9619474
  },
  "last_run": {
-  "at": "2026-12-30T13:45:01.715474+00:00",
+  "at": "2026-12-30T13:47:01.961927+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -184,7 +185,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-30T13:45:01.715474+00:00",
+   "at": "2026-12-30T13:47:01.961927+00:00",
    "error": "",
    "fetched": 275,
    "newest_posted": "2026-12-30T09:59:16.357829+00:00",
@@ -196,18 +197,22 @@
     "Visual Designer Intern",
     "Brand Communication Intern"
    ],
-   "unique_ids": 271
+   "unique_ids": 270
   },
   "linkedin": {
-   "at": "2026-12-30T13:37:01.324159+00:00",
+   "at": "2026-12-30T13:47:01.961927+00:00",
    "error": "",
-   "fetched": 1,
+   "fetched": 5,
    "newest_posted": "2026-12-30",
    "oldest_posted": "2026-12-30",
    "sample_titles": [
-    "Operations Intern - OPS Training"
+    "Operations Intern - Work Process Improvement",
+    "Operations Intern - OPS Training",
+    "Building Management Intern",
+    "Finance Support Intern",
+    "Technical Sales Engineer Intern"
    ],
-   "unique_ids": 1
+   "unique_ids": 5
   }
  }
 }
