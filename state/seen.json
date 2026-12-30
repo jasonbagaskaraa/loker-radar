@@ -9,30 +9,31 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 4,
+   "fails": 0,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798604663.3853168,
-  "linkedin": 1798604183.657414
+  "kalibrr": 1798604783.4545338,
+  "linkedin": 1798604783.4545338
  },
  "last_run": {
-  "at": "2026-12-30T04:24:23.385299+00:00",
+  "at": "2026-12-30T04:26:23.454517+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 4,
+  "passed_filter": 5,
   "profile_loaded": true,
   "skipped_old": 0
  },
  "query_diag": {
   "kalibrr:intern": {
-   "count": 248,
-   "n": 248,
-   "newest": "2026-12-30T04:23:56.413311+00:00",
+   "count": 247,
+   "n": 247,
+   "newest": "2026-12-30T03:58:26.771584+00:00",
    "pages": 5
   },
   "kalibrr:magang": {
@@ -184,10 +185,10 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-30T04:24:23.385299+00:00",
+   "at": "2026-12-30T04:26:23.454517+00:00",
    "error": "",
-   "fetched": 273,
-   "newest_posted": "2026-12-30T04:23:56.413311+00:00",
+   "fetched": 272,
+   "newest_posted": "2026-12-30T03:58:26.771584+00:00",
    "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
    "sample_titles": [
     "HR Intern",
@@ -199,13 +200,19 @@
    "unique_ids": 266
   },
   "linkedin": {
-   "at": "2026-12-30T04:16:23.657398+00:00",
-   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "at": "2026-12-30T04:26:23.454517+00:00",
+   "error": "",
+   "fetched": 10,
+   "newest_posted": "2026-12-30",
+   "oldest_posted": "2026-12-29",
+   "sample_titles": [
+    "QA Tester & Technical Writer Intern",
+    "Product Architecture Intern(A134893)",
+    "IT Specialist - BFLP Specialist 2027",
+    "Junior Project Consultant",
+    "L1 Technical Operations Support (Contract Based)"
+   ],
+   "unique_ids": 10
   }
  }
 }
