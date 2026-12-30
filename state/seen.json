@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798592063.8876085,
-  "linkedin": 1798591584.102241
+  "kalibrr": 1798592184.0652022,
+  "linkedin": 1798592184.0652022
  },
  "last_run": {
-  "at": "2026-12-30T00:54:23.887591+00:00",
+  "at": "2026-12-30T00:56:24.065184+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 4,
+  "passed_filter": 6,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -184,7 +185,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-30T00:54:23.887591+00:00",
+   "at": "2026-12-30T00:56:24.065184+00:00",
    "error": "",
    "fetched": 269,
    "newest_posted": "2026-12-29T10:29:52.885115+00:00",
@@ -196,20 +197,20 @@
     "Influencer Marketing Intern",
     "Brand Communication Intern"
    ],
-   "unique_ids": 265
+   "unique_ids": 263
   },
   "linkedin": {
-   "at": "2026-12-30T00:46:24.102223+00:00",
+   "at": "2026-12-30T00:56:24.065184+00:00",
    "error": "",
    "fetched": 10,
    "newest_posted": "2026-12-29",
    "oldest_posted": "2026-12-29",
    "sample_titles": [
-    "Product Architecture Intern(A134893)",
-    "Procurement Analyst Intern",
-    "Actuarial Modelling Intern",
+    "IT Helpdesk Intern(A176753)",
     "Solutions Consultant Intern(A02279)",
-    "Sustainability Trainee"
+    "QA Tester & Technical Writer Intern",
+    "Website Optimization Internship",
+    "UX Designer Intern, Agentic Design and Development"
    ],
    "unique_ids": 10
   }
