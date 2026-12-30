@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 1,
+   "fails": 0,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798615482.4906614,
-  "linkedin": 1798615002.6497324
+  "kalibrr": 1798615603.1194499,
+  "linkedin": 1798615603.1194499
  },
  "last_run": {
-  "at": "2026-12-30T07:24:42.490642+00:00",
+  "at": "2026-12-30T07:26:43.119430+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -184,7 +185,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-30T07:24:42.490642+00:00",
+   "at": "2026-12-30T07:26:43.119430+00:00",
    "error": "",
    "fetched": 275,
    "newest_posted": "2026-12-30T07:13:28.172564+00:00",
@@ -196,16 +197,22 @@
     "Visual Designer Intern",
     "Influencer Marketing Intern"
    ],
-   "unique_ids": 225
+   "unique_ids": 224
   },
   "linkedin": {
-   "at": "2026-12-30T07:16:42.649712+00:00",
-   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "at": "2026-12-30T07:26:43.119430+00:00",
+   "error": "",
+   "fetched": 8,
+   "newest_posted": "2026-12-30",
+   "oldest_posted": "2026-12-29",
+   "sample_titles": [
+    "IT Specialist - BFLP Specialist 2027",
+    "Building Management Intern",
+    "Customer Relationship Management Intern",
+    "IT JAVA Staff Entry",
+    "Security Operations Center Analyst"
+   ],
+   "unique_ids": 8
   }
  }
 }
