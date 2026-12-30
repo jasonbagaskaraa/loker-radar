@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 1,
+   "fails": 2,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798628701.4927526,
-  "linkedin": 1798628221.562068
+  "kalibrr": 1798628821.729353,
+  "linkedin": 1798628821.729353
  },
  "last_run": {
-  "at": "2026-12-30T11:05:01.492732+00:00",
+  "at": "2026-12-30T11:07:01.729332+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -184,7 +185,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-30T11:05:01.492732+00:00",
+   "at": "2026-12-30T11:07:01.729332+00:00",
    "error": "",
    "fetched": 275,
    "newest_posted": "2026-12-30T09:59:16.357829+00:00",
@@ -196,10 +197,10 @@
     "Visual Designer Intern",
     "Brand Communication Intern"
    ],
-   "unique_ids": 271
+   "unique_ids": 269
   },
   "linkedin": {
-   "at": "2026-12-30T10:57:01.562048+00:00",
+   "at": "2026-12-30T11:07:01.729332+00:00",
    "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
    "fetched": 0,
    "newest_posted": "",
