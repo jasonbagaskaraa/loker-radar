@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 3,
+   "fails": 4,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798629902.1656625,
-  "linkedin": 1798629421.8348408
+  "kalibrr": 1798630021.8449733,
+  "linkedin": 1798630021.8449733
  },
  "last_run": {
-  "at": "2026-12-30T11:25:02.165644+00:00",
+  "at": "2026-12-30T11:27:01.844955+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -184,22 +185,22 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-30T11:25:02.165644+00:00",
+   "at": "2026-12-30T11:27:01.844955+00:00",
    "error": "",
    "fetched": 275,
    "newest_posted": "2026-12-30T09:59:16.357829+00:00",
    "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
    "sample_titles": [
-    "Finance Intern",
     "HR Intern",
+    "Finance Intern",
     "Recruitment Intern",
     "Visual Designer Intern",
     "Brand Communication Intern"
    ],
-   "unique_ids": 270
+   "unique_ids": 271
   },
   "linkedin": {
-   "at": "2026-12-30T11:17:01.834821+00:00",
+   "at": "2026-12-30T11:27:01.844955+00:00",
    "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
    "fetched": 0,
    "newest_posted": "",
