@@ -15,11 +15,11 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798629541.6773288,
+  "kalibrr": 1798629661.52632,
   "linkedin": 1798629421.8348408
  },
  "last_run": {
-  "at": "2026-12-30T11:19:01.677309+00:00",
+  "at": "2026-12-30T11:21:01.526299+00:00",
   "checked": [
    "kalibrr"
   ],
@@ -184,14 +184,14 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-30T11:19:01.677309+00:00",
+   "at": "2026-12-30T11:21:01.526299+00:00",
    "error": "",
    "fetched": 275,
    "newest_posted": "2026-12-30T09:59:16.357829+00:00",
    "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
    "sample_titles": [
-    "Finance Intern",
     "HR Intern",
+    "Finance Intern",
     "Recruitment Intern",
     "Visual Designer Intern",
     "Brand Communication Intern"
