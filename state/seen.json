@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 3,
+   "fails": 0,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798610082.8200479,
-  "linkedin": 1798609602.8698652
+  "kalibrr": 1798610203.0862744,
+  "linkedin": 1798610203.0862744
  },
  "last_run": {
-  "at": "2026-12-30T05:54:42.820031+00:00",
+  "at": "2026-12-30T05:56:43.086257+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -32,7 +33,7 @@
   "kalibrr:intern": {
    "count": 248,
    "n": 248,
-   "newest": "2026-12-30T03:58:26.771584+00:00",
+   "newest": "2026-12-30T04:27:42.081010+00:00",
    "pages": 5
   },
   "kalibrr:magang": {
@@ -184,28 +185,34 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-30T05:54:42.820031+00:00",
+   "at": "2026-12-30T05:56:43.086257+00:00",
    "error": "",
    "fetched": 273,
-   "newest_posted": "2026-12-30T03:58:26.771584+00:00",
+   "newest_posted": "2026-12-30T04:27:42.081010+00:00",
    "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
    "sample_titles": [
-    "Finance Intern",
     "HR Intern",
+    "Finance Intern",
     "Recruitment Intern",
     "Influencer Marketing Intern",
     "Brand Communication Intern"
    ],
-   "unique_ids": 219
+   "unique_ids": 220
   },
   "linkedin": {
-   "at": "2026-12-30T05:46:42.869847+00:00",
-   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "at": "2026-12-30T05:56:43.086257+00:00",
+   "error": "",
+   "fetched": 7,
+   "newest_posted": "2026-12-30",
+   "oldest_posted": "2026-12-29",
+   "sample_titles": [
+    "IT Specialist - BFLP Specialist 2027",
+    "Customer Relationship Management Intern",
+    "IT JAVA Staff Entry",
+    "Security Operations Center Analyst",
+    "Procurement Analyst Intern"
+   ],
+   "unique_ids": 7
   }
  }
 }
