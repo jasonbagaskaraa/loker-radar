@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798614882.5418441,
-  "linkedin": 1798614403.120069
+  "kalibrr": 1798615002.6497324,
+  "linkedin": 1798615002.6497324
  },
  "last_run": {
-  "at": "2026-12-30T07:14:42.541824+00:00",
+  "at": "2026-12-30T07:16:42.649712+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -184,7 +185,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-30T07:14:42.541824+00:00",
+   "at": "2026-12-30T07:16:42.649712+00:00",
    "error": "",
    "fetched": 275,
    "newest_posted": "2026-12-30T07:13:28.172564+00:00",
@@ -196,18 +197,16 @@
     "Visual Designer Intern",
     "Influencer Marketing Intern"
    ],
-   "unique_ids": 262
+   "unique_ids": 267
   },
   "linkedin": {
-   "at": "2026-12-30T07:06:43.120051+00:00",
-   "error": "",
-   "fetched": 1,
-   "newest_posted": "2026-12-29",
-   "oldest_posted": "2026-12-29",
-   "sample_titles": [
-    "Software Engineer"
-   ],
-   "unique_ids": 1
+   "at": "2026-12-30T07:16:42.649712+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
