@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 1,
+   "fails": 0,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798619682.6275227,
-  "linkedin": 1798619202.7693808
+  "kalibrr": 1798619803.1148603,
+  "linkedin": 1798619803.1148603
  },
  "last_run": {
-  "at": "2026-12-30T08:34:42.627504+00:00",
+  "at": "2026-12-30T08:36:43.114842+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -32,7 +33,7 @@
   "kalibrr:intern": {
    "count": 251,
    "n": 251,
-   "newest": "2026-12-30T07:37:48.821215+00:00",
+   "newest": "2026-12-30T07:13:28.172564+00:00",
    "pages": 6
   },
   "kalibrr:magang": {
@@ -184,10 +185,10 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-30T08:34:42.627504+00:00",
+   "at": "2026-12-30T08:36:43.114842+00:00",
    "error": "",
    "fetched": 276,
-   "newest_posted": "2026-12-30T07:37:48.821215+00:00",
+   "newest_posted": "2026-12-30T07:13:28.172564+00:00",
    "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
    "sample_titles": [
     "Finance Intern",
@@ -196,16 +197,18 @@
     "Visual Designer Intern",
     "Influencer Marketing Intern"
    ],
-   "unique_ids": 258
+   "unique_ids": 224
   },
   "linkedin": {
-   "at": "2026-12-30T08:26:42.769361+00:00",
-   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "at": "2026-12-30T08:36:43.114842+00:00",
+   "error": "",
+   "fetched": 1,
+   "newest_posted": "2026-12-29",
+   "oldest_posted": "2026-12-29",
+   "sample_titles": [
+    "Software Engineer"
+   ],
+   "unique_ids": 1
   }
  }
 }
