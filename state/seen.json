@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798626282.5522645,
-  "linkedin": 1798625802.3480496
+  "kalibrr": 1798626402.4822848,
+  "linkedin": 1798626402.4822848
  },
  "last_run": {
-  "at": "2026-12-30T10:24:42.552241+00:00",
+  "at": "2026-12-30T10:26:42.482265+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -184,7 +185,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-30T10:24:42.552241+00:00",
+   "at": "2026-12-30T10:26:42.482265+00:00",
    "error": "",
    "fetched": 275,
    "newest_posted": "2026-12-30T09:59:16.357829+00:00",
@@ -196,22 +197,16 @@
     "Influencer Marketing Intern",
     "Visual Designer Intern"
    ],
-   "unique_ids": 271
+   "unique_ids": 268
   },
   "linkedin": {
-   "at": "2026-12-30T10:16:42.348027+00:00",
-   "error": "",
-   "fetched": 10,
-   "newest_posted": "2026-12-30",
-   "oldest_posted": "2026-12-29",
-   "sample_titles": [
-    "Procurement Analyst Intern",
-    "Actuarial Modelling Intern",
-    "Operations Intern - Work Process Improvement",
-    "Operations Intern - OPS Training",
-    "Building Management Intern"
-   ],
-   "unique_ids": 10
+   "at": "2026-12-30T10:26:42.482265+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
