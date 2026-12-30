@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798608282.8676786,
-  "linkedin": 1798607802.566403
+  "kalibrr": 1798608402.6977506,
+  "linkedin": 1798608402.6977506
  },
  "last_run": {
-  "at": "2026-12-30T05:24:42.867657+00:00",
+  "at": "2026-12-30T05:26:42.697729+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -184,34 +185,28 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-30T05:24:42.867657+00:00",
+   "at": "2026-12-30T05:26:42.697729+00:00",
    "error": "",
    "fetched": 273,
    "newest_posted": "2026-12-30T04:27:42.081010+00:00",
    "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
    "sample_titles": [
-    "HR Intern",
     "Finance Intern",
+    "HR Intern",
     "Recruitment Intern",
     "Influencer Marketing Intern",
     "Brand Communication Intern"
    ],
-   "unique_ids": 269
+   "unique_ids": 267
   },
   "linkedin": {
-   "at": "2026-12-30T05:16:42.566383+00:00",
-   "error": "",
-   "fetched": 10,
-   "newest_posted": "2026-12-30",
-   "oldest_posted": "2026-12-29",
-   "sample_titles": [
-    "Procurement Analyst Intern",
-    "Actuarial Modelling Intern",
-    "Sustainability Trainee",
-    "Customer Relationship Management Intern",
-    "Sales Operation Intern (Next Level Internship)"
-   ],
-   "unique_ids": 10
+   "at": "2026-12-30T05:26:42.697729+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
