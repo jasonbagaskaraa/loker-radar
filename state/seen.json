@@ -15,12 +15,13 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798621482.4103398,
-  "linkedin": 1798621003.159353
+  "kalibrr": 1798621602.4211962,
+  "linkedin": 1798621602.4211962
  },
  "last_run": {
-  "at": "2026-12-30T09:04:42.410322+00:00",
+  "at": "2026-12-30T09:06:42.421179+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -184,7 +185,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-30T09:04:42.410322+00:00",
+   "at": "2026-12-30T09:06:42.421179+00:00",
    "error": "",
    "fetched": 275,
    "newest_posted": "2026-12-30T07:37:48.821215+00:00",
@@ -196,22 +197,18 @@
     "Visual Designer Intern",
     "Influencer Marketing Intern"
    ],
-   "unique_ids": 262
+   "unique_ids": 267
   },
   "linkedin": {
-   "at": "2026-12-30T08:56:43.159335+00:00",
+   "at": "2026-12-30T09:06:42.421179+00:00",
    "error": "",
-   "fetched": 9,
-   "newest_posted": "2026-12-30",
+   "fetched": 1,
+   "newest_posted": "2026-12-29",
    "oldest_posted": "2026-12-29",
    "sample_titles": [
-    "IT Specialist - BFLP Specialist 2027",
-    "Building Management Intern",
-    "Customer Relationship Management Intern",
-    "IT Operations Support",
-    "Security Operations Center Analyst"
+    "Software Engineer"
    ],
-   "unique_ids": 9
+   "unique_ids": 1
   }
  }
 }
