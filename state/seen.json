@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 1,
+   "fails": 2,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798616682.294949,
-  "linkedin": 1798616202.53089
+  "kalibrr": 1798616802.7274537,
+  "linkedin": 1798616802.7274537
  },
  "last_run": {
-  "at": "2026-12-30T07:44:42.294930+00:00",
+  "at": "2026-12-30T07:46:42.727436+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -32,7 +33,7 @@
   "kalibrr:intern": {
    "count": 251,
    "n": 251,
-   "newest": "2026-12-30T07:37:48.821215+00:00",
+   "newest": "2026-12-30T07:13:28.172564+00:00",
    "pages": 6
   },
   "kalibrr:magang": {
@@ -184,10 +185,10 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-30T07:44:42.294930+00:00",
+   "at": "2026-12-30T07:46:42.727436+00:00",
    "error": "",
    "fetched": 276,
-   "newest_posted": "2026-12-30T07:37:48.821215+00:00",
+   "newest_posted": "2026-12-30T07:13:28.172564+00:00",
    "oldest_posted": "2026-01-28T07:52:00.398090+00:00",
    "sample_titles": [
     "Finance Intern",
@@ -196,10 +197,10 @@
     "Visual Designer Intern",
     "Influencer Marketing Intern"
    ],
-   "unique_ids": 270
+   "unique_ids": 224
   },
   "linkedin": {
-   "at": "2026-12-30T07:36:42.530871+00:00",
+   "at": "2026-12-30T07:46:42.727436+00:00",
    "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
    "fetched": 0,
    "newest_posted": "",
