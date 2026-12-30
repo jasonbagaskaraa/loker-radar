@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798640701.4969559,
-  "linkedin": 1798640221.2832267
+  "kalibrr": 1798640821.5495372,
+  "linkedin": 1798640821.5495372
  },
  "last_run": {
-  "at": "2026-12-30T14:25:01.496934+00:00",
+  "at": "2026-12-30T14:27:01.549514+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -184,7 +185,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-30T14:25:01.496934+00:00",
+   "at": "2026-12-30T14:27:01.549514+00:00",
    "error": "",
    "fetched": 275,
    "newest_posted": "2026-12-30T09:59:16.357829+00:00",
@@ -196,22 +197,16 @@
     "Visual Designer Intern",
     "Brand Communication Intern"
    ],
-   "unique_ids": 269
+   "unique_ids": 270
   },
   "linkedin": {
-   "at": "2026-12-30T14:17:01.283205+00:00",
-   "error": "",
-   "fetched": 5,
-   "newest_posted": "2026-12-30",
-   "oldest_posted": "2026-12-30",
-   "sample_titles": [
-    "Operations Intern - Work Process Improvement",
-    "Operations Intern - OPS Training",
-    "Building Management Intern",
-    "Finance Support Intern",
-    "Technical Sales Engineer Intern"
-   ],
-   "unique_ids": 5
+   "at": "2026-12-30T14:27:01.549514+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
