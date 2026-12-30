@@ -15,12 +15,13 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798641901.374704,
-  "linkedin": 1798641422.003099
+  "kalibrr": 1798642022.117811,
+  "linkedin": 1798642022.117811
  },
  "last_run": {
-  "at": "2026-12-30T14:45:01.374683+00:00",
+  "at": "2026-12-30T14:47:02.117791+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -184,7 +185,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-30T14:45:01.374683+00:00",
+   "at": "2026-12-30T14:47:02.117791+00:00",
    "error": "",
    "fetched": 275,
    "newest_posted": "2026-12-30T09:59:16.357829+00:00",
@@ -196,18 +197,22 @@
     "Influencer Marketing Intern",
     "Visual Designer Intern"
    ],
-   "unique_ids": 271
+   "unique_ids": 270
   },
   "linkedin": {
-   "at": "2026-12-30T14:37:02.003076+00:00",
+   "at": "2026-12-30T14:47:02.117791+00:00",
    "error": "",
-   "fetched": 1,
+   "fetched": 7,
    "newest_posted": "2026-12-30",
    "oldest_posted": "2026-12-30",
    "sample_titles": [
-    "Operations Intern - OPS Training"
+    "Operations Intern - Work Process Improvement",
+    "Operations Intern - OPS Training",
+    "Building Management Intern",
+    "Finance Support Intern",
+    "Intern, Product Development & Sourcing Footwear (Brebes)"
    ],
-   "unique_ids": 1
+   "unique_ids": 7
   }
  }
 }
