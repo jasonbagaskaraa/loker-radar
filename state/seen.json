@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798700925.7349515,
-  "linkedin": 1798700446.0294945
+  "kalibrr": 1798701045.9601214,
+  "linkedin": 1798701045.9601214
  },
  "last_run": {
-  "at": "2026-12-31T07:08:45.734917+00:00",
+  "at": "2026-12-31T07:10:45.960104+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 4,
+  "passed_filter": 5,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -186,7 +187,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-31T07:08:45.734917+00:00",
+   "at": "2026-12-31T07:10:45.960104+00:00",
    "error": "",
    "fetched": 230,
    "newest_posted": "2026-12-31T06:54:24.179505+00:00",
@@ -198,20 +199,22 @@
     "Visual Designer Intern",
     "Brand Communication Intern"
    ],
-   "unique_ids": 227
+   "unique_ids": 228
   },
   "linkedin": {
-   "at": "2026-12-31T07:00:46.029473+00:00",
+   "at": "2026-12-31T07:10:45.960104+00:00",
    "error": "",
-   "fetched": 3,
+   "fetched": 6,
    "newest_posted": "2026-12-31",
    "oldest_posted": "2026-12-30",
    "sample_titles": [
-    "Web Development",
-    "Magang IT Security",
-    "Operations Intern - OPS Training"
+    "Operations Intern - Work Process Improvement",
+    "Operations Intern - OPS Training",
+    "Customer Relationship Management Internship",
+    "Intern, Product Development & Sourcing Footwear (Brebes)",
+    "Finance Intern"
    ],
-   "unique_ids": 3
+   "unique_ids": 6
   }
  }
 }
