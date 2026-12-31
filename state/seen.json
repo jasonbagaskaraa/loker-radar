@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798692504.318816,
-  "linkedin": 1798692025.067209
+  "kalibrr": 1798692624.9492953,
+  "linkedin": 1798692624.9492953
  },
  "last_run": {
-  "at": "2026-12-31T04:48:24.318798+00:00",
+  "at": "2026-12-31T04:50:24.949278+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 4,
+  "passed_filter": 5,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -186,7 +187,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-31T04:48:24.318798+00:00",
+   "at": "2026-12-31T04:50:24.949278+00:00",
    "error": "",
    "fetched": 228,
    "newest_posted": "2026-12-31T02:04:35.196333+00:00",
@@ -201,19 +202,19 @@
    "unique_ids": 226
   },
   "linkedin": {
-   "at": "2026-12-31T04:40:25.067192+00:00",
+   "at": "2026-12-31T04:50:24.949278+00:00",
    "error": "",
-   "fetched": 8,
+   "fetched": 10,
    "newest_posted": "2026-12-31",
    "oldest_posted": "2026-12-30",
    "sample_titles": [
-    "Operations Intern - Work Process Improvement",
+    "Magang IT Security",
+    "Web Development",
     "Operations Intern - OPS Training",
-    "Building Management Intern",
-    "Customer Relationship Management Internship",
-    "Intern, Product Development & Sourcing Footwear (Brebes)"
+    "Junior IT Support",
+    "TS Implementation Engineer (L1)"
    ],
-   "unique_ids": 8
+   "unique_ids": 10
   }
  }
 }
