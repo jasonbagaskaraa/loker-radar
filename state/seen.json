@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798756782.2887099,
-  "linkedin": 1798756303.127423
+  "kalibrr": 1798756917.9861813,
+  "linkedin": 1798756917.9861813
  },
  "last_run": {
-  "at": "2026-12-31T22:39:42.288696+00:00",
+  "at": "2026-12-31T22:41:57.986163+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 4,
+  "passed_filter": 7,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -192,7 +193,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-31T22:39:42.288696+00:00",
+   "at": "2026-12-31T22:41:57.986163+00:00",
    "error": "",
    "fetched": 229,
    "newest_posted": "2026-12-31T10:10:28.995475+00:00",
@@ -207,15 +208,19 @@
    "unique_ids": 227
   },
   "linkedin": {
-   "at": "2026-12-31T22:31:43.127409+00:00",
+   "at": "2026-12-31T22:41:57.986163+00:00",
    "error": "",
-   "fetched": 1,
+   "fetched": 10,
    "newest_posted": "2026-12-31",
    "oldest_posted": "2026-12-31",
    "sample_titles": [
-    "IT Quality Assurance Internship"
+    "Sustainability Data Management Intern",
+    "PRGM Intern",
+    "Logistik Intern (Samarinda)",
+    "Actuarial Intern",
+    "Finance Accounting Mandarin Speaker Intern"
    ],
-   "unique_ids": 1
+   "unique_ids": 10
   }
  }
 }
