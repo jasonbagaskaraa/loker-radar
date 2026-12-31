@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798714725.826216,
-  "linkedin": 1798714246.1808872
+  "kalibrr": 1798714846.1099718,
+  "linkedin": 1798714846.1099718
  },
  "last_run": {
-  "at": "2026-12-31T10:58:45.826198+00:00",
+  "at": "2026-12-31T11:00:46.109950+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 4,
+  "passed_filter": 5,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -190,7 +191,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-31T10:58:45.826198+00:00",
+   "at": "2026-12-31T11:00:46.109950+00:00",
    "error": "",
    "fetched": 233,
    "newest_posted": "2026-12-31T10:10:28.995475+00:00",
@@ -205,19 +206,16 @@
    "unique_ids": 231
   },
   "linkedin": {
-   "at": "2026-12-31T10:50:46.180869+00:00",
+   "at": "2026-12-31T11:00:46.109950+00:00",
    "error": "",
-   "fetched": 10,
+   "fetched": 2,
    "newest_posted": "2026-12-31",
    "oldest_posted": "2026-12-30",
    "sample_titles": [
-    "IT Quality Assurance Internship",
     "Web Development",
-    "TS Implementation Engineer (L1)",
-    "Database Administrator",
-    "Sustainability Data Management Intern"
+    "IT Quality Assurance Internship"
    ],
-   "unique_ids": 10
+   "unique_ids": 2
   }
  }
 }
