@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798709326.0427945,
-  "linkedin": 1798708845.9851422
+  "kalibrr": 1798709446.016849,
+  "linkedin": 1798709446.016849
  },
  "last_run": {
-  "at": "2026-12-31T09:28:46.042775+00:00",
+  "at": "2026-12-31T09:30:46.016830+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 4,
+  "passed_filter": 5,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -190,7 +191,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-31T09:28:46.042775+00:00",
+   "at": "2026-12-31T09:30:46.016830+00:00",
    "error": "",
    "fetched": 230,
    "newest_posted": "2026-12-31T06:54:24.179505+00:00",
@@ -202,22 +203,19 @@
     "Visual Designer Intern",
     "Brand Communication Intern"
    ],
-   "unique_ids": 228
+   "unique_ids": 227
   },
   "linkedin": {
-   "at": "2026-12-31T09:20:45.985122+00:00",
+   "at": "2026-12-31T09:30:46.016830+00:00",
    "error": "",
-   "fetched": 10,
+   "fetched": 2,
    "newest_posted": "2026-12-31",
    "oldest_posted": "2026-12-30",
    "sample_titles": [
-    "IT Quality Assurance Internship",
     "Web Development",
-    "TS Implementation Engineer (L1)",
-    "Database Administrator",
-    "Sustainability Data Management Intern"
+    "IT Quality Assurance Internship"
    ],
-   "unique_ids": 10
+   "unique_ids": 2
   }
  }
 }
