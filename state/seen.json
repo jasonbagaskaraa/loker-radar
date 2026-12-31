@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798730943.410058,
-  "linkedin": 1798730464.1813443
+  "kalibrr": 1798731064.1718805,
+  "linkedin": 1798731064.1718805
  },
  "last_run": {
-  "at": "2026-12-31T15:29:03.410042+00:00",
+  "at": "2026-12-31T15:31:04.171863+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 4,
+  "passed_filter": 5,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -192,7 +193,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-31T15:29:03.410042+00:00",
+   "at": "2026-12-31T15:31:04.171863+00:00",
    "error": "",
    "fetched": 233,
    "newest_posted": "2026-12-31T10:10:28.995475+00:00",
@@ -207,19 +208,16 @@
    "unique_ids": 231
   },
   "linkedin": {
-   "at": "2026-12-31T15:21:04.181328+00:00",
+   "at": "2026-12-31T15:31:04.171863+00:00",
    "error": "",
-   "fetched": 7,
+   "fetched": 2,
    "newest_posted": "2026-12-31",
    "oldest_posted": "2026-12-30",
    "sample_titles": [
-    "IT Quality Assurance Internship",
-    "Data Center Operations Trainee, AWS Data Center Operation",
-    "Data Center Engineering Operation (DCEO) Trainee",
-    "Sustainability Data Management Intern",
-    "Customer Relationship Management Internship"
+    "Web Development",
+    "IT Quality Assurance Internship"
    ],
-   "unique_ids": 7
+   "unique_ids": 2
   }
  }
 }
