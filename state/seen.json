@@ -9,22 +9,23 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 1,
+   "fails": 0,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798743582.922082,
-  "linkedin": 1798743102.68982
+  "kalibrr": 1798743702.9702344,
+  "linkedin": 1798743702.9702344
  },
  "last_run": {
-  "at": "2026-12-31T18:59:42.922064+00:00",
+  "at": "2026-12-31T19:01:42.970217+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 4,
+  "passed_filter": 5,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -192,7 +193,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-31T18:59:42.922064+00:00",
+   "at": "2026-12-31T19:01:42.970217+00:00",
    "error": "",
    "fetched": 229,
    "newest_posted": "2026-12-31T10:10:28.995475+00:00",
@@ -207,13 +208,15 @@
    "unique_ids": 227
   },
   "linkedin": {
-   "at": "2026-12-31T18:51:42.689801+00:00",
-   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "at": "2026-12-31T19:01:42.970217+00:00",
+   "error": "",
+   "fetched": 1,
+   "newest_posted": "2026-12-31",
+   "oldest_posted": "2026-12-31",
+   "sample_titles": [
+    "IT Quality Assurance Internship"
+   ],
+   "unique_ids": 1
   }
  }
 }
