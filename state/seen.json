@@ -9,22 +9,23 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 4,
+   "fails": 0,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798714125.2294967,
-  "linkedin": 1798713645.47052
+  "kalibrr": 1798714246.1808872,
+  "linkedin": 1798714246.1808872
  },
  "last_run": {
-  "at": "2026-12-31T10:48:45.229479+00:00",
+  "at": "2026-12-31T10:50:46.180869+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 4,
+  "passed_filter": 6,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -190,7 +191,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-31T10:48:45.229479+00:00",
+   "at": "2026-12-31T10:50:46.180869+00:00",
    "error": "",
    "fetched": 233,
    "newest_posted": "2026-12-31T10:10:28.995475+00:00",
@@ -205,13 +206,19 @@
    "unique_ids": 231
   },
   "linkedin": {
-   "at": "2026-12-31T10:40:45.470501+00:00",
-   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "at": "2026-12-31T10:50:46.180869+00:00",
+   "error": "",
+   "fetched": 10,
+   "newest_posted": "2026-12-31",
+   "oldest_posted": "2026-12-30",
+   "sample_titles": [
+    "IT Quality Assurance Internship",
+    "Web Development",
+    "TS Implementation Engineer (L1)",
+    "Database Administrator",
+    "Sustainability Data Management Intern"
+   ],
+   "unique_ids": 10
   }
  }
 }
