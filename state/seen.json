@@ -9,22 +9,23 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 3,
+   "fails": 0,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798699124.8982334,
-  "linkedin": 1798698644.815274
+  "kalibrr": 1798699245.2043033,
+  "linkedin": 1798699245.2043033
  },
  "last_run": {
-  "at": "2026-12-31T06:38:44.898212+00:00",
+  "at": "2026-12-31T06:40:45.204278+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 4,
+  "passed_filter": 5,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -186,7 +187,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-31T06:38:44.898212+00:00",
+   "at": "2026-12-31T06:40:45.204278+00:00",
    "error": "",
    "fetched": 230,
    "newest_posted": "2026-12-31T06:17:57.379679+00:00",
@@ -198,16 +199,22 @@
     "Visual Designer Intern",
     "Brand Communication Intern"
    ],
-   "unique_ids": 227
+   "unique_ids": 228
   },
   "linkedin": {
-   "at": "2026-12-31T06:30:44.815256+00:00",
-   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "at": "2026-12-31T06:40:45.204278+00:00",
+   "error": "",
+   "fetched": 6,
+   "newest_posted": "2026-12-31",
+   "oldest_posted": "2026-12-30",
+   "sample_titles": [
+    "Operations Intern - Work Process Improvement",
+    "Operations Intern - OPS Training",
+    "Customer Relationship Management Internship",
+    "Intern, Product Development & Sourcing Footwear (Brebes)",
+    "Finance Intern"
+   ],
+   "unique_ids": 6
   }
  }
 }
