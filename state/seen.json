@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798742982.2385187,
-  "linkedin": 1798742503.0944898
+  "kalibrr": 1798743102.68982,
+  "linkedin": 1798743102.68982
  },
  "last_run": {
-  "at": "2026-12-31T18:49:42.238500+00:00",
+  "at": "2026-12-31T18:51:42.689801+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -192,7 +193,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-31T18:49:42.238500+00:00",
+   "at": "2026-12-31T18:51:42.689801+00:00",
    "error": "",
    "fetched": 229,
    "newest_posted": "2026-12-31T10:10:28.995475+00:00",
@@ -207,19 +208,13 @@
    "unique_ids": 227
   },
   "linkedin": {
-   "at": "2026-12-31T18:41:43.094474+00:00",
-   "error": "",
-   "fetched": 8,
-   "newest_posted": "2026-12-31",
-   "oldest_posted": "2026-12-31",
-   "sample_titles": [
-    "Sustainability Data Management Intern",
-    "PRGM Intern",
-    "Actuarial Intern",
-    "Finance Accounting Mandarin Speaker Intern",
-    "Customer Relationship Management Internship"
-   ],
-   "unique_ids": 8
+   "at": "2026-12-31T18:51:42.689801+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
