@@ -15,13 +15,12 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798690224.3825552,
+  "kalibrr": 1798690344.3114872,
   "linkedin": 1798690224.3825552
  },
  "last_run": {
-  "at": "2026-12-31T04:10:24.382538+00:00",
+  "at": "2026-12-31T04:12:24.311467+00:00",
   "checked": [
-   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -187,7 +186,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-31T04:10:24.382538+00:00",
+   "at": "2026-12-31T04:12:24.311467+00:00",
    "error": "",
    "fetched": 228,
    "newest_posted": "2026-12-31T02:04:35.196333+00:00",
@@ -199,7 +198,7 @@
     "Visual Designer Intern",
     "Brand Communication Intern"
    ],
-   "unique_ids": 226
+   "unique_ids": 215
   },
   "linkedin": {
    "at": "2026-12-31T04:10:24.382538+00:00",
