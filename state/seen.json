@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798711725.814775,
-  "linkedin": 1798711246.0040882
+  "kalibrr": 1798711845.3107405,
+  "linkedin": 1798711845.3107405
  },
  "last_run": {
-  "at": "2026-12-31T10:08:45.814755+00:00",
+  "at": "2026-12-31T10:10:45.310723+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -30,9 +31,9 @@
  },
  "query_diag": {
   "kalibrr:intern": {
-   "count": 213,
-   "n": 213,
-   "newest": "2026-12-31T09:37:50.691617+00:00",
+   "count": 215,
+   "n": 215,
+   "newest": "2026-12-31T10:10:28.995475+00:00",
    "pages": 5
   },
   "kalibrr:magang": {
@@ -190,10 +191,10 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-31T10:08:45.814755+00:00",
+   "at": "2026-12-31T10:10:45.310723+00:00",
    "error": "",
-   "fetched": 231,
-   "newest_posted": "2026-12-31T09:37:50.691617+00:00",
+   "fetched": 233,
+   "newest_posted": "2026-12-31T10:10:28.995475+00:00",
    "oldest_posted": "2026-02-20T02:33:25.418814+00:00",
    "sample_titles": [
     "Finance Intern",
@@ -202,19 +203,16 @@
     "Visual Designer Intern",
     "Brand Communication Intern"
    ],
-   "unique_ids": 228
+   "unique_ids": 231
   },
   "linkedin": {
-   "at": "2026-12-31T10:00:46.004069+00:00",
-   "error": "",
-   "fetched": 2,
-   "newest_posted": "2026-12-31",
-   "oldest_posted": "2026-12-30",
-   "sample_titles": [
-    "Web Development",
-    "IT Quality Assurance Internship"
-   ],
-   "unique_ids": 2
+   "at": "2026-12-31T10:10:45.310723+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
