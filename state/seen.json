@@ -9,22 +9,23 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 2,
+   "fails": 0,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798689504.9032793,
-  "linkedin": 1798689024.373195
+  "kalibrr": 1798689624.9401815,
+  "linkedin": 1798689624.9401815
  },
  "last_run": {
-  "at": "2026-12-31T03:58:24.903261+00:00",
+  "at": "2026-12-31T04:00:24.940163+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 4,
+  "passed_filter": 5,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -186,7 +187,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-31T03:58:24.903261+00:00",
+   "at": "2026-12-31T04:00:24.940163+00:00",
    "error": "",
    "fetched": 228,
    "newest_posted": "2026-12-31T02:04:35.196333+00:00",
@@ -201,13 +202,17 @@
    "unique_ids": 226
   },
   "linkedin": {
-   "at": "2026-12-31T03:50:24.373177+00:00",
-   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "at": "2026-12-31T04:00:24.940163+00:00",
+   "error": "",
+   "fetched": 3,
+   "newest_posted": "2026-12-31",
+   "oldest_posted": "2026-12-30",
+   "sample_titles": [
+    "Web Development",
+    "Magang IT Security",
+    "Operations Intern - OPS Training"
+   ],
+   "unique_ids": 3
   }
  }
 }
