@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798700325.4523938,
-  "linkedin": 1798699845.2494528
+  "kalibrr": 1798700446.0294945,
+  "linkedin": 1798700446.0294945
  },
  "last_run": {
-  "at": "2026-12-31T06:58:45.452372+00:00",
+  "at": "2026-12-31T07:00:46.029473+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 4,
+  "passed_filter": 5,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -186,7 +187,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-31T06:58:45.452372+00:00",
+   "at": "2026-12-31T07:00:46.029473+00:00",
    "error": "",
    "fetched": 230,
    "newest_posted": "2026-12-31T06:54:24.179505+00:00",
@@ -198,22 +199,20 @@
     "Visual Designer Intern",
     "Brand Communication Intern"
    ],
-   "unique_ids": 227
+   "unique_ids": 228
   },
   "linkedin": {
-   "at": "2026-12-31T06:50:45.249434+00:00",
+   "at": "2026-12-31T07:00:46.029473+00:00",
    "error": "",
-   "fetched": 10,
+   "fetched": 3,
    "newest_posted": "2026-12-31",
    "oldest_posted": "2026-12-30",
    "sample_titles": [
-    "Magang IT Security",
     "Web Development",
-    "Operations Intern - OPS Training",
-    "TS Implementation Engineer (L1)",
-    "Database Administrator"
+    "Magang IT Security",
+    "Operations Intern - OPS Training"
    ],
-   "unique_ids": 10
+   "unique_ids": 3
   }
  }
 }
