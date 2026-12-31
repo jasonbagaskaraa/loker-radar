@@ -9,22 +9,23 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 11,
-   "warned": true
+   "fails": 0,
+   "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798722544.1038172,
-  "linkedin": 1798722063.2493515
+  "kalibrr": 1798722664.022215,
+  "linkedin": 1798722664.022215
  },
  "last_run": {
-  "at": "2026-12-31T13:09:04.103802+00:00",
+  "at": "2026-12-31T13:11:04.022200+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
-  "matched_new": 0,
-  "passed_filter": 4,
+  "matched_new": 1,
+  "passed_filter": 7,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -60,6 +61,7 @@
   "LinkedIn:4495594684": "2026-12-19T09:42:57.289661+00:00",
   "LinkedIn:4496146344": "2026-12-05T16:28:49.377148+00:00",
   "LinkedIn:4496149223": "2026-12-05T16:28:49.377148+00:00",
+  "LinkedIn:4496395942": "2026-12-31T13:11:04.022200+00:00",
   "LinkedIn:4497373701": "2026-12-04T13:43:45.595516+00:00",
   "LinkedIn:4497375634": "2026-12-05T03:05:23.832167+00:00",
   "LinkedIn:4497389523": "2026-12-04T13:43:45.595516+00:00",
@@ -123,6 +125,7 @@
   "x:center of excellence coe data migration intern|smart": "2026-12-07T20:10:57.349765+00:00",
   "x:cloud engineer intern|cloudmile": "2026-12-07T14:20:44.005720+00:00",
   "x:content specialist ai search geo internship|gtmlab": "2026-12-23T03:25:55.313705+00:00",
+  "x:critical infrastructure engineer intern fielding engineering|amazon web services aws": "2026-12-31T13:11:04.022200+00:00",
   "x:data analyst intern group service|seven retail group": "2026-12-15T12:58:27.019197+00:00",
   "x:data analyst intern|polytama propindo": "2026-12-11T08:43:55.264567+00:00",
   "x:data intern|tada": "2026-12-09T03:22:02.067467+00:00",
@@ -190,7 +193,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-31T13:09:04.103802+00:00",
+   "at": "2026-12-31T13:11:04.022200+00:00",
    "error": "",
    "fetched": 233,
    "newest_posted": "2026-12-31T10:10:28.995475+00:00",
@@ -205,13 +208,19 @@
    "unique_ids": 231
   },
   "linkedin": {
-   "at": "2026-12-31T13:01:03.249337+00:00",
-   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "at": "2026-12-31T13:11:04.022200+00:00",
+   "error": "",
+   "fetched": 8,
+   "newest_posted": "2026-12-31",
+   "oldest_posted": "2026-12-30",
+   "sample_titles": [
+    "Sustainability Data Management Intern",
+    "Actuarial Intern",
+    "Finance Accounting Mandarin Speaker Intern",
+    "Customer Relationship Management Internship",
+    "Intern, Product Development & Sourcing Footwear (Brebes)"
+   ],
+   "unique_ids": 8
   }
  }
 }
