@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798715944.0086932,
-  "linkedin": 1798715464.1713002
+  "kalibrr": 1798716063.940662,
+  "linkedin": 1798716063.940662
  },
  "last_run": {
-  "at": "2026-12-31T11:19:04.008669+00:00",
+  "at": "2026-12-31T11:21:03.940647+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -190,7 +191,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-31T11:19:04.008669+00:00",
+   "at": "2026-12-31T11:21:03.940647+00:00",
    "error": "",
    "fetched": 233,
    "newest_posted": "2026-12-31T10:10:28.995475+00:00",
@@ -205,19 +206,13 @@
    "unique_ids": 231
   },
   "linkedin": {
-   "at": "2026-12-31T11:11:04.171286+00:00",
-   "error": "",
-   "fetched": 6,
-   "newest_posted": "2026-12-31",
-   "oldest_posted": "2026-12-30",
-   "sample_titles": [
-    "Sustainability Data Management Intern",
-    "Finance Accounting Mandarin Speaker Intern",
-    "Customer Relationship Management Internship",
-    "Intern, Product Development & Sourcing Footwear (Brebes)",
-    "Finance Intern"
-   ],
-   "unique_ids": 6
+   "at": "2026-12-31T11:21:03.940647+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
