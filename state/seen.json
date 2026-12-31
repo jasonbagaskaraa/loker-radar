@@ -9,22 +9,23 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 2,
+   "fails": 0,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798727343.7490458,
-  "linkedin": 1798726863.837233
+  "kalibrr": 1798727464.167007,
+  "linkedin": 1798727464.167007
  },
  "last_run": {
-  "at": "2026-12-31T14:29:03.749030+00:00",
+  "at": "2026-12-31T14:31:04.166992+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 4,
+  "passed_filter": 5,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -192,7 +193,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-31T14:29:03.749030+00:00",
+   "at": "2026-12-31T14:31:04.166992+00:00",
    "error": "",
    "fetched": 233,
    "newest_posted": "2026-12-31T10:10:28.995475+00:00",
@@ -207,13 +208,16 @@
    "unique_ids": 231
   },
   "linkedin": {
-   "at": "2026-12-31T14:21:03.837219+00:00",
-   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "at": "2026-12-31T14:31:04.166992+00:00",
+   "error": "",
+   "fetched": 2,
+   "newest_posted": "2026-12-31",
+   "oldest_posted": "2026-12-30",
+   "sample_titles": [
+    "Web Development",
+    "IT Quality Assurance Internship"
+   ],
+   "unique_ids": 2
   }
  }
 }
