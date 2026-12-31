@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798679304.4078214,
-  "linkedin": 1798678825.1245434
+  "kalibrr": 1798679424.5841637,
+  "linkedin": 1798679424.5841637
  },
  "last_run": {
-  "at": "2026-12-31T01:08:24.407804+00:00",
+  "at": "2026-12-31T01:10:24.584146+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -184,7 +185,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-31T01:08:24.407804+00:00",
+   "at": "2026-12-31T01:10:24.584146+00:00",
    "error": "",
    "fetched": 225,
    "newest_posted": "2026-12-30T09:59:16.357829+00:00",
@@ -196,19 +197,16 @@
     "Visual Designer Intern",
     "Brand Communication Intern"
    ],
-   "unique_ids": 221
+   "unique_ids": 223
   },
   "linkedin": {
-   "at": "2026-12-31T01:00:25.124526+00:00",
-   "error": "",
-   "fetched": 2,
-   "newest_posted": "2026-12-30",
-   "oldest_posted": "2026-12-30",
-   "sample_titles": [
-    "Web Development",
-    "Operations Intern - OPS Training"
-   ],
-   "unique_ids": 2
+   "at": "2026-12-31T01:10:24.584146+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
