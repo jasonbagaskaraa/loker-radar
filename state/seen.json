@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 4,
+   "fails": 5,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798681704.4137418,
-  "linkedin": 1798681224.8421662
+  "kalibrr": 1798681824.3421948,
+  "linkedin": 1798681824.3421948
  },
  "last_run": {
-  "at": "2026-12-31T01:48:24.413725+00:00",
+  "at": "2026-12-31T01:50:24.342175+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -30,9 +31,9 @@
  },
  "query_diag": {
   "kalibrr:intern": {
-   "count": 207,
-   "n": 207,
-   "newest": "2026-12-31T01:45:25.545901+00:00",
+   "count": 208,
+   "n": 208,
+   "newest": "2026-12-31T01:50:21.762549+00:00",
    "pages": 5
   },
   "kalibrr:magang": {
@@ -184,10 +185,10 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-31T01:48:24.413725+00:00",
+   "at": "2026-12-31T01:50:24.342175+00:00",
    "error": "",
-   "fetched": 225,
-   "newest_posted": "2026-12-31T01:45:25.545901+00:00",
+   "fetched": 226,
+   "newest_posted": "2026-12-31T01:50:21.762549+00:00",
    "oldest_posted": "2026-02-20T02:33:25.418814+00:00",
    "sample_titles": [
     "Finance Intern",
@@ -196,10 +197,10 @@
     "Visual Designer Intern",
     "Brand Communication Intern"
    ],
-   "unique_ids": 223
+   "unique_ids": 224
   },
   "linkedin": {
-   "at": "2026-12-31T01:40:24.842148+00:00",
+   "at": "2026-12-31T01:50:24.342175+00:00",
    "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
    "fetched": 0,
    "newest_posted": "",
