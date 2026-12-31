@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798675104.4371552,
-  "linkedin": 1798674624.9658437
+  "kalibrr": 1798675224.7667317,
+  "linkedin": 1798675224.7667317
  },
  "last_run": {
-  "at": "2026-12-30T23:58:24.437138+00:00",
+  "at": "2026-12-31T00:00:24.766715+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -184,7 +185,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2026-12-30T23:58:24.437138+00:00",
+   "at": "2026-12-31T00:00:24.766715+00:00",
    "error": "",
    "fetched": 225,
    "newest_posted": "2026-12-30T09:59:16.357829+00:00",
@@ -196,22 +197,16 @@
     "Visual Designer Intern",
     "Brand Communication Intern"
    ],
-   "unique_ids": 222
+   "unique_ids": 223
   },
   "linkedin": {
-   "at": "2026-12-30T23:50:24.965826+00:00",
-   "error": "",
-   "fetched": 10,
-   "newest_posted": "2026-12-30",
-   "oldest_posted": "2026-12-30",
-   "sample_titles": [
-    "Web Development",
-    "Operations Intern - OPS Training",
-    "TS Implementation Engineer (L1)",
-    "Database Administrator",
-    "Building Management Intern"
-   ],
-   "unique_ids": 10
+   "at": "2026-12-31T00:00:24.766715+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
