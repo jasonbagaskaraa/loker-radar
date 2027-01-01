@@ -9,22 +9,23 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 1,
+   "fails": 0,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798803625.4943612,
-  "linkedin": 1798803145.5904164
+  "kalibrr": 1798803745.8390067,
+  "linkedin": 1798803745.8390067
  },
  "last_run": {
-  "at": "2027-01-01T11:40:25.494349+00:00",
+  "at": "2027-01-01T11:42:25.838994+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 4,
+  "passed_filter": 5,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -192,7 +193,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2027-01-01T11:40:25.494349+00:00",
+   "at": "2027-01-01T11:42:25.838994+00:00",
    "error": "",
    "fetched": 229,
    "newest_posted": "2026-12-31T10:10:28.995475+00:00",
@@ -207,13 +208,19 @@
    "unique_ids": 227
   },
   "linkedin": {
-   "at": "2027-01-01T11:32:25.590403+00:00",
-   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "at": "2027-01-01T11:42:25.838994+00:00",
+   "error": "",
+   "fetched": 10,
+   "newest_posted": "2027-01-01",
+   "oldest_posted": "2026-12-31",
+   "sample_titles": [
+    "PRGM Intern",
+    "Functional Internship – Expression of interest",
+    "Business Analyst, Internship, Indonesia",
+    "Actuarial Intern",
+    "Associate, Internship, Indonesia"
+   ],
+   "unique_ids": 10
   }
  }
 }
