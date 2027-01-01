@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798768197.9409666,
-  "linkedin": 1798767718.0240228
+  "kalibrr": 1798768318.0689282,
+  "linkedin": 1798768318.0689282
  },
  "last_run": {
-  "at": "2027-01-01T01:49:57.940947+00:00",
+  "at": "2027-01-01T01:51:58.068890+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 4,
+  "passed_filter": 6,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -192,7 +193,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2027-01-01T01:49:57.940947+00:00",
+   "at": "2027-01-01T01:51:58.068890+00:00",
    "error": "",
    "fetched": 229,
    "newest_posted": "2026-12-31T10:10:28.995475+00:00",
@@ -207,19 +208,19 @@
    "unique_ids": 227
   },
   "linkedin": {
-   "at": "2027-01-01T01:41:58.024004+00:00",
+   "at": "2027-01-01T01:51:58.068890+00:00",
    "error": "",
-   "fetched": 8,
+   "fetched": 5,
    "newest_posted": "2026-12-31",
    "oldest_posted": "2026-12-31",
    "sample_titles": [
+    "Data Center Operations Trainee, AWS Data Center Operation",
+    "Data Center Engineering Operation (DCEO) Trainee",
     "Sustainability Data Management Intern",
-    "PRGM Intern",
-    "Actuarial Intern",
-    "Finance Accounting Mandarin Speaker Intern",
-    "Customer Relationship Management Internship"
+    "Customer Relationship Management Internship",
+    "Critical Infrastructure Engineer Intern, Fielding Engineering"
    ],
-   "unique_ids": 8
+   "unique_ids": 5
   }
  }
 }
