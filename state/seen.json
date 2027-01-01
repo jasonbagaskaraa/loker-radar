@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798771197.417438,
-  "linkedin": 1798770718.1048956
+  "kalibrr": 1798771318.083471,
+  "linkedin": 1798771318.083471
  },
  "last_run": {
-  "at": "2027-01-01T02:39:57.417417+00:00",
+  "at": "2027-01-01T02:41:58.083450+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 4,
+  "passed_filter": 6,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -192,7 +193,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2027-01-01T02:39:57.417417+00:00",
+   "at": "2027-01-01T02:41:58.083450+00:00",
    "error": "",
    "fetched": 229,
    "newest_posted": "2026-12-31T10:10:28.995475+00:00",
@@ -207,13 +208,19 @@
    "unique_ids": 227
   },
   "linkedin": {
-   "at": "2027-01-01T02:31:58.104876+00:00",
+   "at": "2027-01-01T02:41:58.083450+00:00",
    "error": "",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "fetched": 7,
+   "newest_posted": "2026-12-31",
+   "oldest_posted": "2026-12-31",
+   "sample_titles": [
+    "Sustainability Data Management Intern",
+    "PRGM Intern",
+    "Actuarial Intern",
+    "Finance Accounting Mandarin Speaker Intern",
+    "Finance Operation Paid Intern"
+   ],
+   "unique_ids": 7
   }
  }
 }
