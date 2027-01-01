@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798807225.8212132,
-  "linkedin": 1798806745.1621983
+  "kalibrr": 1798807346.0810432,
+  "linkedin": 1798807346.0810432
  },
  "last_run": {
-  "at": "2027-01-01T12:40:25.821201+00:00",
+  "at": "2027-01-01T12:42:26.081031+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 4,
+  "passed_filter": 5,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -192,7 +193,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2027-01-01T12:40:25.821201+00:00",
+   "at": "2027-01-01T12:42:26.081031+00:00",
    "error": "",
    "fetched": 229,
    "newest_posted": "2026-12-31T10:10:28.995475+00:00",
@@ -207,17 +208,19 @@
    "unique_ids": 227
   },
   "linkedin": {
-   "at": "2027-01-01T12:32:25.162181+00:00",
+   "at": "2027-01-01T12:42:26.081031+00:00",
    "error": "",
-   "fetched": 3,
+   "fetched": 10,
    "newest_posted": "2027-01-01",
-   "oldest_posted": "2027-01-01",
+   "oldest_posted": "2026-12-31",
    "sample_titles": [
-    "Technical Internship – Expression of Interest",
-    "Technical Internship – Expression of Interest",
-    "Jr Developer"
+    "PRGM Intern",
+    "Functional Internship – Expression of interest",
+    "Business Analyst, Internship, Indonesia",
+    "Actuarial Intern",
+    "Associate, Internship, Indonesia"
    ],
-   "unique_ids": 3
+   "unique_ids": 10
   }
  }
 }
