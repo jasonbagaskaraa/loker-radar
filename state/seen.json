@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798798825.8540578,
-  "linkedin": 1798798332.1674528
+  "kalibrr": 1798798945.3358133,
+  "linkedin": 1798798945.3358133
  },
  "last_run": {
-  "at": "2027-01-01T10:20:25.854037+00:00",
+  "at": "2027-01-01T10:22:25.335796+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -192,7 +193,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2027-01-01T10:20:25.854037+00:00",
+   "at": "2027-01-01T10:22:25.335796+00:00",
    "error": "",
    "fetched": 229,
    "newest_posted": "2026-12-31T10:10:28.995475+00:00",
@@ -207,19 +208,13 @@
    "unique_ids": 227
   },
   "linkedin": {
-   "at": "2027-01-01T10:12:12.167436+00:00",
-   "error": "",
-   "fetched": 9,
-   "newest_posted": "2027-01-01",
-   "oldest_posted": "2026-12-31",
-   "sample_titles": [
-    "PRGM Intern",
-    "Functional Internship – Expression of interest",
-    "Actuarial Intern",
-    "Finance Operation Paid Intern",
-    "Sales Business Analyst"
-   ],
-   "unique_ids": 9
+   "at": "2027-01-01T10:22:25.335796+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
