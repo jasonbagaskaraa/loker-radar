@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798803025.8568034,
-  "linkedin": 1798802546.1042361
+  "kalibrr": 1798803145.5904164,
+  "linkedin": 1798803145.5904164
  },
  "last_run": {
-  "at": "2027-01-01T11:30:25.856791+00:00",
+  "at": "2027-01-01T11:32:25.590403+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -192,7 +193,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2027-01-01T11:30:25.856791+00:00",
+   "at": "2027-01-01T11:32:25.590403+00:00",
    "error": "",
    "fetched": 229,
    "newest_posted": "2026-12-31T10:10:28.995475+00:00",
@@ -207,19 +208,13 @@
    "unique_ids": 227
   },
   "linkedin": {
-   "at": "2027-01-01T11:22:26.104223+00:00",
-   "error": "",
-   "fetched": 10,
-   "newest_posted": "2027-01-01",
-   "oldest_posted": "2026-12-31",
-   "sample_titles": [
-    "Data Center Operations Trainee, AWS Data Center Operation",
-    "Technical Internship – Expression of Interest",
-    "Technical Internship – Expression of Interest",
-    "Data Center Engineering Operation (DCEO) Trainee",
-    "Security Managed Services Engineer (L1)"
-   ],
-   "unique_ids": 10
+   "at": "2027-01-01T11:32:25.590403+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
