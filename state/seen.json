@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798822237.305956,
-  "linkedin": 1798821757.2206075
+  "kalibrr": 1798822357.2677808,
+  "linkedin": 1798822357.2677808
  },
  "last_run": {
-  "at": "2027-01-01T16:50:37.305942+00:00",
+  "at": "2027-01-01T16:52:37.267761+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -192,7 +193,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2027-01-01T16:50:37.305942+00:00",
+   "at": "2027-01-01T16:52:37.267761+00:00",
    "error": "",
    "fetched": 230,
    "newest_posted": "2027-01-01T15:30:37.650674+00:00",
@@ -207,19 +208,13 @@
    "unique_ids": 228
   },
   "linkedin": {
-   "at": "2027-01-01T16:42:37.220587+00:00",
-   "error": "",
-   "fetched": 10,
-   "newest_posted": "2027-01-01",
-   "oldest_posted": "2026-12-31",
-   "sample_titles": [
-    "Functional Internship – Expression of interest",
-    "Business Analyst, Internship, Indonesia",
-    "Associate, Internship, Indonesia",
-    "Finance Operation Paid Intern",
-    "Analyst, Analytics - 6 months contract"
-   ],
-   "unique_ids": 10
+   "at": "2027-01-01T16:52:37.267761+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
