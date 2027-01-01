@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798811425.7855859,
-  "linkedin": 1798810945.9288685
+  "kalibrr": 1798811545.7077656,
+  "linkedin": 1798811545.7077656
  },
  "last_run": {
-  "at": "2027-01-01T13:50:25.785575+00:00",
+  "at": "2027-01-01T13:52:25.707753+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -192,7 +193,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2027-01-01T13:50:25.785575+00:00",
+   "at": "2027-01-01T13:52:25.707753+00:00",
    "error": "",
    "fetched": 229,
    "newest_posted": "2026-12-31T10:10:28.995475+00:00",
@@ -207,19 +208,13 @@
    "unique_ids": 227
   },
   "linkedin": {
-   "at": "2027-01-01T13:42:25.928849+00:00",
-   "error": "",
-   "fetched": 10,
-   "newest_posted": "2027-01-01",
-   "oldest_posted": "2026-12-31",
-   "sample_titles": [
-    "PRGM Intern",
-    "Functional Internship – Expression of interest",
-    "Business Analyst, Internship, Indonesia",
-    "Associate, Internship, Indonesia",
-    "Finance Operation Paid Intern"
-   ],
-   "unique_ids": 10
+   "at": "2027-01-01T13:52:25.707753+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
