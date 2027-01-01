@@ -15,12 +15,13 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798783212.1855485,
-  "linkedin": 1798782732.8840675
+  "kalibrr": 1798783333.0000446,
+  "linkedin": 1798783333.0000446
  },
  "last_run": {
-  "at": "2027-01-01T06:00:12.185527+00:00",
+  "at": "2027-01-01T06:02:13.000025+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -192,7 +193,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2027-01-01T06:00:12.185527+00:00",
+   "at": "2027-01-01T06:02:13.000025+00:00",
    "error": "",
    "fetched": 229,
    "newest_posted": "2026-12-31T10:10:28.995475+00:00",
@@ -207,19 +208,13 @@
    "unique_ids": 227
   },
   "linkedin": {
-   "at": "2027-01-01T05:52:12.884049+00:00",
+   "at": "2027-01-01T06:02:13.000025+00:00",
    "error": "",
-   "fetched": 5,
-   "newest_posted": "2027-01-01",
-   "oldest_posted": "2026-12-31",
-   "sample_titles": [
-    "Data Center Operations Trainee, AWS Data Center Operation",
-    "Data Center Engineering Operation (DCEO) Trainee",
-    "Sustainability Data Management Intern",
-    "Staff Magang CS & GRO",
-    "Critical Infrastructure Engineer Intern, Fielding Engineering"
-   ],
-   "unique_ids": 5
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
