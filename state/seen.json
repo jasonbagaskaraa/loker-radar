@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798765197.7108424,
-  "linkedin": 1798764717.2126017
+  "kalibrr": 1798765317.386498,
+  "linkedin": 1798765317.386498
  },
  "last_run": {
-  "at": "2027-01-01T00:59:57.710824+00:00",
+  "at": "2027-01-01T01:01:57.386478+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -192,7 +193,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2027-01-01T00:59:57.710824+00:00",
+   "at": "2027-01-01T01:01:57.386478+00:00",
    "error": "",
    "fetched": 229,
    "newest_posted": "2026-12-31T10:10:28.995475+00:00",
@@ -207,19 +208,13 @@
    "unique_ids": 227
   },
   "linkedin": {
-   "at": "2027-01-01T00:51:57.212586+00:00",
-   "error": "",
-   "fetched": 5,
-   "newest_posted": "2026-12-31",
-   "oldest_posted": "2026-12-31",
-   "sample_titles": [
-    "Data Center Operations Trainee, AWS Data Center Operation",
-    "Data Center Engineering Operation (DCEO) Trainee",
-    "Sustainability Data Management Intern",
-    "Customer Relationship Management Internship",
-    "Critical Infrastructure Engineer Intern, Fielding Engineering"
-   ],
-   "unique_ids": 5
+   "at": "2027-01-01T01:01:57.386478+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
