@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798835438.006777,
-  "linkedin": 1798834958.0963361
+  "kalibrr": 1798835557.821165,
+  "linkedin": 1798835557.821165
  },
  "last_run": {
-  "at": "2027-01-01T20:30:38.006765+00:00",
+  "at": "2027-01-01T20:32:37.821153+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -192,7 +193,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2027-01-01T20:30:38.006765+00:00",
+   "at": "2027-01-01T20:32:37.821153+00:00",
    "error": "",
    "fetched": 229,
    "newest_posted": "2027-01-01T15:30:37.650674+00:00",
@@ -207,19 +208,13 @@
    "unique_ids": 227
   },
   "linkedin": {
-   "at": "2027-01-01T20:22:38.096307+00:00",
-   "error": "",
-   "fetched": 10,
-   "newest_posted": "2027-01-01",
-   "oldest_posted": "2027-01-01",
-   "sample_titles": [
-    "Technical Internship – Expression of Interest",
-    "Technical Internship – Expression of Interest",
-    "Security Managed Services Engineer (L1)",
-    "IT Support - Surabaya (Project-Based)",
-    "Business Analyst, Internship, Indonesia"
-   ],
-   "unique_ids": 10
+   "at": "2027-01-01T20:32:37.821153+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
