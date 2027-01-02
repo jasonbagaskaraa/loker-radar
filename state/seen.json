@@ -15,12 +15,13 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798864266.714625,
-  "linkedin": 1798863786.1788006
+  "kalibrr": 1798864386.664386,
+  "linkedin": 1798864386.664386
  },
  "last_run": {
-  "at": "2027-01-02T04:31:06.714606+00:00",
+  "at": "2027-01-02T04:33:06.664369+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -192,7 +193,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2027-01-02T04:31:06.714606+00:00",
+   "at": "2027-01-02T04:33:06.664369+00:00",
    "error": "",
    "fetched": 230,
    "newest_posted": "2027-01-02T01:50:29.502935+00:00",
@@ -207,19 +208,17 @@
    "unique_ids": 228
   },
   "linkedin": {
-   "at": "2027-01-02T04:23:06.178784+00:00",
+   "at": "2027-01-02T04:33:06.664369+00:00",
    "error": "",
-   "fetched": 9,
-   "newest_posted": "2027-01-02",
+   "fetched": 3,
+   "newest_posted": "2027-01-01",
    "oldest_posted": "2027-01-01",
    "sample_titles": [
     "Technical Internship – Expression of Interest",
-    "Security Managed Services Engineer (L1)",
-    "IT Support - Surabaya (Project-Based)",
-    "Business Analyst, Internship, Indonesia",
-    "Information Technology Security Help Desk ( SOC Helpdesk, IT Security Helpdesk)"
+    "Technical Internship – Expression of Interest",
+    "Jr Developer"
    ],
-   "unique_ids": 9
+   "unique_ids": 3
   }
  }
 }
