@@ -9,22 +9,23 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 2,
+   "fails": 0,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798886480.6520822,
-  "linkedin": 1798886000.4625533
+  "kalibrr": 1798886601.0827422,
+  "linkedin": 1798886601.0827422
  },
  "last_run": {
-  "at": "2027-01-02T10:41:20.652064+00:00",
+  "at": "2027-01-02T10:43:21.082727+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
-  "matched_new": 0,
-  "passed_filter": 4,
+  "matched_new": 1,
+  "passed_filter": 5,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -115,6 +116,7 @@
   "LinkedIn:4506688494": "2026-12-28T09:04:18.457655+00:00",
   "LinkedIn:4506700043": "2026-12-31T03:30:24.901113+00:00",
   "LinkedIn:4506712361": "2026-12-31T09:20:45.985122+00:00",
+  "LinkedIn:4507142334": "2027-01-02T10:43:21.082727+00:00",
   "LinkedIn:4507573710": "2026-12-31T09:20:45.985122+00:00",
   "x:ai administrative intern paid internship|hithink technology indonesia": "2026-12-16T07:59:23.220535+00:00",
   "x:ai application engineering intern|cloudmile": "2026-12-10T07:13:02.282117+00:00",
@@ -188,11 +190,12 @@
   "x:tencent cloud solution architecture intern gen ai cloud indoensia|tencent": "2026-12-21T15:53:55.103776+00:00",
   "x:test engineer intern|flip": "2026-12-22T02:54:25.445454+00:00",
   "x:test engineer intern|qwiik": "2026-12-05T16:28:49.377148+00:00",
-  "x:web developer intern|triputra group": "2026-12-21T10:13:33.087579+00:00"
+  "x:web developer intern|triputra group": "2026-12-21T10:13:33.087579+00:00",
+  "x:web developer intern|wolftagon": "2027-01-02T10:43:21.082727+00:00"
  },
  "source_status": {
   "kalibrr": {
-   "at": "2027-01-02T10:41:20.652064+00:00",
+   "at": "2027-01-02T10:43:21.082727+00:00",
    "error": "",
    "fetched": 229,
    "newest_posted": "2027-01-02T01:50:29.502935+00:00",
@@ -207,13 +210,19 @@
    "unique_ids": 227
   },
   "linkedin": {
-   "at": "2027-01-02T10:33:20.462534+00:00",
-   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "at": "2027-01-02T10:43:21.082727+00:00",
+   "error": "",
+   "fetched": 5,
+   "newest_posted": "2027-01-02",
+   "oldest_posted": "2027-01-01",
+   "sample_titles": [
+    "Web Developer Intern",
+    "Analyst, Analytics - 6 months contract",
+    "Finance Intern",
+    "Intern, AGCN",
+    "Brand Marketing Intern - Fragrances & Beauty"
+   ],
+   "unique_ids": 5
   }
  }
 }
