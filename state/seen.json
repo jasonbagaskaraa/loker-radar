@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 3,
+   "fails": 0,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798919494.2704992,
-  "linkedin": 1798919014.2957704
+  "kalibrr": 1798919614.8952544,
+  "linkedin": 1798919614.8952544
  },
  "last_run": {
-  "at": "2027-01-02T19:51:34.270482+00:00",
+  "at": "2027-01-02T19:53:34.895234+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -194,7 +195,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2027-01-02T19:51:34.270482+00:00",
+   "at": "2027-01-02T19:53:34.895234+00:00",
    "error": "",
    "fetched": 229,
    "newest_posted": "2027-01-02T01:50:29.502935+00:00",
@@ -209,13 +210,18 @@
    "unique_ids": 227
   },
   "linkedin": {
-   "at": "2027-01-02T19:43:34.295757+00:00",
-   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "at": "2027-01-02T19:53:34.895234+00:00",
+   "error": "",
+   "fetched": 4,
+   "newest_posted": "2027-01-02",
+   "oldest_posted": "2027-01-02",
+   "sample_titles": [
+    "Finance Digitalization Intern",
+    "Digital Industries - Project and Service Execution Intern",
+    "Associate Quality Assurance",
+    "Material Management Intern"
+   ],
+   "unique_ids": 4
   }
  }
 }
