@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798891281.1199,
-  "linkedin": 1798890800.1502452
+  "kalibrr": 1798891401.0141215,
+  "linkedin": 1798891401.0141215
  },
  "last_run": {
-  "at": "2027-01-02T12:01:21.119880+00:00",
+  "at": "2027-01-02T12:03:21.014093+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 4,
+  "passed_filter": 5,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -194,7 +195,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2027-01-02T12:01:21.119880+00:00",
+   "at": "2027-01-02T12:03:21.014093+00:00",
    "error": "",
    "fetched": 229,
    "newest_posted": "2027-01-02T01:50:29.502935+00:00",
@@ -209,17 +210,16 @@
    "unique_ids": 227
   },
   "linkedin": {
-   "at": "2027-01-02T11:53:20.150226+00:00",
+   "at": "2027-01-02T12:03:21.014093+00:00",
    "error": "",
-   "fetched": 3,
+   "fetched": 2,
    "newest_posted": "2027-01-02",
-   "oldest_posted": "2027-01-01",
+   "oldest_posted": "2027-01-02",
    "sample_titles": [
     "Web Developer Intern",
-    "Associate Quality Assurance",
-    "IT Support - Surabaya (Project-Based)"
+    "Software Engineer (Junior/Middle)"
    ],
-   "unique_ids": 3
+   "unique_ids": 2
   }
  }
 }
