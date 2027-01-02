@@ -15,12 +15,13 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798863666.5836072,
-  "linkedin": 1798863186.2285688
+  "kalibrr": 1798863786.1788006,
+  "linkedin": 1798863786.1788006
  },
  "last_run": {
-  "at": "2027-01-02T04:21:06.583591+00:00",
+  "at": "2027-01-02T04:23:06.178784+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -192,7 +193,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2027-01-02T04:21:06.583591+00:00",
+   "at": "2027-01-02T04:23:06.178784+00:00",
    "error": "",
    "fetched": 230,
    "newest_posted": "2027-01-02T01:50:29.502935+00:00",
@@ -207,19 +208,19 @@
    "unique_ids": 228
   },
   "linkedin": {
-   "at": "2027-01-02T04:13:06.228548+00:00",
+   "at": "2027-01-02T04:23:06.178784+00:00",
    "error": "",
-   "fetched": 10,
-   "newest_posted": "2027-01-01",
+   "fetched": 9,
+   "newest_posted": "2027-01-02",
    "oldest_posted": "2027-01-01",
    "sample_titles": [
-    "Functional Internship – Expression of interest",
+    "Technical Internship – Expression of Interest",
+    "Security Managed Services Engineer (L1)",
+    "IT Support - Surabaya (Project-Based)",
     "Business Analyst, Internship, Indonesia",
-    "Associate, Internship, Indonesia",
-    "Analyst, Analytics - 6 months contract",
-    "Sales Business Analyst"
+    "Information Technology Security Help Desk ( SOC Helpdesk, IT Security Helpdesk)"
    ],
-   "unique_ids": 10
+   "unique_ids": 9
   }
  }
 }
