@@ -9,22 +9,23 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 1,
+   "fails": 0,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798890681.0380301,
-  "linkedin": 1798890200.6673222
+  "kalibrr": 1798890800.1502452,
+  "linkedin": 1798890800.1502452
  },
  "last_run": {
-  "at": "2027-01-02T11:51:21.038009+00:00",
+  "at": "2027-01-02T11:53:20.150226+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 4,
+  "passed_filter": 5,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -194,7 +195,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2027-01-02T11:51:21.038009+00:00",
+   "at": "2027-01-02T11:53:20.150226+00:00",
    "error": "",
    "fetched": 229,
    "newest_posted": "2027-01-02T01:50:29.502935+00:00",
@@ -209,13 +210,17 @@
    "unique_ids": 227
   },
   "linkedin": {
-   "at": "2027-01-02T11:43:20.667301+00:00",
-   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "at": "2027-01-02T11:53:20.150226+00:00",
+   "error": "",
+   "fetched": 3,
+   "newest_posted": "2027-01-02",
+   "oldest_posted": "2027-01-01",
+   "sample_titles": [
+    "Web Developer Intern",
+    "Associate Quality Assurance",
+    "IT Support - Surabaya (Project-Based)"
+   ],
+   "unique_ids": 3
   }
  }
 }
