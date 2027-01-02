@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 2,
+   "fails": 0,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798855851.0916142,
-  "linkedin": 1798855370.53962
+  "kalibrr": 1798855970.9546394,
+  "linkedin": 1798855970.9546394
  },
  "last_run": {
-  "at": "2027-01-02T02:10:51.091599+00:00",
+  "at": "2027-01-02T02:12:50.954629+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -192,7 +193,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2027-01-02T02:10:51.091599+00:00",
+   "at": "2027-01-02T02:12:50.954629+00:00",
    "error": "",
    "fetched": 230,
    "newest_posted": "2027-01-02T01:50:29.502935+00:00",
@@ -207,13 +208,19 @@
    "unique_ids": 228
   },
   "linkedin": {
-   "at": "2027-01-02T02:02:50.539601+00:00",
-   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "at": "2027-01-02T02:12:50.954629+00:00",
+   "error": "",
+   "fetched": 10,
+   "newest_posted": "2027-01-01",
+   "oldest_posted": "2027-01-01",
+   "sample_titles": [
+    "Functional Internship – Expression of interest",
+    "Business Analyst, Internship, Indonesia",
+    "Associate, Internship, Indonesia",
+    "Analyst, Analytics - 6 months contract",
+    "Sales Business Analyst"
+   ],
+   "unique_ids": 10
   }
  }
 }
