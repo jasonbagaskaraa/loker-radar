@@ -15,12 +15,13 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798870266.5806608,
-  "linkedin": 1798869786.222692
+  "kalibrr": 1798870386.279889,
+  "linkedin": 1798870386.279889
  },
  "last_run": {
-  "at": "2027-01-02T06:11:06.580645+00:00",
+  "at": "2027-01-02T06:13:06.279870+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -192,7 +193,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2027-01-02T06:11:06.580645+00:00",
+   "at": "2027-01-02T06:13:06.279870+00:00",
    "error": "",
    "fetched": 230,
    "newest_posted": "2027-01-02T01:50:29.502935+00:00",
@@ -207,16 +208,19 @@
    "unique_ids": 228
   },
   "linkedin": {
-   "at": "2027-01-02T06:03:06.222673+00:00",
+   "at": "2027-01-02T06:13:06.279870+00:00",
    "error": "",
-   "fetched": 2,
+   "fetched": 10,
    "newest_posted": "2027-01-01",
    "oldest_posted": "2027-01-01",
    "sample_titles": [
-    "Technical Internship – Expression of Interest",
-    "Jr Developer"
+    "Functional Internship – Expression of interest",
+    "Business Analyst, Internship, Indonesia",
+    "Associate, Internship, Indonesia",
+    "Analyst, Analytics - 6 months contract",
+    "Sales Business Analyst"
    ],
-   "unique_ids": 2
+   "unique_ids": 10
   }
  }
 }
