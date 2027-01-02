@@ -15,12 +15,13 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798880467.8298495,
-  "linkedin": 1798879987.272362
+  "kalibrr": 1798880588.1644454,
+  "linkedin": 1798880588.1644454
  },
  "last_run": {
-  "at": "2027-01-02T09:01:07.829833+00:00",
+  "at": "2027-01-02T09:03:08.164430+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -192,7 +193,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2027-01-02T09:01:07.829833+00:00",
+   "at": "2027-01-02T09:03:08.164430+00:00",
    "error": "",
    "fetched": 229,
    "newest_posted": "2027-01-02T01:50:29.502935+00:00",
@@ -207,19 +208,17 @@
    "unique_ids": 227
   },
   "linkedin": {
-   "at": "2027-01-02T08:53:07.272346+00:00",
+   "at": "2027-01-02T09:03:08.164430+00:00",
    "error": "",
-   "fetched": 10,
+   "fetched": 3,
    "newest_posted": "2027-01-02",
    "oldest_posted": "2027-01-01",
    "sample_titles": [
     "Technical Internship – Expression of Interest",
-    "Technical Internship – Expression of Interest",
-    "Security Managed Services Engineer (L1)",
-    "IT Operations L0 / L1",
-    "IT Support - Surabaya (Project-Based)"
+    "Jr Developer",
+    "Software Engineer (Junior/Middle)"
    ],
-   "unique_ids": 10
+   "unique_ids": 3
   }
  }
 }
