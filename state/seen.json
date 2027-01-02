@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 2,
+   "fails": 0,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798848050.960628,
-  "linkedin": 1798847570.8240235
+  "kalibrr": 1798848171.0400836,
+  "linkedin": 1798848171.0400836
  },
  "last_run": {
-  "at": "2027-01-02T00:00:50.960610+00:00",
+  "at": "2027-01-02T00:02:51.040065+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -192,7 +193,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2027-01-02T00:00:50.960610+00:00",
+   "at": "2027-01-02T00:02:51.040065+00:00",
    "error": "",
    "fetched": 229,
    "newest_posted": "2027-01-01T15:30:37.650674+00:00",
@@ -207,13 +208,16 @@
    "unique_ids": 227
   },
   "linkedin": {
-   "at": "2027-01-01T23:52:50.824005+00:00",
-   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "at": "2027-01-02T00:02:51.040065+00:00",
+   "error": "",
+   "fetched": 2,
+   "newest_posted": "2027-01-01",
+   "oldest_posted": "2027-01-01",
+   "sample_titles": [
+    "Technical Internship – Expression of Interest",
+    "Jr Developer"
+   ],
+   "unique_ids": 2
   }
  }
 }
