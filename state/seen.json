@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798895481.1112232,
-  "linkedin": 1798895000.975796
+  "kalibrr": 1798895600.251983,
+  "linkedin": 1798895600.251983
  },
  "last_run": {
-  "at": "2027-01-02T13:11:21.111210+00:00",
+  "at": "2027-01-02T13:13:20.251966+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -194,7 +195,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2027-01-02T13:11:21.111210+00:00",
+   "at": "2027-01-02T13:13:20.251966+00:00",
    "error": "",
    "fetched": 229,
    "newest_posted": "2027-01-02T01:50:29.502935+00:00",
@@ -209,17 +210,13 @@
    "unique_ids": 227
   },
   "linkedin": {
-   "at": "2027-01-02T13:03:20.975783+00:00",
-   "error": "",
-   "fetched": 3,
-   "newest_posted": "2027-01-02",
-   "oldest_posted": "2027-01-02",
-   "sample_titles": [
-    "Finance Digitalization Intern",
-    "Digital Industries - Project and Service Execution Intern",
-    "Software Engineer (Junior/Middle)"
-   ],
-   "unique_ids": 3
+   "at": "2027-01-02T13:13:20.251966+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
