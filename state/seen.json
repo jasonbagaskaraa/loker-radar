@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798852850.9550717,
-  "linkedin": 1798852370.9796145
+  "kalibrr": 1798852970.4604018,
+  "linkedin": 1798852970.4604018
  },
  "last_run": {
-  "at": "2027-01-02T01:20:50.955054+00:00",
+  "at": "2027-01-02T01:22:50.460381+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -192,7 +193,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2027-01-02T01:20:50.955054+00:00",
+   "at": "2027-01-02T01:22:50.460381+00:00",
    "error": "",
    "fetched": 229,
    "newest_posted": "2027-01-01T15:30:37.650674+00:00",
@@ -204,22 +205,16 @@
     "Visual Designer Intern",
     "Brand Communication Intern"
    ],
-   "unique_ids": 227
+   "unique_ids": 225
   },
   "linkedin": {
-   "at": "2027-01-02T01:12:50.979603+00:00",
-   "error": "",
-   "fetched": 10,
-   "newest_posted": "2027-01-01",
-   "oldest_posted": "2027-01-01",
-   "sample_titles": [
-    "Functional Internship – Expression of interest",
-    "Business Analyst, Internship, Indonesia",
-    "Associate, Internship, Indonesia",
-    "Analyst, Analytics - 6 months contract",
-    "Sales Business Analyst"
-   ],
-   "unique_ids": 10
+   "at": "2027-01-02T01:22:50.460381+00:00",
+   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
+   "fetched": 0,
+   "newest_posted": "",
+   "oldest_posted": "",
+   "sample_titles": [],
+   "unique_ids": 0
   }
  }
 }
