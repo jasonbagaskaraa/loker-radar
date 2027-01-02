@@ -15,12 +15,13 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798904495.1028,
-  "linkedin": 1798904014.1199138
+  "kalibrr": 1798904614.9801037,
+  "linkedin": 1798904614.9801037
  },
  "last_run": {
-  "at": "2027-01-02T15:41:35.102780+00:00",
+  "at": "2027-01-02T15:43:34.980080+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -194,7 +195,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2027-01-02T15:41:35.102780+00:00",
+   "at": "2027-01-02T15:43:34.980080+00:00",
    "error": "",
    "fetched": 229,
    "newest_posted": "2027-01-02T01:50:29.502935+00:00",
@@ -209,17 +210,19 @@
    "unique_ids": 227
   },
   "linkedin": {
-   "at": "2027-01-02T15:33:34.119893+00:00",
+   "at": "2027-01-02T15:43:34.980080+00:00",
    "error": "",
-   "fetched": 3,
+   "fetched": 5,
    "newest_posted": "2027-01-02",
    "oldest_posted": "2027-01-02",
    "sample_titles": [
     "Finance Digitalization Intern",
+    "Material Management Intern",
+    "HR Internship",
     "Digital Industries - Project and Service Execution Intern",
-    "Software Engineer (Junior/Middle)"
+    "QC Internship"
    ],
-   "unique_ids": 3
+   "unique_ids": 5
   }
  }
 }
