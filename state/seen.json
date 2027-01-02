@@ -5,7 +5,7 @@
    "warned": false
   },
   "kalibrr": {
-   "fails": 1,
+   "fails": 0,
    "warned": false
   },
   "linkedin": {
@@ -15,16 +15,17 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798876267.4255288,
-  "linkedin": 1798875787.8974545
+  "kalibrr": 1798876387.608102,
+  "linkedin": 1798876387.608102
  },
  "last_run": {
-  "at": "2027-01-02T07:51:07.425509+00:00",
+  "at": "2027-01-02T07:53:07.608084+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
-  "passed_filter": 0,
+  "passed_filter": 4,
   "profile_loaded": true,
   "skipped_old": 0
  },
@@ -192,26 +193,32 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2027-01-02T07:51:07.425509+00:00",
-   "error": "HTTP 521 dari https://www.kalibrr.com/kjs/job_board/search?limit=50&offset=0&text=intern&count",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "at": "2027-01-02T07:53:07.608084+00:00",
+   "error": "",
+   "fetched": 230,
+   "newest_posted": "2027-01-02T01:50:29.502935+00:00",
+   "oldest_posted": "2026-02-20T02:33:25.418814+00:00",
+   "sample_titles": [
+    "Finance Intern",
+    "HR Intern",
+    "Influencer Marketing Intern",
+    "Visual Designer Intern",
+    "Brand Communication Intern"
+   ],
+   "unique_ids": 228
   },
   "linkedin": {
-   "at": "2027-01-02T07:43:07.897437+00:00",
+   "at": "2027-01-02T07:53:07.608084+00:00",
    "error": "",
    "fetched": 10,
-   "newest_posted": "2027-01-01",
+   "newest_posted": "2027-01-02",
    "oldest_posted": "2027-01-01",
    "sample_titles": [
-    "Functional Internship – Expression of interest",
-    "Business Analyst, Internship, Indonesia",
-    "Associate, Internship, Indonesia",
-    "Analyst, Analytics - 6 months contract",
-    "Sales Business Analyst"
+    "Technical Internship – Expression of Interest",
+    "Security Managed Services Engineer (L1)",
+    "IT Operations L0 / L1",
+    "IT Support - Surabaya (Project-Based)",
+    "Business Analyst, Internship, Indonesia"
    ],
    "unique_ids": 10
   }
