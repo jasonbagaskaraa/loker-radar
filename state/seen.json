@@ -9,18 +9,19 @@
    "warned": false
   },
   "linkedin": {
-   "fails": 1,
+   "fails": 0,
    "warned": false
   }
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798902693.458893,
-  "linkedin": 1798902200.832653
+  "kalibrr": 1798902813.9397182,
+  "linkedin": 1798902813.9397182
  },
  "last_run": {
-  "at": "2027-01-02T15:11:33.458873+00:00",
+  "at": "2027-01-02T15:13:33.939699+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -194,7 +195,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2027-01-02T15:11:33.458873+00:00",
+   "at": "2027-01-02T15:13:33.939699+00:00",
    "error": "",
    "fetched": 229,
    "newest_posted": "2027-01-02T01:50:29.502935+00:00",
@@ -209,13 +210,19 @@
    "unique_ids": 227
   },
   "linkedin": {
-   "at": "2027-01-02T15:03:20.832639+00:00",
-   "error": "HTTP 429 dari https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=",
-   "fetched": 0,
-   "newest_posted": "",
-   "oldest_posted": "",
-   "sample_titles": [],
-   "unique_ids": 0
+   "at": "2027-01-02T15:13:33.939699+00:00",
+   "error": "",
+   "fetched": 5,
+   "newest_posted": "2027-01-02",
+   "oldest_posted": "2027-01-02",
+   "sample_titles": [
+    "Finance Digitalization Intern",
+    "Material Management Intern",
+    "HR Internship",
+    "Digital Industries - Project and Service Execution Intern",
+    "QC Internship"
+   ],
+   "unique_ids": 5
   }
  }
 }
