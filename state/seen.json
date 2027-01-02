@@ -15,12 +15,13 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798874466.5230174,
-  "linkedin": 1798873986.33434
+  "kalibrr": 1798874586.2284617,
+  "linkedin": 1798874586.2284617
  },
  "last_run": {
-  "at": "2027-01-02T07:21:06.522999+00:00",
+  "at": "2027-01-02T07:23:06.228442+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -192,7 +193,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2027-01-02T07:21:06.522999+00:00",
+   "at": "2027-01-02T07:23:06.228442+00:00",
    "error": "",
    "fetched": 230,
    "newest_posted": "2027-01-02T01:50:29.502935+00:00",
@@ -207,17 +208,17 @@
    "unique_ids": 228
   },
   "linkedin": {
-   "at": "2027-01-02T07:13:06.334321+00:00",
+   "at": "2027-01-02T07:23:06.228442+00:00",
    "error": "",
    "fetched": 10,
-   "newest_posted": "2027-01-01",
+   "newest_posted": "2027-01-02",
    "oldest_posted": "2027-01-01",
    "sample_titles": [
-    "Functional Internship – Expression of interest",
-    "Business Analyst, Internship, Indonesia",
-    "Associate, Internship, Indonesia",
-    "Analyst, Analytics - 6 months contract",
-    "Sales Business Analyst"
+    "Technical Internship – Expression of Interest",
+    "Technical Internship – Expression of Interest",
+    "Security Managed Services Engineer (L1)",
+    "IT Operations L0 / L1",
+    "IT Support - Surabaya (Project-Based)"
    ],
    "unique_ids": 10
   }
