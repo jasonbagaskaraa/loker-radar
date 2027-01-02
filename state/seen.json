@@ -15,12 +15,13 @@
  },
  "initialized": "2026-12-04T02:42:53.679066+00:00",
  "last_fetch": {
-  "kalibrr": 1798921294.628851,
-  "linkedin": 1798920815.1180103
+  "kalibrr": 1798921415.0231621,
+  "linkedin": 1798921415.0231621
  },
  "last_run": {
-  "at": "2027-01-02T20:21:34.628834+00:00",
+  "at": "2027-01-02T20:23:35.023151+00:00",
   "checked": [
+   "linkedin",
    "kalibrr"
   ],
   "matched_new": 0,
@@ -194,7 +195,7 @@
  },
  "source_status": {
   "kalibrr": {
-   "at": "2027-01-02T20:21:34.628834+00:00",
+   "at": "2027-01-02T20:23:35.023151+00:00",
    "error": "",
    "fetched": 229,
    "newest_posted": "2027-01-02T01:50:29.502935+00:00",
@@ -209,19 +210,18 @@
    "unique_ids": 227
   },
   "linkedin": {
-   "at": "2027-01-02T20:13:35.117990+00:00",
+   "at": "2027-01-02T20:23:35.023151+00:00",
    "error": "",
-   "fetched": 5,
+   "fetched": 4,
    "newest_posted": "2027-01-02",
    "oldest_posted": "2027-01-02",
    "sample_titles": [
     "Finance Digitalization Intern",
-    "Material Management Intern",
-    "Operation Excellence -  Ops Data Analyst",
     "Digital Industries - Project and Service Execution Intern",
-    "QC Internship"
+    "Associate Quality Assurance",
+    "Material Management Intern"
    ],
-   "unique_ids": 5
+   "unique_ids": 4
   }
  }
 }
